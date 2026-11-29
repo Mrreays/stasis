@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-29",
+  "type": "debat",
+  "parcours": "Comportement électoral / Institutions",
+  "titre": "Faut-il rendre le vote obligatoire ?",
+  "resume": "Le vote obligatoire fait monter la participation (consensus), mais ses effets sur l'égalité politique et sur les résultats sont discutés. Trois positions s'affrontent : devoir civique, liberté du citoyen, ou levée des obstacles à la participation.",
+  "contenu_md": "## La question\n\nFaut-il imposer à chaque électeur inscrit de voter, sous peine d'une sanction ? La semaine écoulée a montré que la participation est inégale : la leçon du 27 novembre 2026 a rappelé que 16 % des inscrits n'ont voté à aucun tour en 2022 et que l'abstention suit l'âge, le diplôme et le niveau de vie. Le **vote obligatoire** est la réponse la plus radicale à ce constat. Il est régulièrement relancé en France, par exemple après la participation de 57,17 % au premier tour des municipales de mars 2026 (Courrier de l'Ouest).\n\n## Cadre factuel\n\n**En France**, le vote est un droit et non un devoir, sauf pour les grands électeurs aux sénatoriales (amende de 100 euros en cas d'absence sans cause légitime). Une proposition de loi examinée en commission des Lois en 2023 prévoyait le vote obligatoire pour toutes les élections sauf la présidentielle, avec une amende forfaitaire de 11 euros ; la commission a rejeté l'article (rapport n° 1291, Assemblée nationale).\n\n**À l'étranger**, le rapport cite la Belgique (obligation depuis 1893 ; 90,01 % de participation aux législatives de 2019), le Luxembourg (89,61 % en 2018), l'Australie (obligation nationale depuis 1924 ; 89,82 % en 2022) ou le Brésil (79,42 % à la présidentielle de 2022). Les sanctions sont généralement faibles ou rarement appliquées : en Belgique, les sanctions les plus lourdes ne sont pas appliquées en pratique.\n\n**Effet sur la participation : consensus fort.** Une étude de référence sur l'Australie (Fowler, 2013) estime à environ 24 points la hausse de participation due à l'obligation lors des élections des États. Une étude plus récente, qui réplique ce résultat, confirme cet ordre de grandeur. La littérature souligne qu'il existe un large consensus sur le fait que l'obligation augmente la participation et qu'elle augmente surtout celle des revenus modestes et des moins diplômés, même si cette dernière conclusion est discutée (Cepaluni et Hidalgo, 2016, cités par l'étude).\n\n**Effets sur les résultats et les politiques : désaccord.** Lijphart (1997) soutenait que la participation des plus modestes favorise la gauche et la redistribution ; Carey et Horiuchi (2017) trouvent une réduction des inégalités de revenus. Mais l'étude australienne de 2022 ne retrouve pas d'effet direct de la hausse de participation sur le vote travailliste : le gain s'expliquerait plutôt par la stratégie des partis, qui présentent davantage de candidats. Singh (2015) montre que les électeurs « contraints » sont plus désaffectés et moins informés, et que leur vote reflète moins bien leurs préférences.\n\n## Ce qui relève de jugements de valeur\n\nTrois questions ne sont pas empiriques : le vote est-il un droit individuel ou une fonction envers la collectivité ? Une participation plus élevée suffit-elle à renforcer la légitimité des élus ? Vaut-il mieux contraindre ou lever les obstacles ? Les positions ci-dessous les traitent différemment.\n\n## À retenir\n\nLes données établissent que l'obligation fait monter la participation, pas qu'elle règle les causes de la défiance ni qu'elle change le résultat des élections. Le débat porte sur ce qu'on attend d'une élection.\n",
+  "points_cles": [
+    "En France, le vote n'est obligatoire que pour les grands électeurs aux sénatoriales ; l'article instaurant le vote obligatoire a été rejeté en commission des Lois en 2023.",
+    "Consensus : l'obligation augmente nettement la participation (environ 24 points dans les États australiens selon Fowler, 2013).",
+    "Désaccord : effet sur les inégalités, sur la gauche, et sur la qualité du vote des électeurs contraints.",
+    "Le fond du désaccord est une question de valeurs : droit ou devoir, contrainte ou suppression des obstacles."
+  ],
+  "positions": [
+    {
+      "position": "Le vote doit être un devoir civique sanctionné",
+      "argument": "Pour ses défenseurs, l'abstention est socialement inégale (jeunes, milieux modestes) et la contrainte corrige ce biais : Lijphart (1997) y voit un moyen d'égaliser l'influence politique, et Carey et Horiuchi (2017) trouvent une réduction des inégalités de revenus. Les candidats devraient parler à tous, non à leur seul électorat cible, et les élus gagneraient en légitimité. Le vote serait une fonction envers la collectivité, comme dans la tradition rousseauiste invoquée par le rapport de 2023. La sanction pourrait rester symbolique (11 euros dans la proposition française).",
+      "auteurs": [
+        "Arend Lijphart",
+        "Jason Carey et Yusaku Horiuchi",
+        "Benjamin Saint-Huile (rapporteur, 2023) : acteur politique, source partisane"
+      ]
+    },
+    {
+      "position": "Le vote doit rester un droit : la contrainte est injuste et peu efficace sur le fond",
+      "argument": "Pour ses opposants, la liberté de vote inclut celle de s'abstenir, et une amende pèse surtout sur les plus modestes, qui s'abstiennent le plus. Singh (2015) montre que les électeurs contraints sont plus désaffectés, moins informés et votent moins en accord avec leurs préférences : le rapport de 2023 évoque le risque de votes aléatoires ou de protestation. Elle ne traiterait que le symptôme, non la défiance. L'étude australienne de 2022 nuance aussi l'idée d'un avantage mécanique pour la gauche.",
+      "auteurs": [
+        "Shane Singh",
+        "Rapport n° 1291 (arguments des opposants, 2023)"
+      ]
+    },
+    {
+      "position": "Plutôt que contraindre, lever les obstacles et améliorer l'offre",
+      "argument": "Cette position, défendue par des travaux de sociologie électorale, part du constat que l'abstention est surtout intermittente et que l'inscription est une barrière pratique : l'expérience de Braconnier, Dormagen et Pons (2017) montre l'effet de coûts d'inscription réels. Il s'agirait donc de faciliter l'inscription et le vote (inscription automatique, procuration, vote par correspondance) et de traiter la désaffection par l'offre politique, plutôt que par l'amende. Ses critiques répondent que ces mesures n'atteignent pas ceux qui sont hors du jeu politique.",
+      "auteurs": [
+        "Céline Braconnier",
+        "Jean-Yves Dormagen",
+        "Vincent Pons"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Assemblée nationale, rapport n° 1291 de Benjamin Saint-Huile sur la proposition de loi visant à renforcer l'engagement et la participation des citoyens à la vie démocratique (31 mai 2023)",
+      "url": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L16B1291.html",
+      "niveau": "officiel",
+      "positionnement": "Document parlementaire ; données comparées de participation et de sanctions, mais le rapporteur défend la réforme : arguments à lire comme une position."
+    },
+    {
+      "titre": "Fowler, « Electoral and Policy Consequences of Voter Turnout: Evidence from Compulsory Voting in Australia », Quarterly Journal of Political Science, 2013",
+      "url": "https://www.researchgate.net/publication/228198855_Electoral_and_Policy_Consequences_of_Voter_Turnout_Evidence_from_Compulsory_Voting_in_Australia",
+      "niveau": "academique",
+      "positionnement": "Science politique quantitative ; étude de référence, lue ici via un extrait ; ordre de grandeur de 24 points repris d'un résumé."
+    },
+    {
+      "titre": "Carey et Horiuchi, « Compulsory Voting and Income Inequality: Evidence for Lijphart's Proposition from Australia », Legislative Studies Quarterly, 2017",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/laps.12021",
+      "niveau": "academique",
+      "positionnement": "Science politique ; revue à comité de lecture, lue via le résumé seulement."
+    },
+    {
+      "titre": "Singh, « Compulsory Voting and the Turnout Decision Calculus », Political Studies, 2015",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/1467-9248.12117",
+      "niveau": "academique",
+      "positionnement": "Science politique ; revue à comité de lecture, lue via le résumé seulement."
+    },
+    {
+      "titre": "« Compulsory voting, turnout, and support for left-wing parties: The case of Australia » (article de revue, 2022)",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0261379422001251",
+      "niveau": "academique",
+      "positionnement": "Science politique ; réplique de Fowler et revue de la littérature, lue via un extrait ; auteur et revue à recouper."
+    },
+    {
+      "titre": "Courrier de l'Ouest (groupe Ouest-France), « Forte abstention aux municipales 2026 : faudrait-il rendre le vote obligatoire ? » (16 mars 2026)",
+      "url": "https://www.ouest-france.fr/elections/municipales/la-question-du-jour-forte-abstention-aux-municipales-2026-faudrait-il-rendre-le-vote-obligatoire-4a1e7afe-2137-11f1-9955-6d8ac04e7ab9",
+      "niveau": "presse",
+      "positionnement": "Presse régionale ; article d'actualité cité pour le chiffre de participation et le contexte, non pour l'analyse."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Que prévoyait l'article 2 de la proposition de loi examinée par la commission des Lois de l'Assemblée en 2023, et quel a été son sort ?",
+      "r": "Le **vote obligatoire** pour toutes les élections sauf la présidentielle, avec une amende forfaitaire de **11 euros** ; l'article a été **rejeté en commission** (rapport n° 1291)."
+    },
+    {
+      "q": "Sur quel point de l'effet du vote obligatoire la recherche est-elle largement d'accord, et sur lequel est-elle partagée ?",
+      "r": "D'accord : il **augmente la participation** (environ 24 points dans les États australiens, Fowler 2013). Partagée : son effet sur le **vote à gauche**, les **politiques publiques** et la **qualité** du vote."
+    }
+  ],
+  "question_reflexion": "Défendez en cinq phrases la position qui vous paraît la moins convaincante parmi les trois (devoir civique sanctionné, droit de ne pas voter, levée des obstacles plutôt que contrainte), en mobilisant son meilleur argument et une source citée dans la leçon.",
+  "a_verifier": [
+    "Chiffres de participation et sanctions étrangers (Belgique, Luxembourg, Australie, Brésil) : repris du rapport n° 1291 de 2023, non recoupés avec les sources électorales nationales.",
+    "Ordre de grandeur de 24 points (Fowler 2013) : lu dans un résumé et dans un extrait de l'étude de 2022, article original non relu.",
+    "Auteurs et revue exacts de l'étude de 2022 sur l'Australie et la gauche (titre seul relevé dans l'extrait) ; revue de Singh 2015 (Political Studies) et de Fowler 2013 (QJPS) données de mémoire.",
+    "Attribution à Lijphart (1997) : connue par les articles cités, texte original non relu.",
+    "Participation au premier tour des municipales 2026 : 57,17 % selon le Courrier de l'Ouest, 57,1 % dans la leçon du 27 novembre ; à recouper avec le ministère de l'Intérieur.",
+    "Position du Conseil constitutionnel sur la constitutionnalité d'un vote obligatoire non vérifiée : non traitée ici.",
+    "Aucun sondage récent et méthodologiquement vérifié sur le soutien des Français au vote obligatoire : non cité."
+  ]
+}
