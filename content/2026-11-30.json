@@ -1,0 +1,94 @@
+{
+  "date": "2026-11-30",
+  "type": "notion",
+  "parcours": "Comportement électoral",
+  "sujet_curriculum": "Sondages : méthodes, marge d'erreur et limites",
+  "titre": "Sondages : ce que la marge d'erreur dit (et ne dit pas)",
+  "resume": "Un sondage est une photographie d'un échantillon à une date donnée : sa marge d'erreur théorique n'est calculable qu'en méthode aléatoire, alors que la France utilise surtout les quotas, avec redressement. Sur longue période, la recherche ne trouve pas de dégradation de la précision, mais la critique porte aussi sur ce que les sondages fabriquent comme « opinion ».",
+  "contenu_md": "## La question\n\nLa leçon du 27 novembre 2026 portait sur ceux qui ne votent pas. Voici l'outil qui prétend mesurer ce que les électeurs pensent et feront avant qu'ils ne votent. Définition légale (loi du 25 avril 2016) : un sondage est une « enquête statistique visant à donner une indication quantitative, à une date déterminée, des opinions, souhaits, attitudes ou comportements d'une population par l'interrogation d'un échantillon ». Deux mots comptent : *date déterminée* (un sondage est une photographie, pas une prévision) et *échantillon* (on infère le tout à partir d'une partie).\n\n## Les faits établis\n\n**Deux méthodes d'échantillonnage.** La méthode **aléatoire** tire au hasard dans la population de référence ; la théorie statistique permet alors de calculer une marge d'erreur. La méthode des **quotas**, dominante en France, compose un échantillon qui reproduit la structure de la population (sexe, âge, profession, région, etc.) à partir des données de l'Insee (Vie-publique.fr). Elle est moins coûteuse, mais la constitution de l'échantillon ne repose pas entièrement sur le hasard.\n\n**La marge d'erreur.** Avec un échantillon aléatoire de 1 000 personnes, la marge est d'environ 3 points pour un résultat proche de 50 % (calcul statistique standard : environ 1,9 point pour un résultat de 10 %). Elle dépend donc du score mesuré, et elle grandit quand l'échantillon se réduit : les électeurs certains d'aller voter et ayant choisi un candidat forment un sous-groupe plus petit que les 1 000 interrogés. Point souvent ignoré : la Commission des sondages souligne que, strictement, les marges d'erreur **ne sont pas calculables** pour la méthode des quotas. Pour une enquête Cevipof-Ipsos de plus de 20 000 personnes, le calcul théorique donnerait environ 0,5 point, une précision que les initiateurs eux-mêmes ne revendiquent pas, car ce calcul « oublie les biais » (rapport 2022 de la Commission). La loi organique du 29 mars 2021 a malgré tout imposé la publication de marges d'erreur pour la présidentielle de 2022, « le cas échéant par référence à la méthode aléatoire ».\n\n**Le redressement.** Les résultats bruts sont corrigés en deux temps. Le redressement sociodémographique rétablit les bonnes proportions par pondération. Le redressement **politique** s'appuie sur le souvenir de vote : si les sondés déclarent avoir voté pour un parti moins souvent que son score réel, les instituts relèvent ce parti. La Commission cite le cas de Jean-Marie Le Pen en 2002 (environ 18 % des voix, environ 6 % de souvenirs déclarés), qui conduisait à des coefficients pouvant dépasser 3. Ce redressement est une correction nécessaire, mais c'est aussi une part de jugement du sondeur, et les notices publiées ne détaillent pas toujours les coefficients.\n\n**Le cadre légal.** La loi du 19 juillet 1977 régit les sondages ayant un lien avec un scrutin et publiés ou diffusés. Les instituts doivent déposer une notice (commanditaire, dates, texte des questions, méthode), rendue publique depuis 2016. La publication est interdite la veille et le jour du scrutin. La Commission des sondages contrôle la qualité de l'échantillon, du questionnaire et du redressement, mais n'a pas de pouvoir de sanction propre : elle peut imposer des mises au point, et des manquements sont passibles d'une amende de 75 000 euros (Vie-publique.fr). Elle recense 467 sondages liés à la présidentielle de 2022, contre 560 en 2017.\n\n## Ce que la recherche établit, et ce qu'elle discute\n\n**Sur la précision.** Will Jennings et Christopher Wlezien (*Nature Human Behaviour*, 2018) ont analysé plus de 30 000 sondages préélectoraux de 351 élections dans 45 pays, de 1942 à 2017. L'erreur absolue moyenne n'augmente pas : environ 2,1 points dans les années 1940-1950, environ 2 points depuis 2000. Elle est plus forte pour les partis ou candidats qui réunissent les plus gros scores, et plus faible en système proportionnel et lors d'élections présidentielles, notamment en France. Leur conclusion : l'idée d'une « crise » générale des sondages n'est pas soutenue par les données, même si les ratés ponctuels existent.\n\n**Sur la nature de l'objet.** Une tradition critique, illustrée par Pierre Bourdieu (« L'opinion publique n'existe pas », 1973) et approfondie historiquement par Loïc Blondiaux (*La fabrique de l'opinion*, 1998), soutient que le sondage ne mesure pas une opinion préexistante : il la fabrique en posant des questions que les gens ne se posaient pas, en supposant que tous ont un avis et que tous les avis se valent. Pour Bourdieu, ces postulats cachent des effets d'imposition de problématique. Cette critique porte sur le sens des résultats, pas sur leur exactitude statistique : un sondage peut être « juste » à 2 points près sur une question mal posée.\n\n**Sur les pratiques françaises.** Un rapport de la commission d'enquête de l'Assemblée nationale sur l'organisation des élections (rapporteur Antoine Léaument, député de La France insoumise, donc une source à situer politiquement) juge les notices fragmentaires et le contrôle insuffisant, et recommande la publication des données brutes et des méthodes de redressement. La Commission des sondages, elle, estime fin 2022 que le texte et l'esprit de la loi de 1977 restent adaptés. Il n'y a pas de consensus tranché entre ces deux évaluations : elles s'appuient sur des critères différents (transparence des méthodes d'un côté, résultats et conformité de l'autre).\n\n## Les limites à garder en tête\n\nLes sondages ne disent pas qui ira voter (l'abstention intermittente décrite le 27 novembre 2026 est un écueil majeur), ils sont sensibles à la formulation des questions, aux indécis, à la sous-déclaration de certains votes, et ne captent pas les mouvements tardifs des électeurs. Une différence de quelques points entre deux candidats est donc compatible avec un ordre inversé.\n\n## Jugements de valeur, à part\n\nLes sondages éclairent-ils le débat démocratique ou le déforment-ils en alimentant la « course de chevaux » ? Faut-il les restreindre (par exemple avant la liste définitive des candidats, piste évoquée par le rapport de l'Assemblée) ou renforcer la transparence ? Ces questions engagent des choix de valeurs que les données ne tranchent pas.\n",
+  "points_cles": [
+    "La marge d'erreur (environ 3 points pour 1 000 personnes à 50 %) ne vaut strictement que pour un tirage aléatoire ; en méthode des quotas, elle n'est pas calculable au sens strict.",
+    "Le redressement par souvenir de vote est une correction nécessaire mais discrétionnaire, dont les notices publiées détaillent peu les coefficients.",
+    "Sur 351 élections et 45 pays (1942-2017), l'erreur moyenne des sondages préélectoraux est stable autour de 2 points : pas de « crise » générale établie.",
+    "La critique de Bourdieu et Blondiaux porte sur la construction de l'opinion, pas sur l'exactitude statistique."
+  ],
+  "positions": [
+    {
+      "position": "Les sondages sont un outil imparfait mais globalement fiable, à encadrer par la transparence",
+      "argument": "Sur longue période et en comparaison internationale, l'erreur moyenne est stable autour de 2 points et plutôt plus faible en France lors des présidentielles ; la loi de 1977, renforcée en 2016 et 2021, encadre les pratiques, et la Commission juge ce cadre toujours adapté.",
+      "auteurs": [
+        "Will Jennings",
+        "Christopher Wlezien",
+        "Commission des sondages"
+      ]
+    },
+    {
+      "position": "Les sondages fabriquent l'opinion autant qu'ils la mesurent et leurs méthodes restent opaques",
+      "argument": "Les questions imposent des problématiques et supposent que chacun a un avis ; les redressements politiques et les marges d'erreur en quotas échappent au contrôle public, d'où l'idée de publier données brutes et algorithmes.",
+      "auteurs": [
+        "Pierre Bourdieu",
+        "Loïc Blondiaux",
+        "rapport de la commission d'enquête de l'Assemblée nationale (source partisane : rapporteur LFI)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Jennings & Wlezien, « Election polling errors across time and space », Nature Human Behaviour, 2018 (communiqué de l'université de Southampton)",
+      "url": "https://www.southampton.ac.uk/politics/news/2018/03/14-opinion-poll-errors.page",
+      "niveau": "academique",
+      "positionnement": "Étude comparée de plus de 30 000 sondages, 351 élections, 45 pays, 1942-2017"
+    },
+    {
+      "titre": "Commission des sondages, rapport annuel 2022",
+      "url": "https://www.commission-des-sondages.fr:443/hist/pdf/rapport-annuel-2022.pdf",
+      "niveau": "officiel",
+      "positionnement": "Autorité de contrôle ; juge et partie quant à l'adéquation du cadre légal qu'elle applique"
+    },
+    {
+      "titre": "Vie-publique.fr, Élections : questions sur l'influence et la réglementation des sondages d'opinion (mise à jour 26 juin 2025)",
+      "url": "https://www.vie-publique.fr/questions-reponses/269387-sondages-dopinion-reglementation-et-influence-sur-les-elections",
+      "niveau": "officiel",
+      "positionnement": "Site d'information institutionnel de la Direction de l'information légale et administrative ; relaie aussi des extraits du rapport parlementaire"
+    },
+    {
+      "titre": "Pierre Bourdieu, « L'opinion publique n'existe pas », Les Temps modernes, n° 318, 1973",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Sociologie critique des sondages"
+    },
+    {
+      "titre": "Loïc Blondiaux, La fabrique de l'opinion. Une histoire sociale des sondages, Seuil, 1998",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Histoire sociale et science politique, perspective critique"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Pourquoi la marge d'erreur d'un sondage par quotas n'est-elle pas calculable au sens strict ?",
+      "r": "Parce que la formule statistique suppose un **tirage aléatoire**. Les quotas reconstituent la structure de la population sans s'en remettre entièrement au hasard (Commission des sondages, rapport 2022)."
+    },
+    {
+      "q": "Quelle est, par convention, la marge d'erreur d'un sondage aléatoire de 1 000 personnes pour un résultat proche de 50 % ?",
+      "r": "Environ **3 points** de pourcentage ; elle est plus faible pour un petit score (environ 1,9 point à 10 %) et plus grande si l'échantillon utile est réduit."
+    },
+    {
+      "q": "En quoi consiste le redressement politique d'un sondage ?",
+      "r": "Corriger les résultats bruts à partir du **souvenir de vote** déclaré, comparé aux résultats réels, pour compenser sous- ou sur-déclaration de certains votes."
+    },
+    {
+      "q": "Que concluent Jennings et Wlezien (Nature Human Behaviour, 2018) sur l'évolution de la précision des sondages préélectoraux ?",
+      "r": "Sur 351 élections dans 45 pays (1942-2017), l'erreur absolue moyenne n'augmente pas : environ 2,1 points dans les années 1940-1950, environ 2 points depuis 2000."
+    }
+  ],
+  "question_reflexion": "Un sondage est « exact à 2 points près » mais pose une question que beaucoup de sondés ne s'étaient jamais posée : lequel des deux défauts, l'erreur statistique ou la fabrication de l'opinion, vous paraît le plus grave pour le débat démocratique, et pourquoi ?",
+  "a_verifier": [
+    "Formule de la marge d'erreur et valeurs (3 points à 50 %, environ 1,9 point à 10 %) : calcul standard réalisé ici, non issu d'une source citée.",
+    "Les trois postulats de Bourdieu et la thèse de Blondiaux sont présentés de mémoire, sans pagination vérifiée ; à recouper avec les textes.",
+    "Le chiffre de 467 sondages (2022) contre 560 (2017) provient du rapport de la Commission ; elle précise que la baisse est à nuancer.",
+    "Le numéro de la loi de 1977 est 77-808 selon la Commission (Vie-publique mentionne 77-708, probablement une coquille).",
+    "Le cas Le Pen 2002 (18 % réel, environ 6 % déclaré, coefficients supérieurs à 3) est un exemple historique rapporté par la Commission, pas une pratique documentée pour 2022.",
+    "La notion de division par trois de l'échantillon pour les intentions de vote vient du rapport parlementaire (source partisane) ; l'ordre de grandeur varie selon les sondages."
+  ]
+}
