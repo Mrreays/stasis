@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-02",
+  "type": "notion",
+  "parcours": "Comportement électoral",
+  "sujet_curriculum": "Volatilité électorale et recomposition partisane",
+  "titre": "Volatilité électorale : quand les électeurs bougent, les partis se recomposent-ils ?",
+  "resume": "La volatilité électorale mesure les changements de choix des électeurs d'un scrutin à l'autre ou en cours de campagne. En France, les chiffres montrent un déclin des grands partis de gouvernement et une forte mobilité intra-bloc, mais la recherche débat de ce qu'ils signifient : désalignement, réalignement ou simple attente.",
+  "contenu_md": "## La question\n\nLa leçon du 30 novembre 2026 a montré que les sondages sont des photographies datées. Or, si les électeurs changent de choix d'une élection à l'autre, voire en cours de campagne, la photographie vieillit vite. Ce phénomène porte un nom : la **volatilité électorale**. Vie-publique.fr la définit comme une variation de l'expression des préférences partisanes entre deux tours d'une même élection ou entre deux élections successives. La question de fond : cette instabilité est-elle un simple bruit, ou le signe d'une **recomposition** du système de partis ?\n\n## Les faits établis\n\n**Deux façons de la mesurer.** La première est *agrégée* : l'indice de Pedersen (1979) additionne les écarts de score de chaque parti entre deux élections, puis divise par deux. Il mesure la part de voix qui change de camp, mais seulement en solde net. La seconde est *individuelle* : un **panel électoral** réinterroge les mêmes personnes au fil du temps et détecte les allers-retours qui s'annulent dans les totaux. L'écart entre les deux est essentiel : deux partis peuvent garder le même score alors que des centaines de milliers d'électeurs ont changé d'avis.\n\n**Les formes de la mobilité.** Elle ne se réduit pas au passage d'un candidat à un autre. Vie-publique.fr distingue aussi le vote intermittent (alterner vote et abstention) et le vote utile de dernière minute. Dans le panel Ipsos pour la Fondation Jean-Jaurès, le Cevipof et *Le Monde*, entre mi-octobre et début décembre 2021, 30 % des personnes interrogées avaient changé d'avis : 14 % avaient changé de candidat, et 16 % avaient changé d'intention de voter (9 % de l'abstention vers le vote certain, 7 % dans l'autre sens). Gilles Finchelstein souligne que ces mouvements se font surtout à l'intérieur de blocs (entre candidats de gauche, entre Emmanuel Macron et Valérie Pécresse, entre Marine Le Pen et Éric Zemmour) plutôt qu'au hasard. La mobilité a donc une structure.\n\n**Le déclin des grands partis de gouvernement.** Selon Brice Teinturier (Ipsos, *Cahiers français* n° 404, 2018), le total des candidats de la gauche et de la droite traditionnelles passe de 97,7 % des suffrages exprimés au premier tour de la présidentielle de 1981 à 79,4 % en 1995, 66 % en 2002, puis moins de 50 % en 2017. Le même auteur rapporte, d'après le panel Ipsos-Cevipof de 2012, que 51 % des électeurs avaient changé d'avis au moins une fois pendant les six derniers mois de campagne. Au premier tour de 2017, Benoît Hamon obtient 6,36 %, le plus mauvais score d'un candidat socialiste à une présidentielle depuis 1969 (AFP, Public Sénat). L'AFP note aussi qu'aucune majorité parlementaire n'a été reconduite depuis 1978, sauf celle de 2002-2007.\n\n**Le cadre comparé.** Alessandro Chiaramonte et Vincenzo Emanuele (*Italian Political Science Review*, 2019) ont étudié 324 élections dans 19 pays d'Europe occidentale depuis 1945. Ils concluent qu'un processus de **désinstitutionnalisation** des systèmes partisans est à l'œuvre depuis les années 1970, et que la stabilité dépend surtout de la structure des clivages et du nombre de partis. La France n'est donc pas une exception, mais un cas parmi d'autres.\n\n## Ce que la recherche discute\n\nLe désaccord porte sur l'interprétation, pas sur les chiffres.\n\nLa lecture par le **désalignement** (dealignment) y voit l'affaiblissement des loyautés partisanes héritées : le vote se désindexe de la classe et du clivage gauche-droite, devient plus individuel et plus sensible à la conjoncture et aux candidats. Teinturier va dans ce sens quand il décrit une élection devenue « un film » suivi jusqu'au bout par des électeurs autonomes.\n\nLa lecture par le **réalignement** soutient au contraire que l'instabilité de surface cache un nouvel espace stable. Florent Gougou et Simon Persico (*French Politics*, 2017), à partir de l'enquête électorale française de 2017, montrent un espace politique structuré par deux dimensions : une première oppose un pôle anti-immigration/autoritaire à un pôle pro-immigration/libertaire, une seconde un pôle écologiste/interventionniste à un pôle productiviste/néolibéral. Selon cette lecture, les électeurs bougent, mais dans un espace dont les axes sont durables.\n\nUne troisième position invite à attendre. Pierre Martin (dans *La déconnexion électorale*, Fondation Jean-Jaurès, 2017) constate l'émergence d'un système tripartite depuis les européennes de 2014, mais juge trop tôt pour parler d'un nouvel ordre électoral, des éléments de fragilité subsistant.\n\n## Ce qui reste incertain\n\nLes chiffres de mobilité varient selon l'élection, la période de mesure et l'outil : 30 % de « changeurs » en pré-campagne et 51 % sur six mois ne sont pas directement comparables. Il n'existe pas de consensus sur la question de savoir si la France connaît un réalignement durable ou une dérégulation structurelle. Enfin, une part de la mobilité est de l'indécision et non un changement d'allégeance : elle se règle souvent au dernier moment, comme le montre le cas de François Fillon en 2017, dont les intentions de vote passent de 29 % fin novembre 2016 à 18-20 % après février 2017 (Teinturier).\n",
+  "points_cles": [
+    "L'indice de Pedersen mesure la volatilité nette d'un scrutin à l'autre ; seul un panel électoral mesure les changements individuels.",
+    "Le total gauche et droite traditionnelles passe de 97,7 % en 1981 à moins de 50 % en 2017 au premier tour de la présidentielle (Teinturier).",
+    "La mobilité est structurée : elle se fait surtout à l'intérieur de blocs (panel Ipsos, 2021).",
+    "La recherche discute du sens : désinstitutionnalisation (Chiaramonte et Emanuele), nouvel espace politique (Gougou et Persico) ou nouvel ordre pas encore établi (Martin)."
+  ],
+  "positions": [
+    {
+      "position": "Désalignement et désinstitutionnalisation",
+      "argument": "Depuis les années 1970, les loyautés partisanes s'érodent dans les démocraties d'Europe occidentale. La stabilité des systèmes de partis dépend des clivages et du nombre de partis, et la France suit cette tendance générale.",
+      "auteurs": [
+        "Alessandro Chiaramonte",
+        "Vincenzo Emanuele",
+        "Brice Teinturier"
+      ]
+    },
+    {
+      "position": "Réalignement autour de nouvelles dimensions",
+      "argument": "L'instabilité apparente cache un espace politique structuré par deux axes, culturel (autoritaire contre libertaire, immigration) et économique-écologique, qui organisent durablement les choix des électeurs.",
+      "auteurs": [
+        "Florent Gougou",
+        "Simon Persico"
+      ]
+    },
+    {
+      "position": "Prudence : un nouvel ordre n'est pas encore établi",
+      "argument": "Une configuration tripartite semble apparue depuis 2014, mais il est trop tôt pour parler d'un nouvel ordre électoral, car des éléments de fragilité subsistent.",
+      "auteurs": [
+        "Pierre Martin"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Vie-publique.fr, « Qu'est-ce que la volatilité électorale ? » (fiche, mise à jour le 17 mars 2026)",
+      "url": "https://www.vie-publique.fr/fiches/23959-quest-ce-que-la-volatilite-electorale",
+      "niveau": "officiel",
+      "positionnement": "Site d'information institutionnel de la Direction de l'information légale et administrative (Dila) ; définitions et synthèse, non partisan."
+    },
+    {
+      "titre": "Chiaramonte A. et Emanuele V., « Towards turbulent times: measuring and explaining party system (de-)institutionalization in Western Europe (1945-2015) », Italian Political Science Review, 2019",
+      "url": "https://www.cambridge.org/core/journals/italian-political-science-review-rivista-italiana-di-scienza-politica/article/towards-turbulent-times-measuring-and-explaining-party-system-deinstitutionalization-in-western-europe-19452015/4FEB17E1253E0B47DCF0633BEAD52F95",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; seul le résumé a été consulté."
+    },
+    {
+      "titre": "Gougou F. et Persico S., « A new party system in the making? The 2017 French presidential election », French Politics, 15(3), 2017",
+      "url": "https://doi.org/10.1057/s41253-017-0044-7",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; seul le résumé a été consulté."
+    },
+    {
+      "titre": "Teinturier B., « Perception de la politique et vote : ce qui a changé », Cahiers français n° 404 (mai-juin 2018), publié sur Vie-publique.fr",
+      "url": "https://www.vie-publique.fr/parole-dexpert/268517-perception-de-la-politique-et-vote-ce-qui-change",
+      "niveau": "officiel",
+      "positionnement": "Analyse d'un dirigeant d'institut de sondage (Ipsos), publiée par la Documentation française ; données de sondage, interprétation de l'auteur."
+    },
+    {
+      "titre": "Finchelstein G., « Présidentielle 2022 : une forte mobilité électorale », Fondation Jean-Jaurès (mars 2022), panel Ipsos pour la Fondation Jean-Jaurès, le Cevipof et Le Monde",
+      "url": "https://www.jean-jaures.org/publication/presidentielle-2022-une-forte-mobilite-electorale/",
+      "niveau": "think_tank",
+      "positionnement": "Fondation Jean-Jaurès, think tank proche de la gauche social-démocrate ; les données du panel sont celles d'Ipsos."
+    },
+    {
+      "titre": "Gougou F. et Tiberj V. (dir.), La déconnexion électorale, Fondation Jean-Jaurès (présentation et synthèse, chapitre de Pierre Martin)",
+      "url": "https://www.jean-jaures.org/publication/la-deconnexion-electorale/",
+      "niveau": "think_tank",
+      "positionnement": "Fondation Jean-Jaurès, think tank proche de la gauche social-démocrate ; ouvrage collectif de chercheurs, seule la synthèse a été consultée."
+    },
+    {
+      "titre": "AFP / Public Sénat, « Macron à l'Élysée, les grands partis au tapis : en 2017, tout a changé » (17 décembre 2017)",
+      "url": "https://www.publicsenat.fr/actualites/politique/macron-a-l-elysee-les-grands-partis-au-tapis-en-2017-tout-a-change-80849",
+      "niveau": "presse",
+      "positionnement": "Dépêche d'agence reprise par la chaîne parlementaire Public Sénat."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Que mesure l'indice de Pedersen (1979) et quelle est sa limite principale ?",
+      "r": "La **volatilité nette** d'un scrutin à l'autre : la moitié de la somme des écarts de score de chaque parti. Limite : il masque les mouvements individuels qui s'annulent (deux partis stables peuvent cacher beaucoup de changements d'électeurs)."
+    },
+    {
+      "q": "Pourquoi un panel électoral mesure-t-il mieux la mobilité des électeurs qu'un sondage classique ?",
+      "r": "Il réinterroge **les mêmes personnes** du début à la fin de la campagne, donc il observe directement les changements individuels (Finchelstein, Fondation Jean-Jaurès, 2022)."
+    },
+    {
+      "q": "Quelle évolution du total des candidats de la gauche et de la droite traditionnelles au premier tour de la présidentielle entre 1981 et 2017, selon Brice Teinturier ?",
+      "r": "De **97,7 %** des suffrages exprimés en 1981 à **moins de 50 %** en 2017 (79,4 % en 1995, 66 % en 2002)."
+    },
+    {
+      "q": "Que concluent Chiaramonte et Emanuele (2019) sur les systèmes partisans d'Europe occidentale depuis 1945 ?",
+      "r": "Sur 324 élections dans 19 pays, un processus de **désinstitutionnalisation** est à l'œuvre depuis les années 1970 ; la stabilité dépend surtout de la structure des clivages et du nombre de partis."
+    }
+  ],
+  "question_reflexion": "Un électeur qui alterne entre deux candidats du même bloc (par exemple deux candidats de gauche) est-il « volatil » au même titre que celui qui passe de la gauche à l'extrême droite ? Que change votre réponse à la lecture du désalignement ou du réalignement ?",
+  "a_verifier": [
+    "La formule de l'indice de Pedersen (somme des écarts divisée par deux) est la définition standard, mais elle ne figure pas dans les pages consultées : à recouper avec Pedersen (1979, European Journal of Political Research).",
+    "Les articles de Chiaramonte et Emanuele et de Gougou et Persico n'ont été lus que dans leur résumé ; les attributions sont limitées à ce que les résumés affirment.",
+    "Le chiffre de 51 % de changeurs en 2012 est rapporté par Teinturier d'après le panel Ipsos-Cevipof, sans consultation du panel lui-même.",
+    "Le regroupement « gauche et droite traditionnelles » dans la série de Teinturier relève de son propre classement des candidats.",
+    "Aucune donnée de volatilité pour 2022 (législatives) et 2024 n'a été vérifiée ici ; elles ne sont donc pas utilisées."
+  ]
+}
