@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-05",
+  "type": "synthese",
+  "parcours": "Synthèse hebdomadaire : mesure de l'opinion, offre politique et majorités",
+  "titre": "De l'électeur mesuré à la majorité introuvable : le fil de la semaine du 29 novembre au 4 décembre 2026",
+  "resume": "Six leçons, un fil : mesurer un électorat mobile (sondages, volatilité, vote obligatoire), comprendre le rôle de l'offre politique (vote RN, accord Écologistes-LFI), puis voir ce que fait une assemblée sans majorité (49.3).",
+  "contenu_md": "## Le fil de la semaine\n\nDu 29 novembre au 4 décembre 2026, six leçons : le vote obligatoire (débat, 29 novembre), les sondages et la marge d'erreur (30), l'accord entre les Écologistes et LFI pour la présidentielle (1er décembre), la volatilité électorale (2), la délibération du Conseil des ministres sur le 49.3 (3) et les lectures concurrentes du vote d'extrême droite (4). Un fil les relie : **de l'électeur que l'on mesure à la majorité que l'on ne trouve pas**. La semaine part de l'opinion individuelle et arrive à la difficulté de gouverner.\n\n## Fil 1 : mesurer un électorat qui bouge\n\nUn sondage est une photographie : sa marge d'erreur (environ 3 points pour 1 000 personnes à 50 %) ne vaut strictement que pour un tirage aléatoire, alors que la France utilise surtout les quotas, redressés par le souvenir de vote. Jennings et Wlezien (2018) ne trouvent pas de dégradation de la précision sur longue période. Mais une photographie ne dit rien des trajectoires : l'indice de Pedersen mesure une volatilité **nette**, et seul un panel, qui réinterroge les mêmes personnes, observe les changements individuels. Le panel Ipsos pour la Fondation Jean-Jaurès (think tank plutôt à gauche), le Cevipof et *Le Monde* montre une mobilité forte mais surtout **à l'intérieur des blocs**.\n\nLe débat du 29 novembre ajoute une variable en amont : qui est mesuré dépend de qui vote. La recherche s'accorde pour dire que le vote obligatoire augmente la participation (Fowler, 2013, sur l'Australie) ; elle est partagée sur ses effets sur les résultats et les politiques publiques.\n\n## Fil 2 : l'offre politique façonne l'expression des préférences\n\nDeux leçons se répondent. Pour le vote RN, les lectures par la demande (perdants de la mondialisation chez Kriesi, réaction culturelle chez Norris et Inglehart, défiance chez Algan et ses coauteurs, compétition racialisée chez Faury) coexistent avec des lectures par l'offre : Mudde et Tiberj expliquent les variations de score par la capacité des partis à mobiliser des attitudes déjà présentes. Tiberj et Rouban divergent sur l'existence d'une droitisation de l'opinion : désaccord réel, non tranché.\n\nL'accord du 30 novembre 2026 entre les Écologistes et LFI est un cas d'offre recomposée par les appareils : soutien à Jean-Luc Mélenchon, 95 circonscriptions réservées, validation par les adhérents du 10 au 13 décembre (AFP). La leçon sur la volatilité indique ce qu'on peut en attendre et ce qu'on ne peut pas en conclure : si la mobilité est surtout intra-bloc, un accord déplace l'offre à l'intérieur d'un bloc, mais le report des électeurs écologistes reste une **hypothèse** (Baudot, 2026, sur l'hétérogénéité de l'électorat social-écologiste).\n\n## Fil 3 : quand la majorité est introuvable\n\nChiaramonte et Emanuele (2019) décrivent une désinstitutionnalisation des systèmes partisans d'Europe occidentale depuis les années 1970 ; en France, le total gauche et droite traditionnelles passe de 97,7 % en 1981 à moins de 50 % en 2017 au premier tour de la présidentielle (Teinturier). La leçon du 3 décembre montre l'effet institutionnel d'une assemblée sans majorité : la délibération sur le 49.3 n'est pas l'engagement de responsabilité, et l'outil sert moins à discipliner une majorité qu'à vérifier qu'aucune majorité ne se forme pour censurer. Relier fragmentation électorale et usage du 49.3 est ici une **hypothèse de lecture** de cette synthèse, cohérente avec les sources mais non démontrée par elles.\n\n## Faits, débats, valeurs\n\nFaits établis : les règles de la marge d'erreur, les scores historiques, la procédure du 49.3, les termes publiés de l'accord. Faits contestés : la hiérarchie des causes du vote RN, l'existence d'une droitisation, le sens de la volatilité (désalignement, réalignement ou attente). Jugements de valeur : faut-il contraindre au vote, faut-il préférer le 49.3, l'ordonnance ou la loi spéciale ? La synthèse ne les tranche pas.\n\n## À retenir\n\nUn électorat se lit à trois niveaux : ce qu'on en mesure (sondages, panels), ce que l'offre lui permet d'exprimer (partis, accords), et ce que les institutions font de sa fragmentation (49.3). Les suites (vote des adhérents écologistes du 10 au 13 décembre, nouvelle lecture du PLFSS le 7 décembre, délai budgétaire du 17 décembre) n'étaient pas connues à la rédaction.",
+  "points_cles": [
+    "Un sondage par quotas est une photographie sans marge d'erreur calculable au sens strict ; seul un panel observe les trajectoires individuelles, qui restent surtout internes aux blocs.",
+    "Les explications du vote RN combinent demande (mondialisation, culture, défiance, compétition racialisée) et offre (Mudde, Tiberj) ; la hiérarchie des facteurs reste débattue.",
+    "L'accord Écologistes-LFI du 30 novembre 2026 recompose l'offre à l'intérieur d'un bloc ; le report des électeurs est une hypothèse, pas un fait.",
+    "Relier fragmentation partisane et usage du 49.3 sans majorité est une hypothèse de lecture, cohérente avec la désinstitutionnalisation décrite par Chiaramonte et Emanuele."
+  ],
+  "sources": [
+    {
+      "titre": "Jennings & Wlezien, « Election polling errors across time and space », Nature Human Behaviour, 2018 (communiqué de l'université de Southampton)",
+      "url": "https://www.southampton.ac.uk/politics/news/2018/03/14-opinion-poll-errors.page",
+      "niveau": "academique",
+      "positionnement": "Science politique comparée ; revue à comité de lecture, lue via le communiqué universitaire."
+    },
+    {
+      "titre": "Chiaramonte A. et Emanuele V., « Towards turbulent times: measuring and explaining party system (de-)institutionalization in Western Europe (1945-2015) », Italian Political Science Review, 2019",
+      "url": "https://www.cambridge.org/core/journals/italian-political-science-review-rivista-italiana-di-scienza-politica/article/towards-turbulent-times-measuring-and-explaining-party-system-deinstitutionalization-in-western-europe-19452015/4FEB17E1253E0B47DCF0633BEAD52F95",
+      "niveau": "academique",
+      "positionnement": "Science politique comparée ; revue à comité de lecture."
+    },
+    {
+      "titre": "Gwendal Châton, « À droite toute ? », compte rendu de Vincent Tiberj, La droitisation française. Mythe et réalités (PUF, 2024), La Vie des idées, 15 janvier 2025",
+      "url": "https://laviedesidees.fr/Vincent-Tiberj-La-droitisation-francaise",
+      "niveau": "academique",
+      "positionnement": "Compte rendu universitaire ; présente une thèse discutée (Rouban soutient une lecture différente)."
+    },
+    {
+      "titre": "Vie publique, « Le recours à l'article 49.3 de la Constitution : dans quels cas ? »",
+      "url": "https://www.vie-publique.fr/fiches/19494-le-recours-larticle-493-de-la-constitution",
+      "niveau": "officiel",
+      "positionnement": "Site public d'information de la DILA ; descriptif."
+    },
+    {
+      "titre": "Compte rendu du Conseil des ministres du 2 décembre 2026",
+      "url": "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-02-12-2026",
+      "niveau": "officiel",
+      "positionnement": "Source gouvernementale ; fait foi pour la délibération, pas pour son interprétation."
+    },
+    {
+      "titre": "Pierre-Nicolas Baudot, « Présidentielle 2027 : qui peut rassembler la gauche sociale-écologique ? », The Conversation, 25 septembre 2026",
+      "url": "https://theconversation.com/presidentielle-2027-qui-peut-rassembler-la-gauche-sociale-ecologique-291179",
+      "niveau": "academique",
+      "positionnement": "Chercheur en science politique, format de vulgarisation."
+    },
+    {
+      "titre": "Finchelstein G., « Présidentielle 2022 : une forte mobilité électorale », Fondation Jean-Jaurès (mars 2022), panel Ipsos pour la Fondation Jean-Jaurès, le Cevipof et Le Monde",
+      "url": "https://www.jean-jaures.org/publication/presidentielle-2022-une-forte-mobilite-electorale/",
+      "niveau": "think_tank",
+      "positionnement": "Fondation Jean-Jaurès, think tank plutôt marqué à gauche ; données de panel Ipsos."
+    },
+    {
+      "titre": "AFP, « Présidentielle : accord entre LFI et les Écologistes, prêts à soutenir Mélenchon » (1er décembre 2026, via Orange Actualités)",
+      "url": "https://actu.orange.fr/politique/presidentielle-accord-entre-lfi-et-les-ecologistes-prets-a-soutenir-melenchon-CNT000002u84Y9.html",
+      "niveau": "presse",
+      "positionnement": "Dépêche d'agence ; termes de l'accord rapportés d'après les partis signataires."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Quel fil conducteur relie les leçons du 29 novembre au 4 décembre 2026 (vote obligatoire, sondages, accord Écologistes-LFI, volatilité, 49.3, vote RN) ?",
+      "r": "**De l'électeur mesuré à la majorité introuvable** : ce que l'on mesure de l'électorat, ce que l'offre politique lui permet d'exprimer, et ce que les institutions font de sa fragmentation."
+    },
+    {
+      "q": "Pourquoi une forte mobilité électorale n'implique-t-elle pas qu'un accord d'appareil, comme celui des Écologistes et de LFI (30 novembre 2026), transfère automatiquement des voix ?",
+      "r": "La mobilité observée par panel est surtout **intra-bloc** ; un accord recompose l'offre dans le bloc, mais l'électorat social-écologiste est **hétérogène** (Baudot, 2026) : le report reste une hypothèse."
+    },
+    {
+      "q": "Qu'appelle-t-on une explication du vote par l'offre, par opposition à une explication par la demande, à propos du vote RN ?",
+      "r": "Par la **demande** : les caractéristiques et attitudes des électeurs (mondialisation, culture, défiance). Par l'**offre** : la capacité des partis et des médias à **mobiliser** des attitudes déjà présentes (Mudde, Tiberj)."
+    },
+    {
+      "q": "Quelle hypothèse de lecture relie la désinstitutionnalisation des systèmes partisans (Chiaramonte et Emanuele, 2019) à l'usage du 49.3 en France ?",
+      "r": "La fragmentation rend les majorités **introuvables** ; le 49.3 sert alors moins à discipliner une majorité qu'à vérifier qu'aucune majorité ne se forme pour **censurer**. Hypothèse, non démontrée."
+    }
+  ],
+  "question_reflexion": "Pour l'accord Écologistes-LFI, quelles données (sondage ponctuel, panel, résultats électoraux) permettraient de tester si un report de voix a eu lieu, et lesquelles ne le permettraient pas ?",
+  "a_verifier": [
+    "Résultat du vote des adhérents des Écologistes (10-13 décembre 2026) et suite de la nouvelle lecture du PLFSS (7 décembre) : non connus à la rédaction ; recherche du 5 décembre sans nouvel élément.",
+    "Lien entre fragmentation partisane et usage du 49.3 : hypothèse de lecture de cette synthèse, non posée par les sources.",
+    "Chiffres repris des leçons précédentes (marge d'erreur, Teinturier, termes de l'accord), non recoupés à nouveau dans les sources originales.",
+    "Position de Luc Rouban sur la droitisation : mentionnée d'après la leçon du 4 décembre, sans source primaire citée ici."
+  ]
+}
