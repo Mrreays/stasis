@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-06",
+  "type": "debat",
+  "parcours": "Institutions",
+  "titre": "Faut-il supprimer le 49.3 ?",
+  "resume": "Le 49.3 permet d'adopter un texte sans vote, sauf censure par la majorité absolue de l'Assemblée. Faut-il le supprimer, le conserver ou l'encadrer ? Le débat oppose stabilité du gouvernement et pouvoir de délibération du Parlement, sans consensus académique sur la suppression.",
+  "contenu_md": "## La question et le cadre factuel\n\nFaut-il supprimer l'alinéa 3 de l'article 49 de la Constitution, le « 49.3 », ou le conserver ? La question revient à chaque budget sans majorité. Le 2 décembre 2026, le Conseil des ministres a délibéré sur la possibilité d'y recourir pour le PLF et le PLFSS 2027, ce qui ouvre la voie sans la décider (compte rendu du Conseil des ministres).\n\n**Faits établis.**\n- Le Premier ministre peut, après délibération du Conseil des ministres, engager la responsabilité du Gouvernement sur un texte. Celui-ci est alors considéré comme adopté, sauf si une motion de censure, déposée dans les 24 heures, est votée à la majorité des membres de l'Assemblée. Seuls les votes favorables sont comptés : les abstentions profitent donc au Gouvernement (Vie publique ; rapport n° 2407).\n- Depuis la révision du 23 juillet 2008, le 49.3 est utilisable sans limite sur les lois de finances et de financement de la Sécurité sociale, et sur un seul autre texte par session.\n- Vie publique compte 119 recours de 1958 à 2026. Sébastien Lecornu avait renoncé au 49.3 en octobre 2025, puis l'a engagé en janvier 2026 sur le PLF 2026.\n- Le Conseil constitutionnel juge que cette prérogative n'est soumise à aucune condition autre que celles du texte (rapport n° 2407).\n\n**Fait contesté : ce que le 49.3 « fait » aujourd'hui.** Les constitutionnalistes cités dans le rapport parlementaire de 2024 décrivent un changement d'usage. Autrefois, il servait surtout à discipliner une majorité rétive. Depuis 2022, il sert un gouvernement soutenu par une majorité seulement relative. Denis Baranger parle d'un « outil de gouvernement quasi minoritaire ». Qu'il s'agisse d'un détournement ou d'un retour à sa fonction d'origine (gouverner sans majorité claire) est l'un des points qui divisent.\n\n**Jugements de valeur.** Savoir s'il est légitime de faire adopter un budget sans vote, ou s'il est préférable qu'un gouvernement sans majorité tombe, relève de valeurs, pas de données.\n\n## Les trois positions\n\n**1. Supprimer l'alinéa 3.** Le rapport du député écologiste Jérémie Iordanoff (2024) y voit un instrument qui dispense le gouvernement de bâtir une majorité élargie. Il cite Nicolas Roussellier : le 49.3 devient un « management gouvernemental » de l'Assemblée. L'argument central est démocratique : le débat est parfois empêché avant même de commencer, alors que les parlements sont nés du consentement à l'impôt. Sur la stabilité, les partisans invoquent le droit de dissolution, que la réforme ne touche pas.\n\n**2. Le conserver en l'état.** Pour ses défenseurs, le 49.3 est le cœur de la rationalisation de 1958, pensée contre l'instabilité de la IVe République. Les élus de droite et du centre qui s'y opposent en commission soutiennent que, sans lui, un gouvernement sans majorité absolue ne pourrait plus faire adopter ses budgets. Le contrepoids existe : la motion de censure. Si aucune majorité alternative n'émerge, ce n'est pas le 49.3 qu'il faudrait accuser. Michel Debré lui-même estimait en 1958 qu'un usage répété menacerait l'autorité gouvernementale, ce qui sert aussi les partisans de l'encadrement.\n\n**3. L'encadrer sans le supprimer.** Cette voie médiane s'appuie sur la réforme de 2008 (restreindre l'usage plutôt que l'abolir). Les pistes évoquées varient : retenir le dernier texte voté par l'Assemblée plutôt que la version choisie par le Gouvernement ; instaurer une motion de censure constructive, que le rapporteur juge impraticable en France ; ou, pour le professeur Mathieu Carpentier (2024), revoir la jurisprudence sur le 49.3 partiel dans les lois de finances, qui vide de sa substance la discussion sur l'équilibre budgétaire.\n\n## Ce que dit la recherche\n\nIl n'existe pas de consensus académique sur la suppression. Les juristes s'accordent plutôt sur le diagnostic d'un usage devenu fréquent depuis 2022 et sur le fait que la révision de 2008 a laissé au Premier ministre une grande latitude. Tout le reste est une pesée de valeurs : stabilité de l'exécutif d'un côté, pouvoir de délibération du Parlement de l'autre.\n\n**Limite de cette fiche.** Les arguments des positions 1 et 2 viennent en grande partie d'acteurs politiques, donc de sources partisanes ; les travaux de Baranger et de Roussellier ne sont cités ici que via le rapport parlementaire.\n",
+  "points_cles": [
+    "Le 49.3 fait adopter un texte sans vote ; seule une motion de censure votée à la majorité des membres de l'Assemblée l'en empêche, et seuls les votes pour sont comptés.",
+    "Depuis 2008, usage libre sur les lois de finances et de financement de la Sécurité sociale, limité à un autre texte par session ; 119 recours de 1958 à 2026 selon Vie publique.",
+    "Les juristes décrivent un changement d'usage depuis 2022 : de la discipline d'une majorité au gouvernement d'une majorité relative.",
+    "Trois positions : supprimer, conserver, encadrer. Le désaccord de fond porte sur des valeurs, pas sur des chiffres."
+  ],
+  "positions": [
+    {
+      "position": "Supprimer l'alinéa 3 de l'article 49",
+      "argument": "Le 49.3 dispense le gouvernement de construire une majorité et peut empêcher le débat avant qu'il commence, y compris sur le budget, alors que le consentement à l'impôt fonde le Parlement. Il serait devenu un symbole de défiance. La stabilité resterait garantie par le droit de dissolution.",
+      "auteurs": [
+        "Jérémie Iordanoff (rapporteur, 2024) : acteur politique, source partisane",
+        "Nicolas Roussellier (cité dans le rapport)",
+        "Denis Baranger (cité dans le rapport)"
+      ]
+    },
+    {
+      "position": "Conserver le 49.3 en l'état",
+      "argument": "Le 49.3 est la pièce d'une rationalisation pensée contre l'instabilité de la IVe République. Avec une majorité seulement relative, il serait indispensable pour adopter un budget, et la motion de censure en est le contrepoids : si elle n'aboutit pas, c'est faute de majorité alternative. Ses défenseurs ajoutent qu'il est préférable de ne pas réviser la Constitution par petites touches.",
+      "auteurs": [
+        "Philippe Gosselin (LR, 2024) : acteur politique, source partisane",
+        "Intervenants de la commission des Lois (2024) : sources partisanes",
+        "Jean-Luc Warsmann (rapporteur de 2008, cité dans le rapport)"
+      ]
+    },
+    {
+      "position": "Encadrer sans supprimer",
+      "argument": "Plutôt que supprimer, on réduit son effet sur la délibération : retenir le dernier texte voté par l'Assemblée, revoir le 49.3 partiel sur les lois de finances, ou instaurer une motion de censure constructive (jugée impraticable en France par le rapporteur). La réforme de 2008 est présentée comme un précédent de restriction.",
+      "auteurs": [
+        "Mathieu Carpentier (Toulouse Capitole)",
+        "Emmanuelle Ménard (2024) : actrice politique, source partisane",
+        "Comité Balladur (2008, cité dans le rapport)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Vie publique, « Le recours à l'article 49.3 de la Constitution : dans quels cas ? »",
+      "url": "https://www.vie-publique.fr/fiches/19494-le-recours-larticle-493-de-la-constitution",
+      "niveau": "officiel",
+      "positionnement": "Information administrative (DILA), neutre ; source des chiffres de recours."
+    },
+    {
+      "titre": "Assemblée nationale, rapport n° 2407 de Jérémie Iordanoff sur la proposition de loi constitutionnelle pour un article 49 respectueux de la représentation nationale (27 mars 2024)",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/rapports/cion_lois/l16b2407_rapport-fond.pdf",
+      "niveau": "officiel",
+      "positionnement": "Document parlementaire riche en données et en auditions, mais le rapporteur (Écologistes) défend la suppression ; les débats en commission sont des sources partisanes. La commission a rejeté les articles 1 et 2."
+    },
+    {
+      "titre": "Mathieu Carpentier, « La jurisprudence sur l'ordre d'examen des parties et le recours partiel au 49.3 », Titre VII, hors-série, juillet 2024",
+      "url": "https://droit.cairn.info/revue-titre-vii-2024-juillet-page-61?lang=fr",
+      "niveau": "academique",
+      "positionnement": "Droit public, Toulouse Capitole ; revue du Conseil constitutionnel. Analyse juridique, portée limitée au 49.3 partiel sur les lois de finances."
+    },
+    {
+      "titre": "Denis Baranger, « Le nouveau visage de l'article 49-3 », Jus Politicum, 16 novembre 2022",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Droit public ; cité uniquement via le rapport n° 2407, article non lu directement."
+    },
+    {
+      "titre": "Jean-Jacques Urvoas, « Renoncer au 49.3 : qu'est-ce que ça change ? », Le Club des juristes, 3 octobre 2025",
+      "url": "https://www.leclubdesjuristes.com/politique/renoncer-au-49-3-quest-ce-que-ca-change-12307/",
+      "niveau": "think_tank",
+      "positionnement": "Club des juristes, think tank juridique pluraliste ; l'auteur est professeur de droit public et ancien garde des Sceaux (PS)."
+    },
+    {
+      "titre": "Compte rendu du Conseil des ministres du 2 décembre 2026",
+      "url": "https://www.info.gouv.fr/conseil-des-ministres/compte-rendu-du-conseil-des-ministres-du-02-12-2026",
+      "niveau": "partisan",
+      "positionnement": "Communication gouvernementale : établit la délibération du 2 décembre, mais le cadrage (« possibilité juridique ») est celui du gouvernement."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Selon l'article 49, alinéa 3, quelle majorité faut-il pour qu'une motion de censure fasse échouer le 49.3, et quel effet ont les abstentions ?",
+      "r": "Il faut la **majorité des membres** de l'Assemblée nationale, et seuls les votes favorables sont comptés : les abstentions **profitent au Gouvernement**."
+    },
+    {
+      "q": "Selon Denis Baranger (2022), en quoi l'usage du 49.3 depuis 2022 diffère-t-il de son usage passé ?",
+      "r": "Autrefois utilisé pour discipliner une majorité, il vise désormais à protéger un gouvernement soutenu seulement par une **majorité relative** (« outil de gouvernement quasi minoritaire »)."
+    }
+  ],
+  "question_reflexion": "Parmi les trois positions (supprimer, conserver, encadrer le 49.3), choisis celle qui te paraît la moins convaincante et défends-la en 5 phrases, avec son meilleur argument et une source mobilisable.",
+  "a_verifier": [
+    "Le nombre de recours : 119 (Vie publique, 1958-2026) ; le Club des juristes (octobre 2025) en compte 116 et le rapport de 2024 en compte 112 à sa date : écarts de date de comptage.",
+    "Le Club des juristes écrit que la limite de 2008 vaut « par législature » ; Vie publique et le rapport n° 2407 parlent d'un texte par session, ce qui est retenu ici.",
+    "Les arguments de la position 2 viennent de déclarations de députés en commission (2024) ; l'affirmation selon laquelle aucun budget n'aurait pu être adopté sans 49.3 depuis 2022 n'a pas été vérifiée.",
+    "Baranger et Roussellier ne sont cités que via le rapport n° 2407 (articles non lus) ; l'URL de Jus Politicum n'a pas été vérifiée.",
+    "La citation de Michel Debré sur l'usage répété du 49.3 est rapportée par le rapport n° 2407 (comité consultatif constitutionnel, 1958), non vérifiée dans l'original.",
+    "L'état de la procédure budgétaire au 6 décembre 2026 (usage effectif du 49.3) n'a pas été revérifié."
+  ]
+}
