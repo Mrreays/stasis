@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-09",
+  "type": "notion",
+  "parcours": "Idéologies",
+  "sujet_curriculum": "Le libéralisme politique et économique",
+  "titre": "Le libéralisme : limiter le pouvoir, libérer l'initiative, deux volets pas toujours alliés",
+  "resume": "Le libéralisme réunit une doctrine de limitation du pouvoir et une doctrine de la libre concurrence. Les deux se sont souvent alliés sans se confondre, et leur socle commun, la liberté « négative » de Berlin, est lui-même discuté.",
+  "contenu_md": "## La question\n\n« Libéral » désigne en France tantôt un défenseur du marché, tantôt un défenseur des droits individuels, et l'insulte comme l'étiquette changent de sens selon qui parle. La tradition intellectuelle, elle, distingue deux volets qui ne se recouvrent pas toujours : le **libéralisme politique** (limiter le pouvoir pour protéger l'individu) et le **libéralisme économique** (faire confiance à la libre concurrence et à l'initiative privée). Cette leçon ouvre le parcours « Idéologies » : elle pose les repères, sans trancher les débats de valeurs.\n\n## Ce qui est établi : origines et vocabulaire\n\nLe mot « libéralisme » est récent : selon Larousse, il apparaît au début du XIXe siècle, et Maine de Biran le définit en 1818 comme une doctrine favorable au développement des libertés. Les idées sont plus anciennes. Larousse présente Locke (*Deux traités du gouvernement*, 1690) comme le premier grand penseur du libéralisme politique : gouvernement par représentation, équilibre des pouvoirs, droits que l'État doit respecter. Cette lecture est classique, et d'autres noms s'y ajoutent dans les manuels, notamment Montesquieu pour la séparation des pouvoirs.\n\nLe volet économique se constitue au XVIIIe siècle. Les physiocrates (Quesnay, Dupont de Nemours) défendent un ordre naturel fondé sur la propriété et la liberté, et on leur attribue la formule « laissez faire, laissez passer ». Adam Smith publie en 1776 les *Recherches sur la nature et les causes de la richesse des nations*, et Jean-Baptiste Say son *Traité d'économie politique* en 1803. Larousse résume l'économie libérale en trois principes : primauté de l'intérêt personnel, libre concurrence, liberté d'entreprendre et d'embaucher.\n\n## Une notion centrale : la liberté « négative »\n\nLe fil qui relie les deux volets est une certaine idée de la liberté. Dans un essai fameux de 1958, Isaiah Berlin distingue la **liberté négative** (l'absence d'obstacles, de barrières ou de contraintes, c'est-à-dire le domaine où l'individu est laissé libre d'agir sans ingérence) et la **liberté positive** (la capacité de maîtriser sa propre vie et de réaliser ses fins). Selon la *Stanford Encyclopedia of Philosophy* (Ian Carter), le libéralisme présuppose en général la première, et Constant, Humboldt, Spencer et Mill sont rangés parmi ses tenants, Rousseau, Hegel, Marx et T. H. Green parmi les partisans de la seconde.\n\nCette distinction est elle-même discutée. MacCallum soutient en 1967 qu'il n'existe qu'un seul concept de liberté, de structure triadique (quelqu'un est libre de quelque contrainte pour faire quelque chose). Les républicains néo-romains (Pettit, Skinner) proposent une troisième voie, la liberté comme « non-domination ». C'est un point où la science politique et la philosophie ne s'accordent pas : il n'y a pas de consensus sur la bonne manière de définir la liberté.\n\n## Libéralisme politique et économique : liés, mais pas identiques\n\nLes deux volets peuvent s'allier ou se séparer. Larousse note que le libéralisme politique « se confond avec la démocratie » dans le sens où il suppose représentation et droits. Mais on peut défendre l'État de droit et le pluralisme sans souhaiter un marché peu régulé, et inversement. Larousse rappelle aussi que le libéralisme économique n'a jamais impliqué l'absence d'État : l'État y protège le jeu de la concurrence, parfois par le protectionnisme, comme avec les tarifs de Jules Méline.\n\nLe XXe siècle complique encore le tableau. Face à la crise des années 1930, des auteurs cherchent à rénover le libéralisme : le colloque de 1938 autour de Walter Lippmann réunit notamment Hayek, Mises et Rueff, et la Société du Mont-Pèlerin naît après la guerre (Larousse). La question de savoir si le « néolibéralisme » est une continuité ou une rupture sera traitée dans une leçon ultérieure du parcours.\n\n## Les grandes familles et leurs meilleurs arguments\n\nLes trois positions détaillées dans la section « positions » sont celles que défendent le plus sérieusement leurs tenants ; la leçon ne tranche pas entre elles. Les noms d'auteurs sont des repères de lecture, et chaque position est à confronter aux textes eux-mêmes.\n\n## Ce qui est incertain ou discuté\n\nLe périmètre du mot varie selon les pays : aux États-Unis, *liberal* désigne plutôt la gauche progressiste, en France le terme est souvent employé comme une étiquette économique. Les historiens discutent aussi du poids respectif de Locke, Montesquieu, Smith ou Constant dans la formation de la doctrine, et de la date à partir de laquelle on peut parler d'un « libéralisme » constitué. Enfin, la relation entre libéralisme politique et économique est un objet de débat empirique et normatif, non un fait acquis.\n",
+  "points_cles": [
+    "Le mot « libéralisme » date du début du XIXe siècle (Maine de Biran, 1818, selon Larousse), mais les idées remontent à Locke (1690) et aux physiocrates, puis à Adam Smith (1776) et J.-B. Say (1803).",
+    "On distingue un libéralisme politique (droits, représentation, équilibre des pouvoirs) et un libéralisme économique (intérêt personnel, libre concurrence, liberté d'entreprendre).",
+    "Pour Berlin (1958), la liberté négative est l'absence d'obstacles ; le libéralisme la présuppose en général, mais la distinction est contestée (MacCallum 1967, Pettit et Skinner).",
+    "Le libéralisme économique n'a jamais exclu un rôle de l'État : protection de la concurrence, protectionnisme (Méline), débats de 1938 autour de Lippmann."
+  ],
+  "positions": [
+    {
+      "position": "Libéralisme classique et libertarien : marché et propriété d'abord",
+      "argument": "La liberté individuelle suppose la propriété et la libre coopération par l'échange ; l'État doit rester minimal, car l'intervention publique réduit les libertés et gaspille l'information dispersée dans le marché.",
+      "auteurs": [
+        "Friedrich Hayek",
+        "Robert Nozick"
+      ]
+    },
+    {
+      "position": "Libéralisme égalitaire : des droits réels exigent des ressources",
+      "argument": "Les libertés formelles ne valent que si chacun dispose des moyens de les exercer ; une société libérale peut donc justifier une redistribution et des services publics au nom même de l'égale liberté.",
+      "auteurs": [
+        "John Rawls",
+        "Amartya Sen"
+      ]
+    },
+    {
+      "position": "Critique républicaine et socialiste : la liberté comme non-domination ou émancipation collective",
+      "argument": "La liberté « négative » ignore les rapports de pouvoir privés (employeur, propriétaire) ; être libre, c'est ne pas dépendre de la volonté arbitraire d'autrui, ce qui appelle des institutions et des droits sociaux.",
+      "auteurs": [
+        "Philip Pettit",
+        "Quentin Skinner"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Ian Carter, « Positive and Negative Liberty », Stanford Encyclopedia of Philosophy (révision substantielle du 19 novembre 2021 ; édition Summer 2026)",
+      "url": "https://plato.stanford.edu/archives/sum2026/entries/liberty-positive-negative/",
+      "niveau": "academique",
+      "positionnement": "Encyclopédie philosophique à comité éditorial universitaire ; lue en partie seulement (40 000 caractères sur 89 000), les passages sur MacCallum et la liberté républicaine reposent sur un résumé à revérifier"
+    },
+    {
+      "titre": "Larousse, notice « libéralisme » (non signée, non datée)",
+      "url": "https://www.larousse.fr/encyclopedie/divers/lib%C3%A9ralisme/65750",
+      "niveau": "presse",
+      "positionnement": "Encyclopédie généraliste non partisane ; source de référence mais non académique, dates et attributions à recouper avec des manuels"
+    },
+    {
+      "titre": "Isaiah Berlin, « Two Concepts of Liberty » (1958), repris dans Four Essays on Liberty, 1969",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Texte primaire, cité ici d'après la SEP ; je n'ai pas lu l'original"
+    },
+    {
+      "titre": "Pierre Manent, Histoire intellectuelle du libéralisme, Calmann-Lévy, 1987",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Ouvrage de philosophie politique d'un auteur d'orientation plutôt libérale-conservatrice ; non consulté, référence de lecture seulement"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Quelle distinction Isaiah Berlin fait-il dans son essai de 1958 sur la liberté ?",
+      "r": "**Liberté négative** : absence d'obstacles ou de contraintes. **Liberté positive** : capacité de maîtriser sa vie et de réaliser ses fins."
+    },
+    {
+      "q": "Quels sont, selon Larousse, les trois principes du libéralisme économique ?",
+      "r": "Primauté de l'intérêt personnel, libre concurrence, liberté d'entreprendre et d'embaucher."
+    },
+    {
+      "q": "Quel ouvrage de Locke (1690) est présenté comme fondateur du libéralisme politique ?",
+      "r": "Les *Deux traités du gouvernement* : représentation, équilibre des pouvoirs, droits que l'État doit respecter."
+    },
+    {
+      "q": "Que soutient MacCallum en 1967 à propos de la distinction de Berlin ?",
+      "r": "Qu'il n'existe qu'un seul concept de liberté, à structure triadique : un agent, libre de certaines contraintes, pour faire quelque chose."
+    }
+  ],
+  "question_reflexion": "Peut-on défendre la liberté individuelle sans défendre la liberté du marché, et inversement ? Formulez en cinq lignes le meilleur argument pour chaque réponse.",
+  "a_verifier": [
+    "Maine de Biran 1818 et les dates des physiocrates sont tirés de Larousse seul ; à recouper avec un manuel d'histoire des idées.",
+    "Le rôle de Montesquieu et de Constant est mentionné de façon générale ; leurs textes n'ont pas été relus.",
+    "La SEP n'a été lue qu'en partie : MacCallum, Pettit et Skinner reposent sur un résumé automatique.",
+    "Les attributions d'auteurs aux trois positions (Hayek, Nozick, Rawls, Sen, Pettit, Skinner) sont des repères à vérifier dans les textes.",
+    "Le texte de Benjamin Constant (1819) et l'ouvrage de Manent n'ont pas pu être consultés (accès bloqué) ; ils ne sont pas cités dans le contenu."
+  ]
+}
