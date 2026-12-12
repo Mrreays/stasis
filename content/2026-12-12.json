@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-12",
+  "type": "synthese",
+  "parcours": "Synthèse hebdomadaire : idées, électorats et majorités",
+  "titre": "Sous les étiquettes, des coalitions à construire : le fil de la semaine du 6 au 11 décembre 2026",
+  "resume": "Libéralisme, socialisme, jeunesse, gauche, majorité : la semaine montre des ensembles composites. Avec une mise à jour sur le rejet des motions de censure du 11 décembre et les nouveaux 49.3.",
+  "contenu_md": "## Le fil de la semaine\n\nDu 6 au 11 décembre 2026, six séances : faut-il supprimer le 49.3 (débat, 6 décembre), le vote des jeunes (7), la coordination des candidatures à gauche (8), le libéralisme (9), le budget de la Sécurité sociale (10), le socialisme et la social-démocratie (11). Un fil les relie : **sous une même étiquette, des ensembles composites, qu'il faut assembler pour peser**. La « jeunesse », la « gauche », le « libéralisme » ou la « majorité » ne sont pas des blocs donnés.\n\n## Fil 1 : des mots qui recouvrent plusieurs choses\n\nLe libéralisme réunit une doctrine de limitation du pouvoir et une doctrine de la libre concurrence, alliées sans se confondre. Le socialisme se définit au minimum par le contrôle social et démocratique des moyens de production, à distinguer de l'étatisme ; la social-démocratie a évolué vers la réforme de l'économie de marché, de Bernstein (1899) à Bad Godesberg (1959).\n\nLes deux leçons se croisent sur la **liberté**. Berlin (1958) oppose liberté négative (absence d'obstacles) et liberté positive (maîtrise de sa vie). La critique républicaine propose une troisième voie, la non-domination, que l'on retrouve parmi les valeurs invoquées par les socialistes : un salarié peut n'être empêché de rien par l'État et dépendre pourtant d'une volonté arbitraire. Il n'existe pas de consensus sur la bonne définition de la liberté.\n\n## Fil 2 : des électorats qui ne s'additionnent pas\n\nChez les jeunes, la moyenne masque de forts écarts : selon l'Insee, en 2022, parmi les 18-29 ans hors étudiants, 50 % des sans-diplôme n'avaient voté à aucun tour de la présidentielle ni des législatives, contre 17 % des diplômés du supérieur. La recherche discute toujours de la part de l'âge et de celle de la génération.\n\nÀ gauche, les meetings séparés des 5 et 6 décembre posent un problème de coordination. Additionner des intentions de vote ne dit pas ce qu'obtiendrait un candidat unique. Le dilemme de Przeworski, élargir son électorat au risque de diluer son identité, porte sur un parti et les classes sociales, non sur des candidatures. Le rapprochement est une **hypothèse de lecture** : dans les deux cas, agréger a un coût possible.\n\n## Fil 3 : gouverner sans majorité\n\nLe débat du 6 décembre opposait suppression, maintien et encadrement du 49.3. La semaine en a donné une illustration. Selon Huber (1996), la question de confiance offre au Premier ministre un fort pouvoir sur le contenu des textes ; sans majorité, il lui faut encore éviter qu'une majorité se forme contre lui.\n\n**Ce qui a changé depuis la leçon du 10 décembre.** Le 11, les deux motions de censure sur le budget de la Sécu ont été rejetées : **125 voix** pour celle de LFI, des Écologistes et des communistes, **172** pour celle du PS, pour **288** requises (LCP). Aucun député extérieur à la gauche n'a voté l'une ou l'autre. Le Premier ministre a aussitôt engagé de nouveaux 49.3, sur la deuxième partie du PLFSS puis sur la partie recettes du budget de l'État (AFP).\n\nSur ce second texte, le député RN Jean-Philippe Tanguy estime qu'il n'y a pas de raison de censurer, sous réserve des modifications annoncées (source partisane). La gauche dénonce une complicité du RN avec l'exécutif (source partisane).\n\n## Faits, débats, valeurs\n\n**Faits établis** : les scores des motions du 11 décembre, les écarts de participation mesurés par l'Insee, les jalons historiques.\n**Débats ouverts** : effet d'âge ou de génération ; ampleur du vote utile ; causes du recul social-démocrate ; sens de l'usage du 49.3 depuis 2022.\n**Jugements de valeur** : quelle liberté privilégier, faut-il se rassembler, est-il légitime d'adopter un budget sans vote. La synthèse ne les tranche pas.\n\n## À suivre\n\nÀ la date de rédaction : de nouvelles motions de censure doivent être examinées le lundi 14 décembre ; l'AFP évoque une adoption définitive des budgets espérée le 18 ; le résultat du vote des adhérents écologistes (10 au 13 décembre) sur l'accord avec LFI n'était pas connu.",
+  "points_cles": [
+    "Libéralisme et socialisme recouvrent chacun plusieurs projets ; la définition de la liberté reste discutée.",
+    "La jeunesse et la gauche ne sont pas des blocs : moyennes et additions de scores masquent des écarts.",
+    "Le 11 décembre 2026, les motions de censure sur la Sécu recueillent 125 et 172 voix pour 288 requises ; de nouveaux 49.3 suivent.",
+    "Sans majorité, le 49.3 donne la main sur le texte à condition qu'aucune majorité ne se forme pour censurer."
+  ],
+  "sources": [
+    {
+      "titre": "LCP, « Budget de la Sécu : qui a voté, ou pas, les motions de censure de la gauche », 11 décembre 2026",
+      "url": "https://lcp.fr/actualites/budget-de-la-secu-qui-a-vote-ou-pas-les-motions-de-censure-de-la-gauche-rejetees-par-l",
+      "niveau": "presse",
+      "positionnement": "Chaîne parlementaire de l'Assemblée nationale"
+    },
+    {
+      "titre": "AFP (via Boursorama), « Budget : le risque de censure s'éloigne », 11 décembre 2026",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/budget-le-risque-de-censure-s-eloigne-lecornu-estime-que-la-crise-financiere-aussi-f31d2d1fbd1fccde4afa360601389bd0",
+      "niveau": "presse",
+      "positionnement": "Dépêche d'agence"
+    },
+    {
+      "titre": "Insee Première n° 1929, « Vingt ans de participation électorale », 17 novembre 2022",
+      "url": "https://www.insee.fr/fr/statistiques/6658143",
+      "niveau": "officiel",
+      "positionnement": "Statistique publique"
+    },
+    {
+      "titre": "John D. Huber, « The Vote of Confidence in Parliamentary Democracies », American Political Science Review, 90(2), 1996",
+      "url": "https://gente.itam.mx/emagar/ep3/lecturas/democParlamentaria/HuberConfidVoteApsr1996.pdf",
+      "niveau": "academique",
+      "positionnement": "Science politique, modèle théorique"
+    },
+    {
+      "titre": "Ian Carter, « Positive and Negative Liberty », Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/archives/sum2026/entries/liberty-positive-negative/",
+      "niveau": "academique",
+      "positionnement": "Encyclopédie philosophique universitaire"
+    },
+    {
+      "titre": "« Socialism », Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/socialism/",
+      "niveau": "academique",
+      "positionnement": "Encyclopédie philosophique universitaire"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "En quoi la liberté comme « non-domination » diffère-t-elle de la liberté négative, et pourquoi intéresse-t-elle des socialistes ?",
+      "r": "La liberté négative est l'**absence d'obstacles** ; la non-domination exige de **ne pas dépendre d'une volonté arbitraire**, même si elle n'intervient pas. Elle permet de critiquer la dépendance du salarié envers l'employeur."
+    },
+    {
+      "q": "Quel a été le résultat des deux motions de censure de gauche sur le budget de la Sécu le 11 décembre 2026 ?",
+      "r": "Rejetées : **125 voix** (LFI, Écologistes, communistes) et **172 voix** (PS), pour **288** requises."
+    },
+    {
+      "q": "En quoi le dilemme électoral de Przeworski diffère-t-il du problème de coordination entre candidats à une présidentielle ?",
+      "r": "Przeworski : **un parti** doit élargir son électorat à d'autres classes au risque de diluer son identité. Coordination : **plusieurs candidats** proches risquent de se disperser quand les places qualificatives sont limitées."
+    },
+    {
+      "q": "Pourquoi la moyenne « les jeunes s'abstiennent » est-elle trompeuse, d'après les données Insee de 2022 ?",
+      "r": "Le diplôme pèse lourd : chez les 18-29 ans hors étudiants, **50 %** des sans-diplôme n'ont voté à aucun tour de la présidentielle ni des législatives, contre **17 %** des diplômés du supérieur."
+    }
+  ],
+  "question_reflexion": "Choisissez une étiquette de la semaine (libéral, socialiste, jeunes, gauche, majorité) : quelles différences internes cache-t-elle, et à quelles conditions reste-t-il utile de l'employer ?",
+  "a_verifier": [
+    "Scores des motions du 11 décembre : repris de LCP, scrutins publics de l'Assemblée non consultés.",
+    "Second 49.3 du 11 décembre : l'AFP parle de la partie « recettes » du budget de l'État ; texte officiel non consulté.",
+    "Déficit public visé pour 2027 : l'AFP du 11 décembre mentionne 5 %, des dépêches antérieures 5,1 % ou 5,2 % ; non repris dans le contenu, à clarifier.",
+    "Examen des motions le 14 décembre et adoption espérée le 18 : calendrier annoncé, pas acquis.",
+    "Résultat du vote des adhérents écologistes : non connu à la rédaction.",
+    "Le rapprochement entre Przeworski et la coordination à gauche est une interprétation de cette synthèse, non démontrée par les sources."
+  ]
+}
