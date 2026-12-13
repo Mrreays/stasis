@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-13",
+  "type": "debat",
+  "parcours": "Économie politique",
+  "titre": "Faut-il indexer toutes les pensions sur l'inflation ?",
+  "resume": "Le budget 2027 retient finalement l'indexation complète des pensions, en plafonnant un avantage fiscal des retraités. Indexer, sous-indexer, taxer ou changer de règle : la recherche chiffre les effets, sans dire qui doit porter l'effort.",
+  "contenu_md": "## La question\n\nFaut-il revaloriser toutes les pensions au rythme des prix, ou demander aux retraités une part de l'effort budgétaire ? Le budget 2027 a posé le problème. Le projet initial prévoyait une désindexation partielle, censée économiser près de 4 milliards d'euros. Le 8 décembre 2026, le gouvernement a finalement retenu l'indexation de toutes les pensions sur l'inflation, combinée à un plafond de 1 000 euros pour l'abattement fiscal de 10 % des retraités (4 439 euros aujourd'hui), reprenant pour l'essentiel la solution du Sénat (Public Sénat). Au moment d'écrire, les budgets ne sont pas définitivement adoptés.\n\n## Cadre factuel\n\n**La règle.** Les pensions liquidées (déjà en cours de versement) suivent les prix, depuis 1987 dans le privé et 2003 dans la fonction publique (Insee, 2025). Les salaires, eux, progressent en général plus vite, grâce aux gains de productivité. Protéger le pouvoir d'achat d'une pension n'est donc pas maintenir sa position par rapport aux salaires.\n\n**Le niveau de vie.** En 2023, le niveau de vie moyen des retraités (2 473 euros par mois et par unité de consommation) était à peu près celui de l'ensemble de la population (2 468 euros). Leur taux de pauvreté était de 10,5 %, contre 15,4 % pour l'ensemble (secrétariat général du COR, 2026). Ces moyennes ne disent rien des écarts entre retraités.\n\n**La dépense.** Les retraites représentaient 14,1 % du PIB en 2025, avec un déficit de 5,1 milliards d'euros (COR, rapport de juin 2026). Dans son scénario de référence, le COR projette un niveau de vie relatif des retraités ramené à 90,3 % en 2070.\n\n**Un chiffre contesté : le déficit.** Une étude de la Fondapol (novembre 2026) l'évalue à 38,6 milliards pour 2025, en ne comptant pas comme des recettes les subventions d'équilibre de l'État. L'écart tient à une convention comptable, qui est elle-même l'objet du débat.\n\n## Ce que la recherche établit\n\n**Qui perd avec une sous-indexation ?** L'Institut des politiques publiques (Aubert, Tô, Tochev, juin 2026) compare des mesures économisant chacune 1 milliard d'euros. Une sous-indexation uniforme fait perdre 99 % des retraités et pèse un peu plus, en proportion du niveau de vie, sur les modestes (environ 0,2 % en bas, 0,1 % en haut). Cibler les pensions au-dessus de la médiane protège largement le bas de la distribution : 64 % des retraités perdent. La simulation est statique, limitée aux régimes de base, et ne traite pas la pauvreté.\n\n**Un effet de génération.** Selon les mêmes auteurs, une sous-indexation ne touche que les pensions en cours : un nouveau retraité en subit tout l'effet, celui qui liquide juste après y échappe. Ils jugent donc la mesure cohérente seulement si le niveau des pensions à la liquidation est aussi ajusté.\n\n**Une règle sensible à la croissance.** Plus la productivité est forte, plus l'indexation sur les prix réduit le poids des pensions ; plus elle est faible, moins elle le réduit (Blanchet, Bozio et Rabaté, 2015 ; Insee, 2025). Avec une productivité de 0,7 % par an, l'Insee projette des dépenses de 13,1 % du PIB en 2070 avec les prix, contre environ 16 % avec une indexation sur les salaires (12,5 % en 2023, dans ce modèle).\n\n**Pas de consensus sur la bonne règle.** Ces travaux chiffrent des arbitrages. Ils ne disent pas qui doit payer : cela relève d'un jugement de valeur sur l'équité entre générations, entre retraités, et sur la parole donnée.\n\n## Le lien avec la semaine\n\n« Les retraités » forment, comme « les jeunes » ou « la gauche », un ensemble composite. La mesure retenue déplace une partie de l'effort de la pension vers l'impôt, donc vers d'autres retraités. Christine Lavarde (LR), rapporteure générale au Sénat, la juge bien plus protectrice pour les petites pensions ; Sandrine Runel (PS), rapporteure à l'Assemblée, juge insatisfaisants la suppression de l'abattement comme son plafonnement. Ce sont des positions partisanes.\n",
+  "points_cles": [
+    "Les pensions en cours suivent les prix : leur pouvoir d'achat est protégé, mais elles décrochent des salaires quand ceux-ci progressent plus vite.",
+    "En 2023, le niveau de vie moyen des retraités égalait à peu près celui de l'ensemble de la population, avec un taux de pauvreté inférieur (10,5 % contre 15,4 %).",
+    "Selon l'IPP, une sous-indexation uniforme touche presque tous les retraités ; la cibler protège les modestes et concentre l'effort sur les autres.",
+    "Le choix de qui doit contribuer relève de valeurs : aucun consensus académique ne désigne la bonne règle."
+  ],
+  "positions": [
+    {
+      "position": "Indexer intégralement toutes les pensions",
+      "argument": "La pension est un revenu sur lequel le retraité, qui ne peut guère le compléter, doit pouvoir compter : la règle prévisible évite d'en faire une variable d'ajustement annuelle. Les prix ne garantissent déjà qu'un pouvoir d'achat, pas la parité avec les salaires, et le COR projette un recul relatif. Une sous-indexation frappe en outre inégalement des générations voisines.",
+      "auteurs": [
+        "UNSA Retraités (syndicat, source partisane ; prise de position de 2024)",
+        "IPP, 2026, pour le seul argument de l'inégalité entre générations (l'étude ne recommande rien)"
+      ]
+    },
+    {
+      "position": "Sous-indexer temporairement, de façon uniforme ou ciblée",
+      "argument": "Avec un niveau de vie moyen proche de celui de l'ensemble de la population et un système déficitaire, il serait équitable de ne pas faire porter l'ajustement aux seuls actifs, par les cotisations ou la dette. Le gain budgétaire est rapide, et un ciblage au-dessus de la pension médiane protège largement les modestes. Relever l'âge de départ seul ne suffirait pas.",
+      "auteurs": [
+        "Bertrand Martinot, Fondapol, 2026 (think tank plutôt à droite, favorable à la capitalisation)",
+        "Institut Montaigne (plutôt libéral ; propositions connues via un relais de presse)",
+        "IPP, 2026, pour les effets du ciblage (sans recommandation)"
+      ]
+    },
+    {
+      "position": "Maintenir l'indexation, faire contribuer par l'impôt",
+      "argument": "L'effort peut suivre les capacités contributives plutôt que le seul montant de la pension : en réduisant l'abattement de 10 %, on garde la promesse d'indexation et l'on épargne les retraités peu ou pas imposés. Ses limites sont que l'effort porte sur une partie des retraités seulement et que son rendement pour la combinaison retenue n'est pas chiffré dans la source lue.",
+      "auteurs": [
+        "Christine Lavarde (LR, 2026) : actrice politique, source partisane",
+        "Gouvernement Lecornu (compromis du 8 décembre 2026) : source partisane"
+      ]
+    },
+    {
+      "position": "Changer de règle d'indexation",
+      "argument": "Ni la désindexation votée chaque année ni le simple suivi des prix ne règlent la dépendance à la croissance. Une règle stable, liée aux salaires et corrigée de la démographie, ou ajustant le niveau à la liquidation, partagerait les aléas entre actifs et retraités. Elle peut toutefois réduire le pouvoir d'achat des retraités si les salaires stagnent et que la démographie se dégrade.",
+      "auteurs": [
+        "Didier Blanchet (Telos, 2024)",
+        "Blanchet, Bozio et Rabaté (2015)",
+        "Chabaud, Olivia, Rubin et Blanchet, Insee Analyses n° 109 (2025), pour le chiffrage"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Institut des politiques publiques, P. Aubert, M. Tô et T. Tochev, « Sous-indexer les retraites : impacts redistributifs et enjeux de pilotage », Perspectives budgétaires 2027 (juin 2026)",
+      "url": "https://www.ipp.eu/wp-content/uploads/2026/06/Chapitre_Desindexation_retraite___Rapport_Perspectives_Budgetaires_2027-3.pdf",
+      "niveau": "academique",
+      "positionnement": "Institut de recherche en évaluation des politiques publiques ; microsimulation statique, sans recommandation."
+    },
+    {
+      "titre": "D. Blanchet, A. Bozio et S. Rabaté, « Quelles options pour réduire la dépendance à la croissance du système français de retraite ? » (document de travail, 2015)",
+      "url": "https://www.parisschoolofeconomics.com/bozio-antoine/fr/documents/BlanchetBozioRabate2016_wp.pdf",
+      "niveau": "academique",
+      "positionnement": "Économie des retraites ; document de travail."
+    },
+    {
+      "titre": "Insee Analyses n° 109, « Quelles règles d'indexation des retraites pour diminuer la sensibilité du système à la croissance ? » (avril 2025)",
+      "url": "https://www.insee.fr/fr/statistiques/8563753",
+      "niveau": "officiel",
+      "positionnement": "Statistique publique ; projections, pas prévisions."
+    },
+    {
+      "titre": "Conseil d'orientation des retraites, rapport annuel (juin 2026)",
+      "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/RA_2026_def.pdf",
+      "niveau": "officiel",
+      "positionnement": "Instance publique d'expertise pluraliste."
+    },
+    {
+      "titre": "Secrétariat général du COR, document n° 2 sur le niveau de vie des retraités (5 février 2026)",
+      "url": "https://www.cor-retraites.fr/sites/default/files/2026-02/Doc_02_Niveau%20vie%20des%20retrait%C3%A9s_SGCOR.pdf",
+      "niveau": "officiel",
+      "positionnement": "Document de travail qui n'engage pas le Conseil."
+    },
+    {
+      "titre": "Public Sénat, « Niveau des retraites en 2027 : le gouvernement retient la position adoptée par le Sénat » (8 décembre 2026)",
+      "url": "https://www.publicsenat.fr/actualites/politique/niveau-des-retraites-en-2027-le-gouvernement-retient-la-position-adoptee-par-le-senat",
+      "niveau": "presse",
+      "positionnement": "Chaîne parlementaire."
+    },
+    {
+      "titre": "Didier Blanchet, « Indexation des retraites sur les prix : faut-il revoir les règles ? », Telos (18 novembre 2024)",
+      "url": "https://www.telos-eu.com/fr/economie/indexation-des-retraites-sur-les-prix-faut-il-revo.html",
+      "niveau": "think_tank",
+      "positionnement": "Plateforme d'analyse ; texte d'économiste, non évalué par les pairs."
+    },
+    {
+      "titre": "Bertrand Martinot, « Les retraites et la crise des finances publiques : scénarios d'ajustement », Fondapol (novembre 2026)",
+      "url": "https://www.fondapol.org/etude/les-retraites-et-la-crise-des-finances-publiques-scenarios-dajustement/",
+      "niveau": "think_tank",
+      "positionnement": "Plutôt à droite (se dit libéral, progressiste et européen) ; auteur favorable à la capitalisation."
+    },
+    {
+      "titre": "Le Tribunal du Net, relais des propositions de l'Institut Montaigne (8 octobre 2026)",
+      "url": "https://www.letribunaldunet.fr/argent/institut-montaigne-retraites-100-jours-abattement-csg.html",
+      "niveau": "presse",
+      "positionnement": "Site généraliste, faible autorité ; sert seulement à signaler la position d'un think tank plutôt libéral."
+    },
+    {
+      "titre": "UNSA Retraités, « Revalorisation des pensions, désindexation plutôt que report, inacceptable dans les deux cas » (novembre 2024)",
+      "url": "https://retraites.unsa.org/revalorisation-des-pensions-desindexation-plutot-que-report-inacceptable-dans",
+      "niveau": "partisan",
+      "positionnement": "Organisation syndicale de retraités."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Pourquoi une pension indexée sur les prix peut-elle « décrocher » alors que son pouvoir d'achat est maintenu ?",
+      "r": "Parce que les **salaires** progressent en général plus vite que les prix (gains de productivité) : la pension garde son pouvoir d'achat mais **perd en niveau relatif**."
+    },
+    {
+      "q": "Selon l'IPP (juin 2026), quel effet redistributif a une sous-indexation uniforme des pensions, et que change un ciblage au-dessus de la pension médiane ?",
+      "r": "Uniforme : presque tous les retraités perdent (99 %) et les **modestes un peu plus** en proportion. Ciblée : le bas de la distribution est **largement protégé** (64 % de perdants), à économie égale."
+    }
+  ],
+  "question_reflexion": "Parmi les quatre positions (indexation intégrale, sous-indexation, contribution par l'impôt, nouvelle règle), choisis celle qui te paraît la moins convaincante et défends-la en 5 phrases, avec son meilleur argument et une source mobilisable.",
+  "a_verifier": [
+    "Issue des motions de censure annoncées pour le 14 décembre 2026 et adoption définitive des budgets : le dispositif sur les pensions peut encore évoluer.",
+    "Rendement de la combinaison retenue (indexation complète et abattement plafonné à 1 000 euros) : non chiffré dans la source lue ; les « près de 4 milliards » portent sur la désindexation du projet initial.",
+    "Fondapol (38,6 Md€) et COR (5,1 Md€) n'emploient pas la même convention sur les contributions de l'État ; à ne pas comparer directement.",
+    "Insee Analyses n° 109 : seules les premières sections ont été lues en texte intégral. Les ratios de dépense de l'Insee (12,5 % en 2023) et du COR (14,1 % en 2025) reposent sur des champs ou modèles différents.",
+    "Position de l'Institut Montaigne connue par un site généraliste, document original non lu ; l'ampleur et la durée de la désindexation proposée ne sont pas précisées.",
+    "La prise de position de l'UNSA date de 2024 et porte sur un budget antérieur ; la position des syndicats sur le budget 2027 n'a pas été lue."
+  ]
+}
