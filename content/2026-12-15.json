@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-15",
+  "type": "actu",
+  "parcours": "Actualité : budget et économie politique",
+  "titre": "Budget 2027 : impôts ou économies, qui paie l'ajustement ?",
+  "resume": "Le 14 décembre 2026, le gouvernement a surmonté quatre motions de censure et fait adopter à ce stade les recettes des budgets 2027. La leçon examine le partage de l'effort et ce que la recherche sait des consolidations par l'impôt ou par la dépense.",
+  "contenu_md": "## Le fait\n\nLe lundi 14 décembre 2026, le gouvernement de Sébastien Lecornu a surmonté quatre motions de censure de gauche, déposées après le recours au 49.3 en nouvelle lecture. Deux portaient sur le budget de la Sécurité sociale (PLFSS) : 130 voix pour celle de LFI, des écologistes et des communistes, 172 pour celle des socialistes. Deux portaient sur le budget de l'État (PLF) : 125 et 166 voix. Il en fallait 288 selon LCP, et le RN n'a voté aucune d'elles. Les parties « recettes » des deux textes sont donc considérées comme adoptées à ce stade, et le Premier ministre a aussitôt engagé le 49.3 sur les parties « dépenses ».\n\nRien n'est encore définitif : selon l'AFP, de nouvelles motions doivent être examinées le mercredi 16, puis viennent le Sénat et d'ultimes lectures, avec une adoption espérée le vendredi 18 décembre. La vraie question politique est désormais connue : **qui paie l'ajustement ?**\n\n## Le contexte : réduire un déficit quand les intérêts montent\n\nLe gouvernement vise un déficit de 5 % du PIB en 2027, contre 5,4 % attendus pour 2026 lors de la présentation du budget en octobre. Le Haut Conseil des finances publiques (HCFP), organisme indépendant, a alors jugé la prévision de croissance de 1 % optimiste, et la charge d'intérêts en forte hausse (environ 12 milliards de plus en un an) absorbe une grande partie de l'effort. Le gouvernement a depuis abaissé ses prévisions de croissance à 0,2 % pour 2026 et 0,5 % pour 2027.\n\n## Qui paie : les arbitrages connus\n\nSelon les annonces de Bercy rapportées par l'AFP le 14 décembre, l'effort porte sur l'État (11 milliards d'économies), les entreprises (7 milliards), les retraités (5,4 milliards) et les collectivités locales (5,4 milliards). Ces montants sont des chiffrages gouvernementaux, pas une évaluation indépendante. Parmi les concessions figure la réindexation des pensions sur l'inflation, que le RN revendique comme une victoire.\n\n**Hausses d'impôts ou économies ?** La réponse dépend de la méthode. En octobre, le HCFP évoquait un effort structurel (hors effets de la conjoncture) de près de 40 milliards : 17 de recettes nouvelles et 23 d'économies, soit une majorité d'économies. Si l'on retranche des économies la hausse de la charge d'intérêts, le total tombe à environ 28 milliards, dont 17 de recettes et 11 de dépenses : la majorité bascule du côté des impôts. Avant de commenter un « dosage », il faut donc demander : par rapport à quoi, et avec ou sans les intérêts ?\n\n## Les positions politiques (sources partisanes)\n\n- Le gouvernement présente un compromis nécessaire ; Lecornu reproche à ses adversaires de refuser leurs responsabilités à l'approche des élections.\n- La droite sénatoriale dénonce un « matraquage fiscal » et juge que le gouvernement taxe faute d'économiser. Le Sénat avait notamment ramené l'effort des collectivités à 1,7 milliard ; le texte issu du 49.3 revient à 5,4.\n- Le RN ne censure pas, en invoquant à la fois ses « lignes rouges » obtenues et le risque d'une crise financière.\n- La gauche dénonce un accord de fait entre le gouvernement et le RN.\n\n## Ce que dit la recherche\n\n**Sur la croissance.** Alesina, Favero et Giavazzi (2019) étudient près de 200 plans d'austérité dans 16 pays de l'OCDE. Un plan de 1 % du PIB fondé sur la dépense coûterait en moyenne environ 0,25 point de PIB ; un plan fondé sur l'impôt, plus de 2 points, sur trois à quatre ans. Ce résultat est influent mais discuté. L'écart pourrait tenir en partie à la politique monétaire ou à d'autres politiques menées en même temps. Toutes les dépenses ne se valent pas : selon la revue de Gale, Berlin et Thorpe (Brookings, 2025), couper l'investissement ou les achats publics pèse davantage que couper des transferts. La méthode d'identification des plans est elle-même débattue.\n\n**Sur la répartition.** Ball, Furceri, Leigh et Loungani (document de travail du FMI, 2013), sur 17 pays de 1978 à 2009, trouvent que les consolidations accroissent en moyenne les inégalités de revenu. Dans les épisodes dominés par la dépense, la hausse médiane de l'indice de Gini à moyen terme est d'environ 1 point, contre 0,6 point dans ceux dominés par l'impôt.\n\nD'où une tension : la voie qui semble la moins coûteuse pour l'activité n'est pas forcément la moins inégalitaire. Il n'existe pas de consensus sur un dosage optimal, et aucune de ces moyennes internationales ne prédit l'effet du budget français de 2027, qui dépend des mesures précises. La Banque centrale européenne fixant la politique monétaire pour toute la zone euro, elle ne peut pas non plus être supposée compenser un choc propre à la France.\n\n## Ce qui reste incertain\n\nL'adoption finale, l'éventuelle décision du Conseil constitutionnel, le déficit réellement atteint avec une croissance révisée à la baisse, et la répartition effective de l'effort entre ménages : un chiffrage indépendant du texte final sera nécessaire.",
+  "points_cles": [
+    "Le 14 décembre 2026, quatre motions de censure de gauche échouent (125 à 172 voix) ; le gouvernement engage aussitôt le 49.3 sur les dépenses.",
+    "La part des impôts et des économies change selon la méthode, notamment selon qu'on impute ou non la hausse des intérêts.",
+    "Des travaux trouvent les consolidations par la dépense moins coûteuses pour le PIB, mais ce résultat est discuté et conditionnel.",
+    "Une étude du FMI les trouve plus inégalitaires : efficacité et répartition peuvent tirer en sens opposés."
+  ],
+  "positions": [
+    {
+      "position": "Ajuster d'abord par la baisse des dépenses",
+      "argument": "Avec des prélèvements obligatoires déjà élevés, de nouveaux impôts risquent de freiner l'investissement ; des plans fondés sur la dépense auraient en moyenne un coût en activité bien plus faible et stabiliseraient mieux une dette élevée.",
+      "auteurs": [
+        "Alesina, Favero et Giavazzi (résultat économique)",
+        "Droite sénatoriale (position politique)"
+      ]
+    },
+    {
+      "position": "Faire porter l'effort surtout par des recettes ciblées et protéger la dépense sociale et l'investissement",
+      "argument": "Les coupes peuvent toucher davantage les ménages modestes et accroître les inégalités ; des impôts peu distorsifs ou à assiette élargie, et la préservation de l'investissement public, limiteraient à la fois le coût social et économique.",
+      "auteurs": [
+        "Ball, Furceri, Leigh et Loungani (effets distributifs)",
+        "Gale, Berlin et Thorpe (rôle de la composition)"
+      ]
+    },
+    {
+      "position": "Répartir l'effort entre tous et privilégier un texte adopté",
+      "argument": "Un partage entre État, entreprises, retraités et collectivités évite qu'un seul groupe supporte tout, et un budget imparfait réduit l'incertitude liée à l'absence de budget dans un contexte de taux en hausse. La critique : un compromis dicté par la censure peut reporter les choix structurels.",
+      "auteurs": [
+        "Gouvernement Lecornu (position politique)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "LCP, Budget 2027 : les quatre motions de censure de gauche repoussées, deux nouveaux 49.3 (14 décembre 2026)",
+      "url": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493",
+      "niveau": "presse",
+      "positionnement": "chaîne parlementaire"
+    },
+    {
+      "titre": "AFP via Boursorama, Budgets : les motions de censure s'enchaînent sans succès, Lecornu finalise sa copie (14 décembre 2026)",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/budgets-les-motions-de-censure-s-enchainent-sans-succes-lecornu-finalise-sa-copie-2754f05f69af642a06fc4ed5907179b6",
+      "niveau": "presse",
+      "positionnement": "agence de presse"
+    },
+    {
+      "titre": "Public Sénat, la droite sénatoriale dénonce un « matraquage fiscal » (14 décembre 2026)",
+      "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-la-droite-senatoriale-denonce-un-matraquage-fiscal-alors-que-le-gouvernement-revient-a-sa-copie-initiale-par-49-3",
+      "niveau": "presse",
+      "positionnement": "chaîne parlementaire ; rapporte des positions partisanes"
+    },
+    {
+      "titre": "Public Sénat, le HCFP pointe des prévisions « optimistes » (7 octobre 2026)",
+      "url": "https://www.publicsenat.fr/actualites/economie/budget-2027-le-haut-conseil-des-finances-publiques-pointe-des-previsions-optimistes-du-gouvernement",
+      "niveau": "presse",
+      "positionnement": "chaîne parlementaire"
+    },
+    {
+      "titre": "Sénat, rapport général n° 156 sur le PLF 2027, contexte économique et auditions",
+      "url": "https://www.senat.fr/rap/l26-156-1/l26-156-117.html",
+      "niveau": "officiel",
+      "positionnement": "document parlementaire"
+    },
+    {
+      "titre": "Alesina, Favero et Giavazzi, Effects of Austerity: Expenditure- and Tax-based Approaches, Journal of Economic Perspectives, 33(2), 2019",
+      "url": "https://didattica.unibocconi.it/mypage/upload/48917_20190504_114457_JEP.33.2.141.PDF",
+      "niveau": "academique",
+      "positionnement": "les auteurs défendent la thèse présentée"
+    },
+    {
+      "titre": "Ball, Furceri, Leigh et Loungani, The Distributional Effects of Fiscal Consolidation, IMF Working Paper 13/151, 2013",
+      "url": "https://www.imf.org/en/Publications/WP/Issues/2016/12/31/The-Distributional-Effects-of-Fiscal-Consolidation-40699",
+      "niveau": "academique",
+      "positionnement": "document de travail du FMI, non évalué comme un article de revue"
+    },
+    {
+      "titre": "Gale, Berlin et Thorpe, Fiscal Consolidation: Lessons for the U.S., Brookings, 2025",
+      "url": "https://www.brookings.edu/wp-content/uploads/2025/10/20251013_TPC_Gale_FiscalConsolidation_WP.pdf",
+      "niveau": "think_tank",
+      "positionnement": "Brookings, institut se présentant comme indépendant, souvent classé au centre ou au centre gauche"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Lors des motions de censure du 14 décembre 2026 sur les budgets 2027, qu'est-ce qui a permis au gouvernement Lecornu de les surmonter ?",
+      "r": "Le **RN n'a voté aucune** des quatre motions de gauche : entre 125 et 172 voix, loin des 288 requises."
+    },
+    {
+      "q": "Selon Alesina, Favero et Giavazzi (2019), quel coût en PIB pour un plan d'austérité de 1 % du PIB, par la dépense ou par l'impôt ?",
+      "r": "Dépense : environ **0,25 point**. Impôt : **plus de 2 points**, sur 3 à 4 ans. Résultat discuté."
+    },
+    {
+      "q": "Dans l'étude du FMI de Ball et al. (2013), quelle composition des consolidations budgétaires est associée à la plus forte hausse des inégalités ?",
+      "r": "Celle dominée par la **dépense** : environ +1 point de Gini à moyen terme (médiane), contre +0,6 pour l'impôt."
+    },
+    {
+      "q": "Pourquoi la part des impôts dans l'effort prévu au budget 2027 (chiffrages d'octobre 2026) pouvait-elle paraître minoritaire ou majoritaire ?",
+      "r": "Selon qu'on impute la **hausse des intérêts** aux économies : environ 17 Md€ de recettes sur 40 sans l'imputer, 17 sur 28 en l'imputant."
+    }
+  ],
+  "question_reflexion": "Pour juger un partage de l'effort budgétaire, quel critère placeriez-vous en premier (activité, inégalités, équité entre générations, stabilité politique), et quelle donnée pourrait vous faire changer de dosage ?",
+  "a_verifier": [
+    "Décompte et seuil des motions repris de LCP : le seuil de 288 (et non 289) correspondrait à un siège vacant ; à confirmer par les scrutins publics de l'Assemblée.",
+    "Répartition 11 / 7 / 5,4 / 5,4 Md€ : annonces de Bercy rapportées par l'AFP, périmètre et référence non précisés, non additionnables avec les chiffrages d'octobre.",
+    "Le chiffre de 28 Md€ vient d'un résumé automatique de la partie du rapport du Sénat non lue intégralement ; l'avis original du HCFP n'a pas pu être consulté.",
+    "Chiffrages d'octobre 2026 (40 Md€, 5,4 % en 2026) antérieurs à la révision de la croissance de décembre et aux amendements ; un effort global de 54 Md€ est aussi cité, selon une autre référence.",
+    "Les textes d'Alesina et al. et de Gale et al. n'ont été lus qu'en partie.",
+    "Calendrier après le 14 décembre susceptible de changer ; issue des motions suivantes inconnue à la rédaction."
+  ]
+}
