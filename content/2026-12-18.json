@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-18",
+  "type": "notion",
+  "parcours": "Idéologies",
+  "sujet_curriculum": "L'écologie politique",
+  "titre": "L'écologie politique : idéologie, famille de partis ou débat sur la nature ?",
+  "resume": "L'écologie politique naît dans les années 1960-1970 d'une critique de l'anthropocentrisme, puis s'incarne dans des partis verts dont le succès tient autant aux institutions qu'aux valeurs. Elle reste traversée de désaccords philosophiques réels.",
+  "contenu_md": "## La question\n\nL'écologie politique est-elle une idéologie à part entière, au même titre que le libéralisme ou le socialisme, ou un thème que chaque famille politique reprend à sa manière ? Cette leçon distingue trois choses souvent confondues : une famille de pensée, un type de parti et un débat philosophique sur la place de la nature.\n\n## Faits établis : d'où vient le mouvement\n\nL'écologie politique naît d'une mise en cause de la pensée morale et politique occidentale, accusée d'ignorer le monde non humain. L'entrée « Environmental Ethics » de la *Stanford Encyclopedia of Philosophy* (Norva Y. S. Lo, révisée en 2021) place la naissance de ce courant dans les années 1960-1970 : *Silent Spring* de Rachel Carson (1962), l'article de Lynn White (1967), le rapport *Limits to Growth* de Meadows et ses coauteurs (1972), puis la distinction de l'écologue-philosophe Arne Næss entre écologie « superficielle » et « profonde » (1973). Le fil commun est une contestation de l'**anthropocentrisme**, c'est-à-dire l'idée que seuls les humains ont une valeur en eux-mêmes.\n\nSur le plan électoral, les partis verts sont une famille récente. Selon l'ouvrage collectif dirigé par Pascal Delwit et Jean-Michel De Waele (*Les partis verts en Europe*, 1999), leur score moyen en Europe occidentale passe d'environ 0,8 % dans les années 1970 à 2,7 % dans les années 1980, puis 4,3 % dans les années 1990. Ils entrent dans des exécutifs nationaux en Finlande (1995), en Italie (1996), en France (1997) et en Allemagne (1998). Les mêmes auteurs mettent en garde contre une trajectoire linéaire : la progression est irrégulière, et Peter Mair y voit une « Success Story » très relative. Il explique les écarts de réussite par le régime et le système politiques : les verts réussissent mieux dans les démocraties de consensus (Suisse, Belgique, Pays-Bas, Luxembourg, Autriche), mais y accèdent plus difficilement au pouvoir.\n\n## Faits contestés : un clivage « postmatérialiste » ?\n\nL'explication la plus connue de l'essor des verts vient de la théorie du changement de valeurs de Ronald Inglehart : quand les besoins matériels sont satisfaits, les opinions se structurent davantage autour de thèmes dits postmatérialistes (environnement, qualité de vie, participation). Cette lecture est discutée. Federico Trastulli (LUISS, billet publié par LSE EUROPP le 24 mai 2021) la teste du côté de l'offre, avec les programmes des partis d'Europe occidentale de 1990 à 2019 (Manifesto Project). Plus de 85 % des programmes accordent plus de place aux thèmes matérialistes qu'aux thèmes postmatérialistes, et l'écart reste à peu près stable sur trois décennies. Les partis verts sont la seule famille où le postmatérialisme dépasse le matérialisme. L'auteur trouve « peu d'éléments » en faveur de l'hypothèse. Attention : ce test porte sur les programmes, non sur les électeurs, donc il ne réfute pas la théorie à lui seul. Delwit et De Waele, eux, doutent d'un clivage postmatérialiste simple et rappellent d'autres grilles, comme celle des clivages de Lipset et Rokkan.\n\n## Jugements de valeur : trois façons de penser la nature en politique\n\nLà, il n'y a pas de consensus académique, et le désaccord est interne à l'écologie politique.\n\nUne première lecture reste **anthropocentrique** : la protection de la nature découle des devoirs que nous avons envers les humains, présents et futurs (c'est « l'anthropocentrisme prudentiel » décrit par la *Stanford Encyclopedia*). Une deuxième lecture, **non anthropocentrique**, soutient que le vivant a une valeur intrinsèque, ce qui justifie des limites à l'action humaine même sans bénéfice pour nous (Næss en est l'une des figures). Une troisième, défendue par Bruno Latour, déplace le problème : dans un entretien paru en 2010 dans *Écologie & Politique*, il refuse qu'un « agrégateur » unique (la nature, le capitalisme, le marché) tienne lieu de cadre à toutes les questions écologiques. Il propose une « alternative compositionniste » : cartographier les controverses et redistribuer ce qui est discutable et ce qui ne l'est pas. C'est une prise de position d'auteur, pas une étude empirique.\n\n## Ce qu'il faut retenir\n\nParler d'« idéologie » suppose un diagnostic, un projet et une vision de l'homme, et l'écologie politique en a (la contestation de l'anthropocentrisme), mais ses courants divergent fortement sur le reste, notamment sur la croissance et la place du marché, deux points que cette leçon ne tranche pas faute de sources lues. Enfin, le succès électoral des verts dépend autant du système institutionnel que des valeurs des électeurs.",
+  "points_cles": [
+    "Le courant naît d'une contestation de l'anthropocentrisme (Carson 1962, White 1967, Meadows et al. 1972, Næss 1973).",
+    "Les partis verts d'Europe occidentale passent d'environ 0,8 % en moyenne dans les années 1970 à 4,3 % dans les années 1990 (Delwit et De Waele, 1999).",
+    "L'explication par le changement de valeurs (Inglehart) est discutée : Trastulli (2021) trouve peu d'éléments en sa faveur dans les programmes 1990-2019.",
+    "Aucun consensus : anthropocentrisme prudentiel, valeur intrinsèque du vivant et « compositionnisme » de Latour s'opposent."
+  ],
+  "positions": [
+    {
+      "position": "Anthropocentrisme prudentiel",
+      "argument": "Protéger l'environnement découle des devoirs envers les humains, y compris les générations futures ; il n'est pas nécessaire d'attribuer une valeur intrinsèque à la nature.",
+      "auteurs": [
+        "Présentation dans la Stanford Encyclopedia of Philosophy (Norva Y. S. Lo)"
+      ]
+    },
+    {
+      "position": "Valeur intrinsèque du vivant (non-anthropocentrisme)",
+      "argument": "Les êtres non humains ou les écosystèmes ont une valeur en eux-mêmes, ce qui justifie des limites à l'action humaine même sans bénéfice pour nous.",
+      "auteurs": [
+        "Arne Næss"
+      ]
+    },
+    {
+      "position": "Alternative compositionniste",
+      "argument": "Aucun principe unificateur (la nature, le marché, le capitalisme) ne doit trancher d'avance ; il faut cartographier les controverses et composer un monde commun.",
+      "auteurs": [
+        "Bruno Latour"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Norva Y. S. Lo, « Environmental Ethics », Stanford Encyclopedia of Philosophy (1re publication 2002, révision 2021)",
+      "url": "https://plato.stanford.edu/entries/ethics-environmental/",
+      "niveau": "academique",
+      "positionnement": "Encyclopédie académique à comité éditorial ; lue seulement en partie (sections 1 à 3.2)."
+    },
+    {
+      "titre": "Pascal Delwit et Jean-Michel De Waele (dir.), Les partis verts en Europe, Éditions Complexe, 1999",
+      "url": "https://dipot.ulb.ac.be/dspace/bitstream/2013/24485/1/Les-partis-verts-en-Europe.pdf",
+      "niveau": "academique",
+      "positionnement": "Ouvrage collectif universitaire (ULB) ; seule l'introduction et le chapitre de Peter Mair ont été lus."
+    },
+    {
+      "titre": "Federico Trastulli, « Testing Ronald Inglehart's value change theory with the manifestos of Western European parties », LSE EUROPP, 24 mai 2021",
+      "url": "https://blogs.lse.ac.uk/europpblog/2021/05/24/testing-ronald-ingleharts-value-change-theory-with-the-manifestos-of-western-european-parties",
+      "niveau": "academique",
+      "positionnement": "Billet de vulgarisation d'un doctorant ; l'article complet (Italian Political Science) n'a pas été lu."
+    },
+    {
+      "titre": "Bruno Latour, « L'alternative compositionniste. Pour en finir avec l'indiscutable », entretien, Écologie & Politique n° 40, 2010/2, p. 81-93",
+      "url": "https://shs.cairn.info/article/ECOPO_040_0081/pdf?lang=fr",
+      "niveau": "academique",
+      "positionnement": "Entretien où l'auteur expose sa propre position (revue d'écologie politique) ; pas une étude empirique."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Quel point commun relie Carson (1962), Meadows et al. (1972) et Næss (1973) dans la naissance de l'écologie politique ?",
+      "r": "Ils contestent, chacun à leur façon, l'**anthropocentrisme** de la pensée occidentale (selon la *Stanford Encyclopedia of Philosophy*, 2021)."
+    },
+    {
+      "q": "Quel est le score moyen des partis verts d'Europe occidentale dans les années 1970 puis dans les années 1990, selon Delwit et De Waele (1999) ?",
+      "r": "Environ **0,8 %** dans les années 1970, **4,3 %** dans les années 1990 (2,7 % dans les années 1980)."
+    },
+    {
+      "q": "Que conclut Trastulli (LSE EUROPP, 2021) en testant la théorie du changement de valeurs d'Inglehart sur les programmes de partis d'Europe occidentale de 1990 à 2019 ?",
+      "r": "Il trouve **peu d'éléments** en sa faveur : plus de 85 % des programmes privilégient les thèmes matérialistes, sauf ceux des partis verts. Le test porte sur l'offre, pas sur les électeurs."
+    },
+    {
+      "q": "Que reproche Bruno Latour (2010) aux cadres qui unifient les questions écologiques, et que propose-t-il ?",
+      "r": "Il refuse qu'un « agrégateur » unique (la nature, le capitalisme, le marché) tranche à l'avance ; il propose une **alternative compositionniste** fondée sur la cartographie des controverses."
+    }
+  ],
+  "question_reflexion": "Si l'on admet que le succès électoral des partis verts dépend fortement du système institutionnel (Mair), qu'est-ce que cela change à l'idée que l'écologie politique serait d'abord une affaire de valeurs ?",
+  "a_verifier": [
+    "La distinction écologisme / environnementalisme d'Andrew Dobson (Ecologism and Other Ideologies) n'a pas pu être lue : elle n'est donc pas utilisée dans la leçon ; à recouper avant de l'ajouter.",
+    "La théorie d'Inglehart est résumée à partir du billet de Trastulli, pas des textes d'Inglehart.",
+    "Les chiffres de Delwit et De Waele (1999) viennent de l'introduction et du chapitre de Mair ; le reste de l'ouvrage n'a pas été lu et les données sont antérieures à 2000.",
+    "Les positions non anthropocentriques sont attribuées à Næss d'après la Stanford Encyclopedia (section lue) ; les autres auteurs de ce courant n'ont pas été vérifiés.",
+    "Les débats sur la croissance (décroissance, croissance verte) et sur les partis verts français après 2000 ne sont pas couverts : sources non lues."
+  ]
+}
