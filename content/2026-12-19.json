@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-19",
+  "type": "synthese",
+  "parcours": "Synthèse hebdomadaire : faits, valeurs et institutions",
+  "titre": "Faits, conceptions et filtres : le fil de la semaine du 13 au 18 décembre 2026",
+  "resume": "Pensions, conservatisme, budget, laïcité, affaire Le Pen, écologie politique : la recherche établit des faits et distingue des conceptions, mais le choix entre elles relève de valeurs et passe par des institutions.",
+  "contenu_md": "## Le fil de la semaine\n\nDu 13 au 18 décembre 2026, six séances : l'indexation des pensions (débat, 13 décembre), le conservatisme (14), le budget 2027 (15), le républicanisme et la laïcité (16), l'affaire Le Pen devant la Cour de cassation (17), l'écologie politique (18). Un fil les relie : **la recherche établit des faits et distingue des conceptions, mais le choix entre elles relève de valeurs et passe par des institutions**.\n\n## Fil 1 : ce que les données tranchent, et ce qu'elles laissent\n\nSur les pensions, l'Institut des politiques publiques (IPP, juin 2026) chiffre qui supporterait l'effort selon la règle retenue : une sous-indexation uniforme touche presque tous les retraités, un ciblage concentre l'effort sur les autres. Qui doit contribuer n'est pas une question que ce chiffrage tranche. Même structure sur le budget : Alesina, Favero et Giavazzi (2019) trouvent les consolidations par la dépense moins coûteuses pour le PIB, alors que l'étude du FMI de Ball et al. (2013) les associe à plus d'inégalités. L'efficacité et la répartition peuvent tirer en sens opposés, et ces résultats sont discutés. Le 14 décembre, les quatre motions de censure de gauche ont été repoussées (125 à 172 voix, d'après LCP) : le calendrier parlementaire avance, le désaccord de fond reste entier.\n\n## Fil 2 : un même mot, plusieurs conceptions\n\nTrois leçons montrent le même phénomène. Le conservatisme se définit de trois façons chez Huntington (1957), et les chercheurs discutent s'il a un contenu propre. La laïcité a un socle juridique précis (Conseil constitutionnel, 2013 ; avis du Conseil d'État, 1989), mais Baubérot en distingue plusieurs versions, et sa portée au-delà de l'État et de ses agents divise. L'écologie politique oppose un anthropocentrisme prudentiel, la valeur intrinsèque du vivant et le « compositionnisme » de Latour (2010), sans consensus. Avant de débattre d'une étiquette, il faut dire laquelle de ses conceptions on discute.\n\n## Fil 3 : les institutions comme filtres\n\nL'affaire Le Pen illustre le rôle d'un filtre procédural. Le 16 décembre, la Cour de cassation a refusé de transmettre la QPC au Conseil constitutionnel : cela ne juge pas le pourvoi, examiné le 4 mars 2027, avec une décision attendue fin mars ou début avril. La leçon sur l'écologie politique rejoint ce point par un autre chemin : le succès des partis verts tient autant aux institutions qu'aux valeurs, et l'explication par le seul changement de valeurs (Inglehart) trouve peu d'appui dans les programmes de 1990 à 2019 selon Trastulli (2021).\n\n## Fil 4 : la mesure dépend de la méthode\n\nLa part des impôts dans l'effort budgétaire change selon qu'on impute ou non la hausse des intérêts. La sanction électorale de la corruption est souvent modérée et très dépendante de la méthode de mesure (Incerti, 2020). Deux chiffres venus de méthodes différentes ne se comparent pas sans précaution : les leçons de la semaine le répètent.\n\n## À retenir\n\nDistinguer ce qui est établi, ce qui est contesté et ce qui relève de valeurs ; définir les mots avant de les opposer ; regarder par quelle institution une décision passe ; demander comment un chiffre a été mesuré.",
+  "points_cles": [
+    "Les données chiffrent les effets d'une règle (IPP, Alesina et al., Ball et al.) sans dire qui doit porter l'effort : ce choix relève de valeurs.",
+    "Conservatisme, laïcité, écologie : chaque étiquette recouvre des conceptions concurrentes qu'il faut distinguer avant de débattre.",
+    "Une institution peut filtrer une question sans la trancher : le refus de transmettre la QPC (16 décembre 2026) ne juge pas le pourvoi, examiné le 4 mars 2027.",
+    "Les chiffres dépendent de la méthode de mesure (part des impôts dans le budget, sanction électorale de la corruption)."
+  ],
+  "sources": [
+    {
+      "titre": "Institut des politiques publiques, P. Aubert, M. Tô et T. Tochev, « Sous-indexer les retraites : impacts redistributifs et enjeux de pilotage », Perspectives budgétaires 2027 (juin 2026)",
+      "url": "https://www.ipp.eu/wp-content/uploads/2026/06/Chapitre_Desindexation_retraite___Rapport_Perspectives_Budgetaires_2027-3.pdf",
+      "niveau": "academique",
+      "positionnement": "Institut de recherche indépendant en évaluation des politiques publiques."
+    },
+    {
+      "titre": "Alesina, Favero et Giavazzi, Effects of Austerity: Expenditure- and Tax-based Approaches, Journal of Economic Perspectives, 33(2), 2019",
+      "url": "https://didattica.unibocconi.it/mypage/upload/48917_20190504_114457_JEP.33.2.141.PDF",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture."
+    },
+    {
+      "titre": "Ball, Furceri, Leigh et Loungani, The Distributional Effects of Fiscal Consolidation, IMF Working Paper 13/151, 2013",
+      "url": "https://www.imf.org/en/Publications/WP/Issues/2016/12/31/The-Distributional-Effects-of-Fiscal-Consolidation-40699",
+      "niveau": "academique",
+      "positionnement": "Document de travail d'une institution internationale, non évalué par des pairs."
+    },
+    {
+      "titre": "LCP, Budget 2027 : les quatre motions de censure de gauche repoussées, deux nouveaux 49.3 (14 décembre 2026)",
+      "url": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493",
+      "niveau": "presse",
+      "positionnement": "Chaîne parlementaire publique ; compte rendu de l'actualité de l'Assemblée."
+    },
+    {
+      "titre": "Conseil constitutionnel, décision n° 2012-297 QPC du 21 février 2013",
+      "url": "https://www.conseil-constitutionnel.fr/en/decision/2013/2012297QPC.htm",
+      "niveau": "officiel",
+      "positionnement": "Décision de la juridiction constitutionnelle."
+    },
+    {
+      "titre": "Samuel P. Huntington, « Conservatism as an Ideology », American Political Science Review, 51(2), 1957, p. 454-473",
+      "url": "https://www.cambridge.org/core/product/identifier/S0003055400071136/type/journal_article",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture."
+    },
+    {
+      "titre": "Bruno Latour, « L'alternative compositionniste. Pour en finir avec l'indiscutable », Écologie & Politique n° 40, 2010/2, p. 81-93",
+      "url": "https://shs.cairn.info/article/ECOPO_040_0081/pdf?lang=fr",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; texte d'un auteur engagé dans le débat qu'il analyse."
+    },
+    {
+      "titre": "Federico Trastulli, « Testing Ronald Inglehart's value change theory with the manifestos of Western European parties », LSE EUROPP, 24 mai 2021",
+      "url": "https://blogs.lse.ac.uk/europpblog/2021/05/24/testing-ronald-ingleharts-value-change-theory-with-the-manifestos-of-western-european-parties",
+      "niveau": "academique",
+      "positionnement": "Billet de blog universitaire résumant une recherche."
+    },
+    {
+      "titre": "Trevor Incerti, Corruption Information and Vote Share, American Political Science Review, 114(3), 2020",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S000305542000012X",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture (méta-analyse)."
+    },
+    {
+      "titre": "Public Sénat, la Cour de cassation rejette la question prioritaire de constitutionnalité (16 décembre 2026)",
+      "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+      "niveau": "presse",
+      "positionnement": "Chaîne parlementaire du Sénat ; compte rendu factuel."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Quel constat commun les leçons de décembre 2026 sur les consolidations budgétaires (Alesina et al., 2019 ; Ball et al., 2013) et sur l'indexation des pensions (IPP, juin 2026) tirent-elles sur le rôle de la recherche ?",
+      "r": "Elle **chiffre les effets** d'une règle (coût en PIB, répartition entre groupes) mais **ne dit pas qui doit porter l'effort** : ce choix relève de valeurs."
+    },
+    {
+      "q": "Quel point commun méthodologique relie la part des impôts dans l'effort du budget 2027 et la sanction électorale de la corruption (Incerti, 2020) ?",
+      "r": "Le résultat **dépend de la méthode de mesure** (imputation ou non de la hausse des intérêts ; façon de mesurer la sanction) : deux chiffres de méthodes différentes ne se comparent pas directement."
+    },
+    {
+      "q": "Que montrent ensemble les cas du conservatisme (Huntington, 1957), de la laïcité (Baubérot, 2015) et de l'écologie politique (Latour, 2010) à propos des étiquettes politiques ?",
+      "r": "Une même étiquette **recouvre plusieurs conceptions concurrentes** (trois définitions du conservatisme, plusieurs laïcités, plusieurs positions sur la nature) : il faut préciser laquelle on discute avant de débattre."
+    },
+    {
+      "q": "Quand le pourvoi de Marine Le Pen dans l'affaire des assistants du FN sera-t-il examiné par la Cour de cassation, et quand la décision est-elle attendue ?",
+      "r": "Examen le **4 mars 2027** ; décision attendue fin mars ou début avril 2027 (calendrier indicatif, d'après la presse)."
+    }
+  ],
+  "question_reflexion": "Choisissez un des quatre sujets de la semaine (pensions, budget, laïcité, écologie politique) : qu'est-ce qui y relève d'un fait établi, d'un fait contesté et d'un jugement de valeur ?",
+  "a_verifier": [
+    "Aucune source n'a permis de confirmer l'état du budget après le 14 décembre 2026 (adoption définitive, nouvelles motions) : la synthèse s'arrête au 14 décembre.",
+    "Score des motions du 14 décembre (125 à 172 voix) repris de LCP ; scrutins publics de l'Assemblée non consultés.",
+    "Calendrier de la Cour de cassation (4 mars 2027, décision fin mars ou début avril) : annoncé par la presse, décision du 16 décembre non consultée.",
+    "Les faits cités dans cette synthèse viennent des leçons du 13 au 18 décembre 2026 ; les sources académiques n'ont pas été relues en texte intégral pour cette synthèse.",
+    "Le fil « faits, conceptions, filtres » est une interprétation de cette synthèse, non démontrée par les sources.",
+    "Baubérot (plusieurs laïcités) et Inglehart sont repris d'après les leçons des 16 et 18 décembre 2026, qui les citaient de seconde main (recension, billet de Trastulli)."
+  ]
+}
