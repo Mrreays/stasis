@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-20",
+  "type": "debat",
+  "parcours": "Écologie et économie politique",
+  "titre": "Croissance verte ou décroissance : peut-on réduire assez vite les émissions en continuant à croître ?",
+  "resume": "Le découplage entre PIB et émissions existe dans les pays riches, mais la recherche débat de sa vitesse : innovation, sobriété ou post-croissance, les travaux chiffrent des trajectoires sans trancher les valeurs.",
+  "contenu_md": "## La question\n\nPeut-on réduire assez vite les émissions de gaz à effet de serre tout en continuant à faire croître le PIB des pays riches ? Les uns répondent oui, par l'innovation et des politiques publiques adaptées : c'est la « croissance verte ». Les autres répondent que cela ne suffira pas et qu'il faut organiser une moindre production et consommation : c'est la « décroissance » ou la « post-croissance ». La question prolonge la leçon du 18 décembre 2026 sur l'écologie politique, où les rapports à la croissance séparaient déjà les courants.\n\n## Cadre factuel\n\n**Établi : le découplage relatif est fréquent.** La revue systématique de Haberl et coauteurs (*Environmental Research Letters*, 2020), fondée sur 835 articles, trouve que les émissions de CO2 et de gaz à effet de serre croissent souvent moins vite que le PIB.\n\n**Établi : le découplage absolu existe, mais il est limité.** Ce même travail note que des exemples de découplage absolu sur le long terme sont rares, même si certains pays industrialisés ont récemment fait baisser leurs émissions territoriales (et, plus faiblement, leurs émissions de consommation) tout en croissant. L'analyse historique d'Infante-Amate, Travieso et Aguilera (*Nature Communications*, 2025) confirme que ce découplage se produit aujourd'hui dans les pays à haut revenu.\n\n**Contesté : est-ce assez rapide ?** Haberl et coauteurs concluent que les taux observés ne permettent pas de grandes réductions rapides, et que le découplage doit être complété par des stratégies de sobriété et des objectifs de réduction absolue stricts. Vogel et Hickel (*Lancet Planetary Health*, 2023) calculent qu'aux rythmes atteints, les pays riches mettraient plus de 220 ans à réduire leurs émissions de 95 %. Infante-Amate et ses coauteurs trouvent que 60 % de la baisse cumulée des émissions de CO2 fossile de 1820 à 2022 est survenue pendant des récessions, et jugent « anecdotiques » les épisodes de croissance soutenue avec les baisses requises. Une enquête auprès de 789 chercheurs en politique climatique (*Nature Sustainability*, 2023) montre un scepticisme répandu, avec des nuances, sur la compatibilité d'une croissance continue avec les objectifs environnementaux.\n\n**Un consensus ?** Il n'y a pas de consensus académique sur la bonne stratégie. Il y en a un plus étroit sur un point : le découplage observé jusqu'ici ne suffit pas à lui seul au rythme visé. Ce que l'avenir permettrait (innovation, énergies décarbonées) reste une prévision, non un fait.\n\n## Ce qui relève des valeurs\n\nChoisir entre ces voies suppose d'arbitrer entre des préférences : poids de la croissance dans le bien-être, répartition de l'effort entre pays et générations, acceptation du risque technologique, place de la sobriété choisie ou imposée. Les travaux chiffrent des trajectoires. Ils ne disent pas laquelle est souhaitable.\n\n## Précaution de lecture\n\nVogel et Hickel plaident eux-mêmes pour des stratégies de post-croissance : leurs résultats sont publiés dans une revue à comité de lecture, mais leur interprétation est une position. À l'inverse, Aghion et ses coauteurs, favorables à l'innovation dirigée, défendent une thèse qui repose sur des hypothèses sur le rythme du progrès technique, qui ne sont pas des faits observés.\n",
+  "points_cles": [
+    "Le découplage relatif est fréquent ; le découplage absolu existe dans certains pays riches mais reste limité (Haberl et al., 2020 ; Infante-Amate et al., 2025).",
+    "Contesté : les taux atteints suffisent-ils ? Vogel et Hickel (2023) jugent que non ; les tenants de l'innovation dirigée misent sur l'accélération.",
+    "Selon une analyse historique de 1820 à 2022, 60 % de la baisse cumulée du CO2 fossile est survenue en récession (Infante-Amate et al., 2025).",
+    "Aucun consensus sur la bonne stratégie : le choix entre croissance verte et post-croissance engage des valeurs."
+  ],
+  "positions": [
+    {
+      "position": "Croissance verte : orienter l'innovation et la tarification",
+      "argument": "La croissance n'est pas en soi le problème : c'est son contenu technologique. Avec un prix du carbone et des subventions à la recherche propre, l'innovation peut basculer vers les technologies décarbonées. Comme les choix technologiques sont marqués par la dépendance au sentier, agir tôt coûte moins que tarder. Les pays riches peuvent mener cette transition et la diffuser.",
+      "auteurs": [
+        "Philippe Aghion, Cameron Hepburn, Alexander Teytelboym, Dimitri Zenghelis (2014, document de travail du New Climate Economy)"
+      ]
+    },
+    {
+      "position": "Post-croissance et décroissance : sobriété et réduction de la demande",
+      "argument": "Les baisses d'émissions des pays riches sont trop lentes pour respecter l'Accord de Paris et leur part équitable du budget carbone ; il ne faut donc pas faire de la hausse du PIB un objectif. Il faut réorienter l'économie vers la sobriété, l'équité et le bien-être, par des stratégies de réduction de la demande, tout en accélérant le progrès technique et l'efficacité.",
+      "auteurs": [
+        "Jefim Vogel et Jason Hickel (Lancet Planetary Health, 2023)"
+      ]
+    },
+    {
+      "position": "Découplage et sobriété, sans mot d'ordre sur la croissance",
+      "argument": "Le découplage observé ne suffit pas à lui seul, mais rien ne prouve qu'il faille viser la décroissance du PIB. Il faut combiner des objectifs de réduction absolue stricts, strictement appliqués, avec des politiques de sobriété, et mieux connaître les liens entre bien-être, ressources et émissions.",
+      "auteurs": [
+        "Helmut Haberl et al. (Environmental Research Letters, 2020)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Haberl et al., A systematic review of the evidence on decoupling of GDP, resource use and GHG emissions, part II: synthesizing the insights, Environmental Research Letters, 15(6), 2020",
+      "url": "https://doi.org/10.1088/1748-9326/ab842a",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; revue systématique de 835 articles, non partisane."
+    },
+    {
+      "titre": "Vogel et Hickel, Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2-GDP decoupling in high-income countries, Lancet Planetary Health, 7(9), 2023",
+      "url": "https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(23)00174-2/fulltext",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; auteurs favorables à la post-croissance (conclusion normative dans l'article)."
+    },
+    {
+      "titre": "Infante-Amate, Travieso et Aguilera, Green growth in the mirror of history, Nature Communications, 16, 3766, 2025",
+      "url": "https://www.nature.com/articles/s41467-025-58777-4",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; analyse historique des données 1820-2022."
+    },
+    {
+      "titre": "Aghion, Hepburn, Teytelboym et Zenghelis, Path dependence, innovation and the economics of climate change, New Climate Economy contributing paper, 2014",
+      "url": "https://newclimateeconomy.net/sites/default/files/2023-08/Path-dependence-and-econ-of-change.pdf",
+      "niveau": "academique",
+      "positionnement": "Document de travail d'économistes, non évalué par les pairs dans cette version ; défend l'innovation dirigée."
+    },
+    {
+      "titre": "Shades of green growth scepticism among climate policy researchers, Nature Sustainability, 2023",
+      "url": "https://www.nature.com/articles/s41893-023-01198-2",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; enquête auprès de chercheurs en politique climatique."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Quelle différence y a-t-il entre découplage relatif et découplage absolu entre PIB et émissions ?",
+      "r": "**Relatif** : les émissions augmentent moins vite que le PIB. **Absolu** : le PIB croît alors que les émissions baissent (Haberl et al., 2020)."
+    },
+    {
+      "q": "Que concluent Haberl et coauteurs (2020) sur le rôle du découplage face aux objectifs climatiques ?",
+      "r": "Les taux de découplage observés ne permettent pas de grandes réductions rapides : le découplage doit être **complété par des stratégies de sobriété** et des objectifs de réduction absolue stricts."
+    }
+  ],
+  "question_reflexion": "Choisissez la position de cette leçon qui vous paraît la moins convaincante et défendez-la en cinq phrases, en vous appuyant sur au moins un fait établi et en signalant ce qui relève d'un jugement de valeur.",
+  "a_verifier": [
+    "Les articles ont été lus d'après leurs résumés (Haberl, Vogel et Hickel, Infante-Amate) et un résumé automatique (Aghion et al., enquête de Nature Sustainability) : chiffres à recouper sur les textes intégraux.",
+    "Le chiffre de 789 chercheurs de l'enquête Nature Sustainability vient d'un résumé automatique, et non du texte lu.",
+    "Aghion et al. (2014) : thèse reprise du résumé de leur document de travail, non lue en détail ; la position de la croissance verte est reconstituée à partir de ce seul texte.",
+    "Les positions des auteurs sont résumées à partir des textes cités ; leurs autres travaux (par exemple Hickel et Kallis, 2020) n'ont pas été consultés.",
+    "Aucune donnée française récente (Haut Conseil pour le climat, SDES) n'a été utilisée : le débat est traité à l'échelle des pays à haut revenu."
+  ]
+}
