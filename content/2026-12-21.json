@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-21",
+  "type": "notion",
+  "parcours": "Idéologies",
+  "sujet_curriculum": "Le populisme : définitions et débats",
+  "titre": "Le populisme : une idéologie, un style, une stratégie ou une logique ?",
+  "resume": "Le peuple contre l'élite : le point de départ est largement partagé, mais les chercheurs divergent sur la nature du populisme et sur son rapport à la démocratie. La définition choisie détermine qui l'on qualifie de populiste.",
+  "contenu_md": "## La question\n\n« Populiste » sert souvent d'insulte : démagogue, simpliste, dangereux. En science politique, le mot désigne quelque chose de plus précis, mais les chercheurs ne s'accordent pas sur quoi. Une revue de littérature de Noam Gidron et Bart Bonikowski (Harvard, 2013) résume la situation : le terme est à la fois très utilisé et très contesté. Définir n'est pas un luxe : selon la définition retenue, on ne range pas les mêmes acteurs dans la catégorie et on ne pose pas les mêmes questions.\n\n## Ce qui est à peu près commun\n\nLa plupart des approches partent d'une opposition entre **un « peuple »** et **une « élite »**. Le désaccord porte sur la nature de cette opposition : une idée à laquelle on croit, une manière de parler, une façon de faire de la politique, ou une méthode de conquête du pouvoir ?\n\n## Quatre grandes familles de définitions\n\n**Une idéologie « mince ».** C'est la définition la plus citée, celle de Cas Mudde (« The Populist Zeitgeist », *Government and Opposition*, 2004). Le populisme considère que la société se divise en deux groupes homogènes et antagonistes, « le peuple pur » et « l'élite corrompue », et que la politique doit exprimer la volonté générale du peuple. « Mince » signifie qu'elle n'a qu'un noyau restreint d'idées et ne répond pas à toutes les grandes questions : elle peut donc se combiner avec des idéologies plus complètes, à droite comme à gauche. Pour Mudde, ses deux opposés sont l'**élitisme** et le **pluralisme**.\n\n**Un discours, un cadrage ou un style.** D'autres auteurs regardent moins les convictions que l'expression : Michael Kazin (1995) parle d'un langage, Kirk Hawkins (2009, 2010) d'un discours manichéen. Paris Aslanidis (*Political Studies*, 2016) propose d'abandonner l'idée d'idéologie au profit d'un « cadre discursif » : le populisme serait affaire de degré, et non une case où l'on est ou n'est pas. Benjamin Moffitt et Simon Tormey (*Political Studies*, 2014) proposent, eux, de l'étudier comme un **style politique**.\n\n**Une stratégie politique.** Pour Kurt Weyland (2001), surtout à partir de l'Amérique latine, le populisme est une stratégie par laquelle un dirigeant personnalisé cherche ou exerce le pouvoir. L'accent passe des idées au rapport entre un chef et ses soutiens, et à l'organisation.\n\n**Une logique de construction du peuple.** Ernesto Laclau (*La raison populiste*, 2005) renverse la perspective péjorative. Le « peuple » n'existe pas d'avance : il est construit par le discours, en reliant des demandes différentes contre un adversaire commun, autour d'un « signifiant vide », un mot ou une figure assez ouverts pour les rassembler. Le populisme est alors une dimension de la politique démocratique populaire elle-même. Le sociologue Federico Tarragoni (*La Vie des idées*, 2017) juge cette approche discursive difficile à vérifier empiriquement, et intenable, d'un point de vue sociologique, l'idée d'un populisme pouvant être indifféremment de droite ou de gauche.\n\n## Ce que change la définition\n\nExemple fictif. Un candidat promet de « rendre le pouvoir au peuple » pendant une campagne, puis, une fois élu, accepte les décisions des juges et reconnaît la légitimité de l'opposition. Une approche par le discours ou le style peut déjà le dire populiste, au moins pour la campagne. Avec la définition de Mudde, il faut vérifier que le partage entre peuple pur et élite corrompue structure bien sa vision de la société. Pour Müller, le critère manquerait s'il ne prétend pas être le seul représentant légitime du peuple. Pour Weyland, tout dépendrait de la manière dont ce dirigeant conquiert et exerce le pouvoir. Ces grilles peuvent se recouper : elles ne s'excluent pas toutes, mais elles ne tracent pas la même frontière.\n\n## Populisme et démocratie : un désaccord de fond\n\nPour Jan-Werner Müller (*Qu'est-ce que le populisme ?*, 2016), critiquer les élites ne suffit pas à être populiste. Le critère décisif est l'**antipluralisme** : la prétention à être les seuls représentants du vrai peuple, ce qui rend les opposants illégitimes. Le populisme est alors une menace pour la démocratie. Dans la lignée de Laclau, on soutient au contraire qu'il peut remettre du conflit et de la participation dans des démocraties représentatives. Ce désaccord mêle deux choses à distinguer : une question **empirique** (que font les populistes au pouvoir aux contre-pouvoirs ?) et une question **de valeurs** (quelle conception de la démocratie défend-on ?). La première se discute avec des études de cas ; la seconde ne se tranche pas par les données.\n\n## Peut-on le mesurer ?\n\nLa base PopuList (Rooduijn, Pirro, Halikiopoulou et coauteurs, *British Journal of Political Science*, 2023) reprend la définition de Mudde et classe les partis européens avec l'aide d'experts. Dans sa version 3.0, la part des voix des partis classés populistes passe d'environ **12 % au début des années 1990 à environ 32 % en 2022** (ordre de grandeur calculé par les auteurs). Attention à deux limites. Le classement est binaire (populiste ou non), choix que contestent les tenants d'une approche graduée. Et « populiste » ne veut pas dire « d'extrême droite » : la base code séparément le populisme, l'extrême droite, l'extrême gauche et l'euroscepticisme.\n\n## La méthode à garder\n\nFace à l'étiquette « populiste », posez trois questions : quelle définition est utilisée ? Quel indice observable la justifie (programme, discours, organisation, rapport aux contre-pouvoirs) ? Le mot sert-il à décrire ou à disqualifier ?",
+  "points_cles": [
+    "Définition la plus citée (Mudde, 2004) : une idéologie « mince » opposant « le peuple pur » à « l'élite corrompue ».",
+    "Approches concurrentes : discours ou style, stratégie d'un chef (Weyland), logique de construction du peuple (Laclau).",
+    "Pas de consensus sur le rapport à la démocratie : menace antipluraliste (Müller) ou dimension de la politique démocratique populaire (Laclau).",
+    "PopuList 3.0 : partis classés populistes d'environ 12 % des voix (début des années 1990) à environ 32 % (2022) en Europe."
+  ],
+  "positions": [
+    {
+      "position": "Idéologie mince",
+      "argument": "Une définition brève et comparable, centrée sur des idées identifiables (peuple pur, élite corrompue, volonté générale), permet d'étudier des populismes de droite et de gauche avec le même critère.",
+      "auteurs": [
+        "Cas Mudde"
+      ]
+    },
+    {
+      "position": "Cadre discursif ou style, affaire de degré",
+      "argument": "Observer le discours et la mise en scène évite de supposer des convictions et permet de mesurer un populisme plus ou moins marqué selon les acteurs et les moments.",
+      "auteurs": [
+        "Paris Aslanidis",
+        "Benjamin Moffitt",
+        "Simon Tormey"
+      ]
+    },
+    {
+      "position": "Stratégie politique",
+      "argument": "Ce qui caractérise le populisme est la manière dont un dirigeant personnalisé conquiert et exerce le pouvoir, plus que le contenu de ses idées.",
+      "auteurs": [
+        "Kurt Weyland"
+      ]
+    },
+    {
+      "position": "Logique démocratique de construction du peuple",
+      "argument": "Relier des demandes insatisfaites contre un adversaire commun crée un sujet politique collectif et réintroduit le conflit dans la représentation.",
+      "auteurs": [
+        "Ernesto Laclau"
+      ]
+    },
+    {
+      "position": "Antipluralisme menaçant la démocratie",
+      "argument": "Prétendre représenter seul le vrai peuple rend les opposants et les autres représentants illégitimes, ce qui fragilise le pluralisme et les contre-pouvoirs.",
+      "auteurs": [
+        "Jan-Werner Müller"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Cas Mudde, « The Populist Zeitgeist », Government and Opposition, vol. 39, n° 4, 2004, p. 541-563",
+      "url": "https://www.cambridge.org/core/journals/government-and-opposition/article/populist-zeitgeist/2CD34F8B25C4FFF4F322316833DB94B7",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; résumé lu, définition recoupée avec la citation qu'en donnent Gidron et Bonikowski."
+    },
+    {
+      "titre": "Noam Gidron et Bart Bonikowski, « Varieties of Populism: Literature Review and Research Agenda », Weatherhead Center Working Paper 13-0004, Harvard, 2013",
+      "url": "https://scholar.harvard.edu/sites/scholar.harvard.edu/files/gidron_bonikowski_populismlitreview_2013.pdf",
+      "niveau": "academique",
+      "positionnement": "Document de travail universitaire (revue de littérature), lu en partie."
+    },
+    {
+      "titre": "Matthijs Rooduijn et al., « The PopuList: A Database of Populist, Far-Left, and Far-Right Parties », British Journal of Political Science, 2023",
+      "url": "https://eprints.whiterose.ac.uk/id/document/2930664",
+      "niveau": "academique",
+      "positionnement": "Article à comité de lecture présentant la base ; les auteurs en sont les concepteurs."
+    },
+    {
+      "titre": "Paris Aslanidis, « Is Populism an Ideology? A Refutation and a New Perspective », Political Studies, vol. 64, 2016, p. 88-104",
+      "url": "https://www.illiberalism.org/?p=1325",
+      "niveau": "academique",
+      "positionnement": "Seul le résumé a été lu, via une page tierce."
+    },
+    {
+      "titre": "Benjamin Moffitt et Simon Tormey, « Rethinking Populism: Politics, Mediatisation and Political Style », Political Studies, vol. 62, n° 2, 2014, p. 381-397",
+      "url": "https://ideas.repec.org/a/bla/polstu/v62y2014i2p381-397.html",
+      "niveau": "academique",
+      "positionnement": "Résumé seul lu."
+    },
+    {
+      "titre": "Federico Tarragoni, « Le peuple selon Ernesto Laclau », La Vie des idées, 3 novembre 2017",
+      "url": "https://laviedesidees.fr/Le-peuple-selon-Ernesto-Laclau",
+      "niveau": "academique",
+      "positionnement": "Portrait critique par un sociologue, dans une revue d'idées en ligne."
+    },
+    {
+      "titre": "Hervé Berville, « Populism is a Form of Anti-Pluralism » (recension de J.-W. Müller), Books & Ideas, 5 juin 2017",
+      "url": "https://laviedesidees.fr/Populism-is-a-Form-of-Anti-Pluralism",
+      "niveau": "academique",
+      "positionnement": "Recension ; le livre de Müller n'a pas été lu directement."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Comment Cas Mudde (2004) définit-il le populisme ?",
+      "r": "Une **idéologie « mince »** qui divise la société en deux groupes homogènes et antagonistes, « le peuple pur » et « l'élite corrompue », et veut que la politique exprime la volonté générale."
+    },
+    {
+      "q": "Dans la conception du populisme de Kurt Weyland (2001), qu'est-ce qui le caractérise : des idées ou autre chose ?",
+      "r": "Une **stratégie politique** : un dirigeant personnalisé cherche ou exerce le pouvoir par ce moyen."
+    },
+    {
+      "q": "Selon Jan-Werner Müller (2016), quel critère, au-delà de la critique des élites, fait le populisme ?",
+      "r": "L'**antipluralisme** : prétendre être les seuls représentants du vrai peuple."
+    },
+    {
+      "q": "Chez Ernesto Laclau (*La raison populiste*, 2005), comment le « peuple » se constitue-t-il ?",
+      "r": "Il est **construit par le discours** : des demandes différentes sont articulées contre un adversaire commun autour d'un « signifiant vide »."
+    }
+  ],
+  "question_reflexion": "Prenez un acteur politique que vous entendez qualifier de « populiste » : quelle définition le fait entrer dans la catégorie, laquelle l'en exclurait, et quel indice observable permettrait de départager ?",
+  "a_verifier": [
+    "La définition de Mudde est recoupée par Gidron et Bonikowski (p. 543) ; la mention de ses deux opposés (élitisme, pluralisme) vient d'une extraction résumée de l'article, à vérifier sur le texte.",
+    "Weyland (2001) et les ouvrages de Kazin et Hawkins sont présentés d'après Gidron et Bonikowski, sans lecture directe.",
+    "Laclau et Müller n'ont pas été lus directement : présentation d'après Tarragoni (2017) et Berville (2017). L'idée que le populisme remet du conflit dans la représentation est formulée d'après Tarragoni.",
+    "Les chiffres 12 % et 32 % sont des approximations de PopuList 3.0 (données jusqu'en 2022). Une version 4.0 (mai 2026) existe, mais ses chiffres n'ont pas été lus ; la page d'accueil donne deux dates de fin de couverture différentes (1er mai et 1er juin 2026).",
+    "Aucun parti français n'est classé ici : consulter la base PopuList avant de le faire.",
+    "Les effets des gouvernements populistes sur les contre-pouvoirs ne sont pas traités : études empiriques non lues."
+  ]
+}
