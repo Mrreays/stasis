@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-23",
+  "type": "notion",
+  "parcours": "Idéologies",
+  "sujet_curriculum": "Le nationalisme",
+  "titre": "Le nationalisme : une nation « imaginée » ou un héritage ? Définitions et débats",
+  "resume": "Le nationalisme est un ensemble de croyances sur la nation, ses devoirs et son droit à l'autodétermination, mais les chercheurs divergent sur ce qu'est une nation et sur son ancienneté. La frontière entre nationalisme « civique » et « ethnique » est elle-même contestée.",
+  "contenu_md": "## La question\n\n« Nationalisme » recouvre au moins trois choses : un **mouvement politique**, une **disposition psychologique** (l'attachement à sa nation) et un **système de croyances**, c'est-à-dire une idéologie. La Stanford Encyclopedia of Philosophy (Miscevic, 2025) se concentre sur le troisième sens, et le mot sert aussi bien à décrire qu'à condamner. Cette leçon pose trois questions : qu'est-ce qu'une nation, depuis quand existe-t-elle, et peut-on distinguer un « bon » d'un « mauvais » nationalisme ?\n\n## Un noyau de croyances\n\nSelon la SEP, qui reprend David Miller (1995), toute forme de nationalisme repose sur trois croyances. Les nations sont **réelles et valables** : s'y sentir appartenir n'est pas une illusion. Elles sont **éthiquement significatives** : on a envers ses compatriotes des devoirs particuliers. Elles sont **politiquement significatives** : elles peuvent prétendre à l'autodétermination, ce qui ne signifie pas toujours avoir un État. Ce noyau se combine avec d'autres idéologies : on peut être nationaliste conservateur, socialiste ou libéral.\n\n## Qu'est-ce qu'une nation ?\n\nLa réponse la plus célèbre en France est celle d'Ernest Renan, dans sa conférence de 1882. Pour lui, deux choses font une nation : un **riche legs de souvenirs** en commun, et un **consentement présent**, la volonté de vivre ensemble, d'où la formule de la nation comme « plébiscite de tous les jours ». Renan écarte la race, la langue et la religion comme critères suffisants.\n\nLa SEP relève cependant que cela ne suffit pas : d'autres groupes (certaines communautés religieuses) partagent mémoire et volonté commune sans être des nations. Il faut en outre que ses membres croient à un trait politiquement pertinent qui les distingue de leurs voisins. John Stuart Mill (1861) listait plusieurs sources possibles du sentiment national (descendance, langue, religion, géographie, histoire politique commune) sans en faire ni une condition nécessaire ni une condition suffisante.\n\n## Une idée ancienne ou moderne ?\n\nC'est le débat académique central. Les **modernistes** estiment que la nation est liée à la modernité. Pour Ernest Gellner (1983), le nationalisme est d'abord un principe politique : l'unité politique et l'unité nationale doivent coïncider, et il accompagne les sociétés industrielles et l'alphabétisation. Pour Benedict Anderson (1983), la nation est une **communauté politique imaginée**, limitée et souveraine : ses membres ne se connaîtront jamais tous, mais chacun porte en lui l'image de leur communion. « Imaginée » ne veut pas dire « fausse » ; Anderson relie ce sentiment à l'imprimé en langues vernaculaires.\n\nL'historienne Anne-Marie Thiesse (*La Création des identités nationales*, 1999) montre en France et en Europe comment s'est fabriquée la « liste de base » d'une identité nationale : ancêtres fondateurs, histoire, héros, langue, monuments, paysages, folklore. Elle souligne que cette fabrication a été collective, volontariste, et que l'exaltation du passé a accompagné l'entrée dans la modernité.\n\nD'autres chercheurs nuancent. Anthony D. Smith (1986) admet que les nations sont modernes mais insiste sur les mythes, symboles et mémoires ethniques qui leur préexistent. Azar Gat (2013) défend des racines historiques beaucoup plus profondes. Il n'y a donc **pas de consensus** : le modernisme domine, il est contesté.\n\n## Nationalisme et patriotisme\n\nOn oppose souvent un patriotisme sain, amour de son pays, à un nationalisme toxique. La SEP juge cette image trop simple. Le patriotisme est d'abord un trait de caractère, et il est bien plus ancien (la patrie antique était la cité ou la république). Le nationalisme est d'abord un ensemble de croyances sur la nation et l'autodétermination. La question de la préférence pour ses compatriotes se pose dans les deux cas.\n\n## Nation civique, nation ethnique : une frontière contestée\n\nOn oppose volontiers une conception **civique** (adhésion à des principes politiques) à une conception **ethnique** (descendance), la France étant souvent rangée du premier côté et l'Allemagne du second, depuis Rogers Brubaker (1992). Cette opposition est discutée. Pour certains auteurs cités par la SEP (Ignatieff, Barry), seul un nationalisme purement civique est acceptable par égalité entre citoyens. D'autres (Yack, 2012) répondent qu'une nation purement civique est un mythe : les nations réelles combinent choix et héritage culturel. Brubaker (2004) propose de traiter « nation » comme une **catégorie de pratique** et une revendication politique, et défend, dans le contexte américain, des formes inclusives de nationalisme.\n\n## Faits, débats, valeurs\n\n**Établis** : les éléments d'une identité nationale (histoire, héros, langue, folklore) ont été activement élaborés en Europe aux XVIIIe-XXe siècles (Thiesse). **Contestés** : l'ancienneté des nations (Gellner contre Smith et Gat), et l'effet de l'identité nationale sur la confiance et le soutien à la redistribution, sur lequel la SEP juge les preuves mitigées. **Valeurs** : faut-il privilégier ses compatriotes, et quelle place donner à la culture partagée ? La science politique éclaire ces questions sans les trancher.\n\n## La méthode à garder\n\nDevant un discours « nationaliste », demandez : de quel sens parle-t-on (mouvement, sentiment, idéologie) ? Quelle définition de la nation est utilisée ? Quelle partie du propos est un fait vérifiable, laquelle un jugement de valeur ?",
+  "points_cles": [
+    "Trois croyances forment le noyau du nationalisme (Miller, 1995) : les nations sont réelles, éthiquement et politiquement significatives.",
+    "Renan (1882) : une nation tient à un legs de souvenirs et à un consentement présent, un « plébiscite de tous les jours ».",
+    "Les modernistes (Gellner, Anderson, Thiesse) voient la nation comme liée à la modernité ; Smith et Gat insistent sur des racines plus anciennes : pas de consensus.",
+    "L'opposition entre nation « civique » et « ethnique » est discutée, et le nationalisme se distingue du patriotisme, sans que la frontière soit nette."
+  ],
+  "positions": [
+    {
+      "position": "Modernisme : la nation est un produit de la modernité",
+      "argument": "Industrialisation, alphabétisation et imprimé en langues vernaculaires créent les conditions de communautés nationales de masse ; les traditions nationales sont en grande partie élaborées.",
+      "auteurs": [
+        "Ernest Gellner",
+        "Benedict Anderson",
+        "Anne-Marie Thiesse"
+      ]
+    },
+    {
+      "position": "Ethnosymbolisme et racines profondes",
+      "argument": "Les nations modernes se construisent sur des mythes, symboles et mémoires ethniques antérieurs ; certains défendent même une continuité historique plus longue encore.",
+      "auteurs": [
+        "Anthony D. Smith",
+        "Azar Gat"
+      ]
+    },
+    {
+      "position": "Nationalisme libéral",
+      "argument": "Une identité nationale partagée et ouverte soutient la confiance entre citoyens et la solidarité redistributive, et reste compatible avec les droits individuels.",
+      "auteurs": [
+        "David Miller",
+        "Yael Tamir",
+        "Will Kymlicka"
+      ]
+    },
+    {
+      "position": "Nationalisme conservateur",
+      "argument": "L'identité nationale héritée des générations précédentes doit être traitée comme faisant autorité, et la loyauté nationale comme une vertu cardinale.",
+      "auteurs": [
+        "Roger Scruton",
+        "Yoram Hazony"
+      ]
+    },
+    {
+      "position": "Cosmopolitisme et nationalisme purement civique",
+      "argument": "Les identités nationales peuvent être des inventions servant à obtenir la loyauté au profit de l'État, et la partialité envers les compatriotes est moralement arbitraire ; pour certains, seule une adhésion aux principes politiques est acceptable.",
+      "auteurs": [
+        "Michael Ignatieff",
+        "Brian Barry"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Nenad Miscevic, « Nationalism », Stanford Encyclopedia of Philosophy (première publication 19 juin 2025)",
+      "url": "https://plato.stanford.edu/entries/nationalism/",
+      "niveau": "academique",
+      "positionnement": "Encyclopédie philosophique à comité éditorial ; entrée lue en grande partie. Source principale de cette leçon pour Miller, Yack, Gat, Smith, Ignatieff, Barry, Tamir, Kymlicka, Scruton et Hazony."
+    },
+    {
+      "titre": "Rogers Brubaker, « In the name of the nation: reflections on nationalism and patriotism », Citizenship Studies, vol. 8, n° 2, 2004, p. 115-127",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/1362102042000214705",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; seul le résumé a été lu."
+    },
+    {
+      "titre": "Anne-Marie Thiesse, La Création des identités nationales. Europe, XVIIIe-XXe siècle, Seuil, 1999 (rééd. 2014)",
+      "url": "https://shs.cairn.info/la-creation-des-identites-nationales-europe-xviiie-xxe-siecle--9782020342476",
+      "niveau": "academique",
+      "positionnement": "Ouvrage universitaire ; page de présentation lue sur Cairn, texte non consulté."
+    },
+    {
+      "titre": "Ernest Renan, « Qu'est-ce qu'une nation ? », conférence du 11 mars 1882 (extrait en traduction anglaise)",
+      "url": "https://www.panarchy.org/renan/nation.en.html",
+      "niveau": "academique",
+      "positionnement": "Texte primaire historique d'un auteur libéral du XIXe siècle ; extrait traduit, hébergé sur un site tiers d'orientation libertarienne (Panarchy) : à recouper sur une édition de référence."
+    },
+    {
+      "titre": "Rogers Brubaker, Citizenship and Nationhood in France and Germany, Harvard University Press, 1992",
+      "url": "https://www.fulcrum.org/concern/monographs/4b29b618p?locale=en",
+      "niveau": "academique",
+      "positionnement": "Ouvrage universitaire ; seule la notice a été consultée (accès restreint), non le texte."
+    },
+    {
+      "titre": "Ernest Gellner, Nations and Nationalism, Blackwell, 1983 ; Benedict Anderson, Imagined Communities, 1983",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Ouvrages non lus directement ; présentés d'après la SEP, avec la citation d'Anderson telle que rapportée par elle."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Quelles sont, selon Ernest Renan (conférence de 1882), les deux conditions de l'existence d'une nation ?",
+      "r": "Un **riche legs de souvenirs** en commun et un **consentement présent** : la volonté de vivre ensemble, d'où la nation comme « plébiscite de tous les jours »."
+    },
+    {
+      "q": "Que signifie « imaginée » dans la définition de la nation de Benedict Anderson (1983) ?",
+      "r": "Les membres ne se connaîtront jamais tous, mais chacun porte en lui **l'image de leur communion**. « Imaginée » ne veut pas dire « fausse »."
+    },
+    {
+      "q": "Quelles sont les trois croyances qui constituent l'idée de nationalité selon David Miller (1995), reprises par la SEP ?",
+      "r": "1. Les nations sont **réelles et valables**.\n2. Elles sont **éthiquement significatives** (devoirs envers les compatriotes).\n3. Elles sont **politiquement significatives** (prétention à l'autodétermination)."
+    },
+    {
+      "q": "Quelle objection Bernard Yack (2012) oppose-t-il à l'idée d'une nation purement « civique » ?",
+      "r": "C'est un **mythe** : une identité nationale réelle combine **choix et héritage culturel**, elle n'est pas seulement l'adhésion à des principes politiques partagés."
+    }
+  ],
+  "question_reflexion": "Dans un discours que vous entendez sur « la nation », repérez la définition de la nation sous-entendue (souvenirs et consentement, culture, descendance, principes politiques). Cette définition relève-t-elle d'un fait vérifiable ou d'un jugement de valeur ?",
+  "a_verifier": [
+    "Gellner (1983) et Anderson (1983) sont présentés d'après la SEP et des résumés, sans lecture directe ; le lien de Gellner avec l'industrialisation et l'alphabétisation est à vérifier sur le texte.",
+    "Les positions de Smith (1986), Gat (2013), Yack (2012), Ignatieff, Barry, Tamir, Kymlicka, Scruton, Hazony et Laborde viennent de la SEP ; aucun de ces ouvrages n'a été lu.",
+    "Le contraste France civique / Allemagne ethnique, associé à Brubaker (1992), est repris de la littérature courante ; le livre n'a pas été lu.",
+    "Le texte de Renan est cité d'après un extrait traduit sur un site tiers et la citation de la SEP ; comparer avec une édition française de référence.",
+    "L'affirmation que les preuves sont mitigées sur l'effet de l'identité nationale sur la confiance et la redistribution vient de la SEP (Moore, Miller et Ali, Holtug) ; ces études n'ont pas été lues.",
+    "Thiesse : seuls la présentation de l'éditeur et la table des matières ont été lues ; la formulation « fabrication collective et volontariste » reprend la présentation."
+  ]
+}
