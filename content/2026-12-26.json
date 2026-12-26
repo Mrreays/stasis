@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-26",
+  "type": "synthese",
+  "parcours": "Synthèse hebdomadaire : définitions, preuves et contrôles",
+  "titre": "Définir, mesurer, contrôler : le fil de la semaine du 20 au 25 décembre 2026",
+  "resume": "Croissance verte, populisme, nationalisme, néolibéralisme et budget 2027 : la semaine rappelle qu'un mot politique recouvre des définitions concurrentes, que la recherche chiffre sans trancher les valeurs, et que le droit distingue plusieurs types de contrôle.",
+  "contenu_md": "## Le fil de la semaine\n\nDu 20 au 25 décembre 2026, six séances : le débat croissance verte contre décroissance (20 décembre), le populisme (21), les recours contre les budgets 2027 devant le Conseil constitutionnel (22 et 24), le nationalisme (23) et le néolibéralisme (25). Un fil les relie : **un mot politique ne désigne pas un objet unique, et les désaccords sur les faits se distinguent des désaccords sur les valeurs**.\n\n## Fil 1 : trois « -ismes », trois définitions concurrentes\n\nLes trois leçons d'idéologies suivent la même structure. Le populisme est une idéologie « mince » pour Mudde (2004), une stratégie de dirigeant pour Weyland (2001), une logique de construction du peuple pour Laclau (2005), et un antipluralisme pour Müller (2016). Le nationalisme se définit par trois croyances chez Miller (1995), reprises par la Stanford Encyclopedia of Philosophy, mais les chercheurs divergent sur l'ancienneté de la nation (Gellner et Anderson contre Smith et Gat). Le néolibéralisme est une doctrine (Hayek, Friedman, Buchanan) selon Vallier, une rationalité de gouvernement selon Dardot et Laval (2009), et un terme jugé incohérent par Venugopal (2015). Dans chaque cas, **la définition choisie détermine ce qu'on classe sous l'étiquette** : il faut dire laquelle on discute avant de débattre.\n\n## Fil 2 : établi, contesté, valeurs\n\nLe débat du 20 décembre en donne le schéma. Établi : le découplage relatif entre PIB et émissions est fréquent, et le découplage absolu existe dans certains pays riches (Haberl et al., 2020 ; Infante-Amate et al., 2025). Contesté : sa vitesse. Vogel et Hickel (2023) estiment qu'aux rythmes atteints, les pays riches mettraient plus de 220 ans à réduire leurs émissions de 95 %. Relève des valeurs : choisir entre innovation et post-croissance suppose d'arbitrer entre des préférences que les trajectoires chiffrées ne tranchent pas. La leçon sur le néolibéralisme rejoint ce point : des économistes du FMI (Ostry, Loungani, Furceri, 2016) évaluent deux politiques, la libéralisation des capitaux et la consolidation budgétaire, et jugent leurs bénéfices en croissance incertains et leurs coûts en inégalités importants. Évaluer une politique ne revient pas à trancher la question de sa légitimité.\n\n## Fil 3 : le droit distingue plusieurs contrôles\n\nLes deux leçons sur le budget montrent qu'une même loi est contestée sous plusieurs angles de nature différente. La rétroactivité fiscale relève de la jurisprudence sur les effets légitimement attendus : selon la décision 2014-435 QPC, il faut un motif d'intérêt général suffisant, et la seule volonté d'augmenter les recettes n'en est pas un. Les saisines enregistrées le 21 décembre 2026 (2026-919 DC) invoquent aussi les cavaliers budgétaires (contrôle de procédure), l'égalité (contrôle de fond) et la sincérité. Savoir quel contrôle est en jeu permet d'estimer ce que le Conseil peut censurer. À la date de cette leçon, aucune décision n'a été trouvée.\n\n## Fil 4 : un rapprochement à discuter\n\nUn rapprochement, propre à cette synthèse et non issu d'une source : le « peuple » chez Laclau et la nation « imaginée » chez Anderson sont tous deux traités comme des sujets collectifs construits plutôt que donnés. « Imaginée » ne veut pas dire « fausse », et la construction du peuple n'est pas, chez Laclau, un jugement sur sa valeur démocratique, que Müller conteste. Ce lien est une hypothèse de lecture.\n\n## À retenir\n\nDéfinir les mots avant de les opposer ; séparer ce que les données établissent de ce qui est contesté et de ce qui relève de valeurs ; identifier le type de contrôle juridique en cause ; marquer ses propres rapprochements comme tels.\n",
+  "points_cles": [
+    "Populisme, nationalisme et néolibéralisme recouvrent chacun des définitions concurrentes : la définition choisie détermine ce qu'on classe sous l'étiquette.",
+    "Débat croissance verte / décroissance : le découplage relatif est établi, sa vitesse est contestée, et le choix de stratégie relève de valeurs (Haberl et al., 2020 ; Vogel et Hickel, 2023).",
+    "Contre les budgets 2027, les saisines du 21 décembre 2026 (2026-919 DC) combinent des contrôles de nature différente : rétroactivité, cavalier (procédure), égalité (fond), sincérité.",
+    "Évaluer une politique (FMI, 2016) n'est pas trancher sa légitimité : la recherche chiffre des effets, les valeurs arbitrent."
+  ],
+  "sources": [
+    {
+      "titre": "Haberl et al., A systematic review of the evidence on decoupling of GDP, resource use and GHG emissions, part II: synthesizing the insights, Environmental Research Letters, 15(6), 2020",
+      "url": "https://doi.org/10.1088/1748-9326/ab842a",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; revue systématique de 835 articles, non partisane."
+    },
+    {
+      "titre": "Vogel et Hickel, Is green growth happening? An empirical analysis of achieved versus Paris-compliant CO2-GDP decoupling in high-income countries, Lancet Planetary Health, 7(9), 2023",
+      "url": "https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(23)00174-2/fulltext",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; auteurs favorables à la post-croissance (conclusion normative dans l'article)."
+    },
+    {
+      "titre": "Cas Mudde, « The Populist Zeitgeist », Government and Opposition, vol. 39, n° 4, 2004, p. 541-563",
+      "url": "https://www.cambridge.org/core/journals/government-and-opposition/article/populist-zeitgeist/2CD34F8B25C4FFF4F322316833DB94B7",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; résumé lu, définition recoupée avec la citation qu'en donnent Gidron et Bonikowski."
+    },
+    {
+      "titre": "Federico Tarragoni, « Le peuple selon Ernesto Laclau », La Vie des idées, 3 novembre 2017",
+      "url": "https://laviedesidees.fr/Le-peuple-selon-Ernesto-Laclau",
+      "niveau": "academique",
+      "positionnement": "Portrait critique par un sociologue, dans une revue d'idées en ligne."
+    },
+    {
+      "titre": "Hervé Berville, « Populism is a Form of Anti-Pluralism » (recension de J.-W. Müller), Books & Ideas, 5 juin 2017",
+      "url": "https://laviedesidees.fr/Populism-is-a-Form-of-Anti-Pluralism",
+      "niveau": "academique",
+      "positionnement": "Recension ; le livre de Müller n'a pas été lu directement."
+    },
+    {
+      "titre": "Nenad Miscevic, « Nationalism », Stanford Encyclopedia of Philosophy (première publication 19 juin 2025)",
+      "url": "https://plato.stanford.edu/entries/nationalism/",
+      "niveau": "academique",
+      "positionnement": "Encyclopédie philosophique à comité éditorial ; entrée lue en grande partie. Source principale de cette leçon pour Miller, Yack, Gat, Smith, Ignatieff, Barry, Tamir, Kymlicka, Scruton et Hazony."
+    },
+    {
+      "titre": "Conseil constitutionnel, décision n° 2014-435 QPC du 5 décembre 2014 (contribution exceptionnelle sur les hauts revenus)",
+      "url": "https://www.conseil-constitutionnel.fr/en/decision/2014/2014435QPC.htm",
+      "niveau": "officiel",
+      "positionnement": "Texte de la décision, source primaire institutionnelle"
+    },
+    {
+      "titre": "Conseil constitutionnel, 2026-919 DC, saisine de soixante sénateurs (groupe LR), reçue le 21 décembre 2026",
+      "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinesen_1.pdf",
+      "niveau": "officiel",
+      "positionnement": "Document de procédure publié par le Conseil ; contient les arguments des requérants, pas ceux du Conseil"
+    },
+    {
+      "titre": "Conseil constitutionnel, 2026-919 DC, saisine de députés LFI, Écologiste et Social, GDR, enregistrée le 21 décembre 2026",
+      "url": "https://www.conseil-constitutionnel.fr/sites/default/files/2026-12/2026919dc_saisinedep-1.pdf",
+      "niveau": "officiel",
+      "positionnement": "Document de procédure publié par le Conseil ; arguments des requérants de gauche"
+    },
+    {
+      "titre": "Kevin Vallier, « Neoliberalism », Stanford Encyclopedia of Philosophy (première publication 9 juin 2021, révision substantielle 10 mars 2026)",
+      "url": "https://plato.stanford.edu/archives/win2026/entries/neoliberalism/",
+      "niveau": "academique",
+      "positionnement": "Encyclopédie philosophique à comité éditorial ; reconstruction doctrinale assumée, une lecture parmi d'autres. Source de la définition, des figures centrales et des controverses."
+    },
+    {
+      "titre": "Rajesh Venugopal, « Neoliberalism as concept », Economy and Society, vol. 44, n° 2, 2015, p. 165-187 (DOI 10.1080/03085147.2015.1013356)",
+      "url": "https://eprints.lse.ac.uk/60471",
+      "niveau": "academique",
+      "positionnement": "Article de revue à comité de lecture, critique du terme. Seule la notice du dépôt LSE a été lue (abstract), pas le texte complet."
+    },
+    {
+      "titre": "Jonathan D. Ostry, Prakash Loungani, Davide Furceri, « Neoliberalism: Oversold? », Finance & Development, vol. 53, n° 2, juin 2016",
+      "url": "https://www.imf.org/external/pubs/ft/fandd/2016/06/ostry.htm",
+      "niveau": "officiel",
+      "positionnement": "Article de vulgarisation par des chercheurs du FMI, non évalué par les pairs ; les opinions engagent les auteurs, pas l'institution."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Pourquoi faut-il, avant de débattre de « populisme », de « nationalisme » ou de « néolibéralisme », préciser quelle définition on utilise ?",
+      "r": "Chaque terme a des définitions concurrentes (populisme : idéologie « mince » chez Mudde, stratégie chez Weyland, logique chez Laclau). La **définition choisie détermine ce qu'on range sous l'étiquette**."
+    },
+    {
+      "q": "Dans le débat croissance verte / décroissance, que calculent Vogel et Hickel (2023) sur le rythme de découplage des pays riches ?",
+      "r": "Aux rythmes atteints, les pays riches mettraient **plus de 220 ans à réduire leurs émissions de 95 %**. Le choix entre innovation et post-croissance engage pourtant des valeurs : les auteurs plaident eux-mêmes pour la post-croissance."
+    },
+    {
+      "q": "Dans les saisines contre la loi de finances 2027 (2026-919 DC), en quoi le contrôle des cavaliers budgétaires diffère-t-il de celui de l'égalité ?",
+      "r": "Le **cavalier** est un contrôle de **procédure** (disposition étrangère au domaine d'une loi de finances, écartée sans juger le fond). L'**égalité** est un contrôle de **fond**."
+    },
+    {
+      "q": "Quel point commun un rapprochement de lecture établit-il entre le « peuple » chez Laclau et la nation « imaginée » chez Anderson ?",
+      "r": "Les deux sont traités comme des sujets collectifs **construits** plutôt que donnés. « Imaginée » ne veut pas dire « fausse ». Ce rapprochement est une hypothèse de lecture, non une thèse des auteurs."
+    }
+  ],
+  "question_reflexion": "Choisissez l'un des trois termes (populisme, nationalisme, néolibéralisme) : quelle définition retiendriez-vous, et quel cas politique changerait de classement avec une autre définition ?",
+  "a_verifier": [
+    "Aucune décision du Conseil constitutionnel sur 2026-919 DC n'a été trouvée le 26 décembre 2026 (recherche web) ; la date de décision reste à confirmer sur le site du Conseil.",
+    "Des saisines supplémentaires (socialistes, RN, macronistes) sont signalées par des extraits de presse non lus en entier : nombre et contenu à vérifier.",
+    "Cette synthèse reprend les lectures des leçons du 20 au 25 décembre, souvent faites à partir de résumés ou d'extraits : les chiffres (220 ans, 95 %) et attributions sont à recouper sur les textes intégraux.",
+    "Le rapprochement entre Laclau et Anderson est propre à cette synthèse : aucune des sources lues ne le formule.",
+    "Les positions de Mudde, Weyland, Müller, Miller, Dardot et Laval sont présentées d'après des recensions ou la SEP, non d'après les ouvrages."
+  ]
+}
