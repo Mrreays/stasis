@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-27",
+  "type": "debat",
+  "parcours": "Institutions et théorie démocratique",
+  "titre": "Le dernier mot sur la loi : aux élus ou au juge constitutionnel ?",
+  "resume": "Le contrôle de constitutionnalité protège-t-il la démocratie ou la limite-t-il ? La recherche distingue un contrôle « fort » et un contrôle « faible », et le désaccord porte sur des valeurs autant que sur des faits.",
+  "contenu_md": "## La question\n\nQuand une loi votée par des élus heurte les droits garantis par la Constitution, qui doit trancher : le Parlement lui-même, ou un juge constitutionnel non élu ? Le sujet est au cœur de l'actualité institutionnelle : le 21 décembre 2026, six saisines ont été enregistrées contre la loi de finances pour 2027 (affaire 2026-919 DC), et le Conseil constitutionnel devait statuer avant la fin de l'année. Cette leçon ne porte pas sur le contenu de cette décision, mais sur la question de principe qu'elle pose.\n\n## Cadre factuel\n\n**Établi : l'architecture française.** Le Conseil compte neuf membres nommés pour neuf ans, trois par le président de la République, trois par le président de l'Assemblée et trois par celui du Sénat ; les anciens présidents de la République y siègent de droit (art. 56 de la Constitution). Il contrôle les lois avant promulgation (art. 61) et, depuis 2010, à l'occasion d'un litige (QPC, art. 61-1).\n\n**Établi : il censure souvent.** D'après son bilan statistique au 30 juin 2026, sur les décisions QPC rendues depuis mars 2010, environ 32 % concluent à une non-conformité partielle ou totale (348 sur 1 091). Pour le contrôle des lois avant promulgation depuis 1959, environ 47 % (427 sur 901). Ces chiffres sont publiés par l'institution elle-même et ne disent pas si les censures étaient justifiées.\n\n**Établi : l'opposition est la principale saisissante.** Depuis la réforme de 1974, 60 députés ou 60 sénateurs peuvent saisir le Conseil : les parlementaires totalisent 884 saisines en DC depuis 1959 (540 députés, 344 sénateurs), contre 16 pour le président de la République.\n\n**Contesté : ce que ce pouvoir fait à la démocratie.** Les chercheurs ne s'accordent ni sur sa légitimité ni sur son efficacité réelle. Il s'agit d'un désaccord de valeurs autant que de faits : que doit protéger en priorité une démocratie, la décision majoritaire ou les droits qui la bornent ?\n\n## Les positions\n\nTrois lectures sérieuses s'affrontent (détail dans les positions). Pour la critique démocratique, la loi votée par des élus doit primer, car les citoyens désaccordent de bonne foi sur la portée des droits et le vote est la manière égalitaire de trancher. Pour les défenseurs du contrôle fort, la démocratie ne se réduit pas à la règle majoritaire : les droits en sont les conditions, et un juge indépendant peut les protéger contre une majorité. Pour la voie médiane, on garde un contrôle mais on lui retire le dernier mot, ou on corrige ses défauts de fonctionnement.\n\n## Précautions de lecture\n\n- Waldron précise lui-même que son argument vaut pour des sociétés dont les institutions fonctionnent correctement et où le désaccord sur les droits est sincère ; il ne vaut pas pour un régime où ces conditions manquent. La discussion porte donc aussi sur le fait de savoir si la France les remplit.\n- Le bilan de Benzina (2020) vient d'un juriste favorable au contrôle : il critique l'efficacité de la QPC, pas son principe.\n- Les statistiques de censure mesurent une activité, pas une qualité.\n\n## Ce qui relève des valeurs\n\nChoisir exige d'arbitrer entre le poids donné à la volonté de la majorité, la protection des minorités et la confiance accordée aux juges comme aux élus. Les travaux éclairent les mécanismes. Ils ne désignent pas la bonne réponse.\n",
+  "points_cles": [
+    "Le Conseil constitutionnel censure en tout ou partie environ 32 % des décisions QPC (2010-juin 2026) et environ 47 % des décisions de contrôle a priori (1959-juin 2026), d'après ses propres statistiques.",
+    "La critique démocratique (Waldron, 2006) vise le contrôle « fort », où le juge a le dernier mot ; elle suppose des institutions qui fonctionnent et un désaccord de bonne foi sur les droits.",
+    "Les défenseurs du contrôle (Dworkin, 1996) soutiennent que les droits sont des conditions de la démocratie, non des limites extérieures.",
+    "Une voie médiane existe : contrôle « faible » laissant le dernier mot au législateur (Gardbaum, 2013), ou réforme de la procédure (Benzina, 2020)."
+  ],
+  "positions": [
+    {
+      "position": "Le dernier mot doit revenir aux élus",
+      "argument": "Quand des citoyens raisonnables désaccordent sur la portée des droits, la façon la plus égalitaire de trancher est de voter, avec des représentants responsables devant les électeurs. Confier la décision finale à un petit groupe de juges non élus revient à donner moins de poids à chaque citoyen et à déplacer le désaccord sans le résoudre. L'argument vaut pour des sociétés aux institutions démocratiques et judiciaires qui fonctionnent et attachées aux droits.",
+      "auteurs": [
+        "Jeremy Waldron (The Core of the Case Against Judicial Review, Yale Law Journal, 2006)",
+        "Andrei Marmor (cité par la Stanford Encyclopedia of Philosophy)"
+      ]
+    },
+    {
+      "position": "Un contrôle fort est une condition de la démocratie",
+      "argument": "La démocratie ne se définit pas seulement par la règle majoritaire mais par des conditions : égal respect des personnes, liberté de parole, droit de participer. Une majorité peut les violer. Un juge indépendant peut corriger ces violations, et c'est la qualité des résultats pour ces conditions qui doit servir de critère. La QPC prolonge cette logique en ouvrant la voie à chaque justiciable.",
+      "auteurs": [
+        "Ronald Dworkin (Freedom's Law, 1996)",
+        "Doctrine française du contentieux constitutionnel, dont Louis Favoreu et Dominique Rousseau (voir a_verifier)"
+      ]
+    },
+    {
+      "position": "Ni suppression ni dernier mot au juge : un contrôle faible ou réformé",
+      "argument": "Les objections démocratiques valent surtout contre le contrôle fort. Un contrôle qui alerte et motive mais laisse au législateur la possibilité de passer outre (modèle de la clause dérogatoire du Canada, art. 33) concilie droits et procédure démocratique. Autre version : conserver le contrôle, mais corriger sa procédure, car l'efficacité de la QPC pour protéger les droits est plus nuancée que ne le dit la communication de l'institution.",
+      "auteurs": [
+        "Stephen Gardbaum (The New Commonwealth Model of Constitutionalism, 2013)",
+        "Samy Benzina (Jus Politicum, 17 décembre 2020)"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Waluchow et Kyritsis, « Constitutionalism », Stanford Encyclopedia of Philosophy (section « Critical Theories »)",
+      "url": "https://plato.stanford.edu/entries/constitutionalism/",
+      "niveau": "academique",
+      "positionnement": "Encyclopédie à comité éditorial ; synthèse neutre des critiques « démocratiques » et des réponses (contrôle faible)."
+    },
+    {
+      "titre": "Jeremy Waldron, « The Core of the Case Against Judicial Review », Yale Law Journal, 115(6), 2006, p. 1346 et s.",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Article à comité de lecture ; position critique du contrôle fort, assumée par l'auteur."
+    },
+    {
+      "titre": "Ronald Dworkin, Freedom's Law: The Moral Reading of the American Constitution, Harvard University Press, 1996",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Ouvrage universitaire ; défense d'une conception constitutionnelle de la démocratie."
+    },
+    {
+      "titre": "Stephen Gardbaum, The New Commonwealth Model of Constitutionalism, Cambridge University Press, 2013",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Ouvrage universitaire ; défense du contrôle faible, d'après le résumé de la Stanford Encyclopedia."
+    },
+    {
+      "titre": "Samy Benzina, « Dix ans de QPC : au-delà de la communication du Conseil constitutionnel », blog Jus Politicum, 17 décembre 2020",
+      "url": "https://blog.juspoliticum.com/2020/12/17/dix-ans-de-qpc-au-dela-de-la-communication-du-conseil-constitutionnel-par-samy-benzina%E2%80%A8/",
+      "niveau": "academique",
+      "positionnement": "Billet d'un professeur de droit public (Poitiers), non relu par des pairs ; critique l'efficacité de la QPC et appelle des réformes de procédure, sans contester le principe du contrôle."
+    },
+    {
+      "titre": "Conseil constitutionnel, bilan statistique (mise à jour du 30 juin 2026)",
+      "url": "https://www.conseil-constitutionnel.fr/bilan-statistique",
+      "niveau": "officiel",
+      "positionnement": "Statistiques produites par l'institution contrôlée ; comptages à vérifier dans « Comprendre les statistiques »."
+    },
+    {
+      "titre": "Constitution du 4 octobre 1958, texte intégral en vigueur (art. 56, 61, 61-1)",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+      "niveau": "officiel",
+      "positionnement": "Texte de référence."
+    },
+    {
+      "titre": "Conseil constitutionnel, affaires en instance (consulté le 27 décembre 2026)",
+      "url": "https://www.conseil-constitutionnel.fr/decisions/affaires-en-instances",
+      "niveau": "officiel",
+      "positionnement": "Tableau de bord officiel des affaires à juger."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Qu'est-ce qui distingue un contrôle de constitutionnalité « fort » d'un contrôle « faible » (Stanford Encyclopedia of Philosophy, d'après Gardbaum) ?",
+      "r": "**Fort** : la décision du juge est finale et peut annuler la loi sans que le législateur puisse passer outre. **Faible** : le législateur garde le dernier mot, par exemple grâce à la clause dérogatoire de l'article 33 de la Charte canadienne. Les objections démocratiques de Waldron visent surtout le contrôle fort."
+    },
+    {
+      "q": "D'après le bilan statistique du Conseil constitutionnel au 30 juin 2026, quelle part des décisions QPC rendues depuis mars 2010 conclut à une non-conformité (partielle ou totale) ?",
+      "r": "Environ **32 %** : 348 décisions sur 1 091 (79 partielles et 269 totales). Chiffre produit par l'institution elle-même ; il mesure l'activité, pas la justesse des censures."
+    }
+  ],
+  "question_reflexion": "Parmi les trois positions de cette leçon, choisissez celle qui vous paraît la moins convaincante et défendez-la en 5 phrases, comme si vous deviez convaincre un sceptique, en vous appuyant sur au moins un fait ou un auteur cité ici.",
+  "a_verifier": [
+    "Statut de la décision 2026-919 DC (loi de finances 2027) au 27 décembre 2026 : la presse la disait attendue avant le 31 décembre ; la page officielle des affaires en instance en listait 3 DC non jugées lors de la consultation, sans confirmation de la date de décision.",
+    "Pourcentages calculés par nous à partir des totaux affichés par le Conseil (QPC : 697 conformités, 79 + 269 non-conformités, 46 autres solutions ; DC : 464, 407 + 20, 10) ; règles de comptage à confirmer dans « Comprendre les statistiques ».",
+    "Arguments attribués à Dominique Rousseau et Louis Favoreu : résumés de la doctrine générale (ouvrages cités dans la leçon du 11 novembre 2026), non relus pour cette leçon.",
+    "Titres, éditeurs, pages et dates de Waldron (2006), Dworkin (1996) et Gardbaum (2013) donnés de mémoire et recoupés avec les références de la Stanford Encyclopedia ; à confirmer avant citation formelle.",
+    "Composition du Conseil (art. 56) résumée de mémoire : nominations, membres de droit et mandat de neuf ans à recouper avec le texte intégral."
+  ]
+}
