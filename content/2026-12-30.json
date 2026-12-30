@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-30",
+  "type": "notion",
+  "parcours": "International et comparé",
+  "sujet_curriculum": "Le système politique des États-Unis et le collège électoral",
+  "titre": "Le collège électoral américain : un héritage du XVIIIe siècle ou une règle de représentation contestée ?",
+  "resume": "Le président américain est élu par 538 grands électeurs, nommés État par État, ce qui a déjà donné quatre fois un président battu au vote populaire national. Les chercheurs s'accordent sur les règles, mais se divisent sur le biais en faveur des petits États et sur l'opportunité d'une élection directe.",
+  "contenu_md": "## La question\n\nAux États-Unis, l'électeur ne choisit pas directement le président : son vote désigne des **grands électeurs**, qui élisent ensuite le président et le vice-président. L'ensemble forme le « collège électoral » (*electoral college*). Cette leçon situe d'abord ce mécanisme dans le système politique américain, puis explique ses règles, enfin le débat académique qu'il suscite. Elle prolonge la leçon du 28 décembre 2026 sur le présidentialisme, où Juan Linz voyait dans la « légitimité démocratique duale » un risque de ce type de régime.\n\n## Le cadre : trois pouvoirs séparés, un fédéralisme\n\nLe système américain repose sur une séparation stricte des pouvoirs (connaissance stable, hors source citée ici). Le Congrès, composé de la Chambre des représentants et du Sénat, fait la loi. Le président dirige l'exécutif pour un mandat fixe et ne peut pas être renversé par un vote de défiance. La Cour suprême juge. Les États fédérés gardent de larges compétences, y compris pour organiser les élections. Ce dernier point est essentiel : c'est la Constitution qui laisse aux États la manière de désigner les grands électeurs.\n\n## Les règles du collège électoral\n\nSelon l'article II de la Constitution, chaque État nomme, « de la manière que sa législature détermine », un nombre de grands électeurs égal à celui de ses sénateurs et représentants au Congrès. Le district de Columbia en reçoit trois, par le 23e amendement. Le total est de **538**, et la majorité requise de **270** (National Archives ; Congressional Research Service, CRS).\n\nLe 12e amendement, adopté après l'égalité de 1800 entre Jefferson et Burr, règle le déroulement du vote. Si personne n'atteint la majorité, la Chambre élit le président (et le Sénat, le vice-président) : c'est l'élection dite « contingente » (CRS). Elle s'est produite en 1824.\n\nDans tous les États sauf deux, le candidat arrivé en tête dans l'État remporte **tous** ses grands électeurs : c'est le « winner-take-all ». Le Maine et le Nebraska en attribuent deux au vainqueur de l'État et un par circonscription. En 2016, le Maine a ainsi donné 3 voix à Clinton et 1 à Trump (CRS).\n\nLes grands électeurs sont-ils libres de leur vote ? Pas vraiment. Dans l'arrêt *Chiafalo v. Washington* (2020), la Cour suprême a unanimement jugé qu'un État peut sanctionner ou remplacer un « grand électeur infidèle » qui s'écarte du choix de ses électeurs. Selon le décompte de la Cour, seuls environ 0,5 % des votes de grands électeurs de l'histoire ont été « infidèles », sans jamais changer un résultat (CRS). Enfin, la loi de 2022 sur la réforme du décompte (*Electoral Count Reform Act*) précise que les règles de remplacement doivent être fixées par une loi antérieure au jour de l'élection.\n\n## Ce que l'histoire montre\n\nD'après le CRS, un candidat a presque toujours gagné à la fois le vote populaire national et le collège électoral. Il y a eu **quatre exceptions** : 1876, 1888, 2000 et 2016. Alexander Hamilton justifiait le dispositif dans le *Fédéraliste* n° 68 par deux idées : « le sentiment du peuple » doit intervenir, mais le choix doit aussi revenir à des hommes capables d'un jugement informé. Cette seconde fonction délibérative a disparu avec la discipline des partis.\n\n## Le débat\n\nIci, il faut distinguer les faits établis, les points contestés et les jugements de valeur.\n\n**Faits établis.** Le collège électoral peut produire un vainqueur minoritaire en voix. Les campagnes concentrent leurs moyens sur les États jugés compétitifs : le CRS note que les électeurs de ces États reçoivent plus d'attention, et que même dans de grands États, ceux d'un État jugé acquis peuvent en recevoir moins.\n\n**Point contesté : le biais en faveur des petits États.** Les deux sénateurs de chaque État donnent un « bonus » aux petits États. Grofman et Feld (2005) rappellent pourtant l'argument de théoriciens des jeux : en termes de probabilité d'être décisif (« pivotal power »), ce seraient plutôt les électeurs des grands États qui seraient avantagés. Les auteurs soulignent que la mesure dépend d'hypothèses, notamment sur la compétitivité des États. Il n'y a pas de consensus simple sur le sens de ce biais.\n\n**Jugements de valeur.** Pour Jack Rakove (historien et politiste, Stanford, 2016), un vote national garantirait l'égalité des citoyens et supprimerait l'effet « État-pivot ». Pour George Edwards (*Why the Electoral College Is Bad for America*, 2004), le collège ne protège ni les petits États ni les minorités. À l'inverse, selon la synthèse de Grofman et Feld, les défenseurs mettent en avant le soutien au bipartisme, une issue le plus souvent décisive sans second tour et des contentieux de recomptage limités à quelques États. Michael McConnell (juriste, 2016) concède que le collège ne sert plus ses buts d'origine, juge ses avantages « incertains et mineurs », mais estime que la réforme n'est pas une priorité et n'adviendra pas, faute de la majorité des deux tiers au Congrès et des trois quarts des États.\n\n## Contourner plutôt que supprimer : le NPVIC\n\nSupprimer le collège exigerait un amendement. Une voie alternative est le *National Popular Vote Interstate Compact* (NPVIC) : des États s'engagent à donner leurs grands électeurs au vainqueur du vote populaire national. Il n'entrera en vigueur que lorsque les États adhérents totaliseront 270 voix. Fin 2026, selon la NCSL, 18 États et le district de Columbia l'ont adopté, soit 222 voix, 48 de moins que le seuil. Le CRS note que l'arrêt *Chiafalo*, qui reconnaît aux États un large pouvoir de désigner leurs grands électeurs, pourrait laisser penser que le plan résisterait à un recours ; la presse spécialisée cite pourtant des experts jugeant sa validité judiciaire incertaine.\n\n## Ce qui reste incertain\n\nL'ampleur et le sens du biais « petits États » dépendent du modèle choisi. L'effet réel d'un vote national sur la participation et sur les stratégies des partis reste hypothétique. Enfin, le statut juridique du NPVIC n'a jamais été tranché par un juge.",
+  "points_cles": [
+    "538 grands électeurs, majorité à 270 : chaque État en a autant que de sénateurs et de représentants, plus 3 pour le district de Columbia.",
+    "Winner-take-all dans tous les États sauf le Maine et le Nebraska ; les grands électeurs « infidèles » peuvent être sanctionnés ou remplacés (Chiafalo v. Washington, 2020).",
+    "Quatre élections (1876, 1888, 2000, 2016) ont donné un vainqueur du collège différent de celui du vote populaire national, selon le CRS.",
+    "Le biais en faveur des petits États est contesté : en probabilité d'être décisifs, ce seraient plutôt les grands États qui sont avantagés (Grofman et Feld, 2005)."
+  ],
+  "positions": [
+    {
+      "position": "Remplacer le collège par une élection directe",
+      "argument": "L'égalité des voix serait garantie, les campagnes ne se concentreraient plus sur quelques États-pivots, et le mécanisme ne protège ni les petits États ni les minorités selon les données d'Edwards. Rakove ajoute que la taille d'un État ne détermine pas les préférences réelles de ses habitants.",
+      "auteurs": [
+        "Jack Rakove",
+        "George C. Edwards III"
+      ]
+    },
+    {
+      "position": "Conserver le collège électoral",
+      "argument": "D'après la synthèse de Grofman et Feld, ses défenseurs invoquent le soutien au bipartisme, des résultats le plus souvent décisifs sans second tour au Congrès et des contentieux de recomptage limités à quelques États ; McConnell y voit un léger avantage pour les candidats au soutien territorial large, tout en jugeant ces avantages mineurs.",
+      "auteurs": [
+        "Bernard Grofman",
+        "Scott L. Feld",
+        "Michael W. McConnell"
+      ]
+    },
+    {
+      "position": "Réformer l'attribution des voix sans supprimer l'institution",
+      "argument": "Deux pistes reviennent : répartir les grands électeurs par circonscription, avec un bonus de deux pour le vainqueur de l'État (modèle du Maine et du Nebraska), ou contourner le collège par le pacte interétatique NPVIC.",
+      "auteurs": [
+        "Bernard Grofman",
+        "Scott L. Feld"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Congressional Research Service, The Electoral College: Frequently Asked Questions (R48936)",
+      "url": "https://www.congress.gov/crs-product/R48936",
+      "niveau": "officiel",
+      "positionnement": "Service de recherche non partisan du Congrès américain ; ne contient pas d'analyse juridique."
+    },
+    {
+      "titre": "Congressional Research Service, Supreme Court Clarifies Rules for Electoral College: States May Restrict Faithless Electors (LSB10515, 10 juillet 2020)",
+      "url": "https://www.congress.gov/crs-product/LSB10515",
+      "niveau": "officiel",
+      "positionnement": "Service de recherche non partisan du Congrès américain."
+    },
+    {
+      "titre": "Cour suprême des États-Unis, Chiafalo v. Washington, n° 19-465 (6 juillet 2020)",
+      "url": "https://www.supremecourt.gov/opinions/19pdf/19-465_i425.pdf",
+      "niveau": "officiel",
+      "positionnement": "Décision de justice."
+    },
+    {
+      "titre": "National Archives, Distribution of Electoral Votes",
+      "url": "https://www.archives.gov/electoral-college/allocation",
+      "niveau": "officiel",
+      "positionnement": "Administration fédérale ; chiffres officiels de répartition."
+    },
+    {
+      "titre": "Bernard Grofman et Scott L. Feld, Thinking About the Political Impacts of the Electoral College, Public Choice, 2005",
+      "url": "https://sites.socsci.uci.edu/~bgrofman/R95-Grofman-Feld-Thinking%20About%20the%20Political%20Impacts%20of%20Electoral%20College.pdf",
+      "niveau": "academique",
+      "positionnement": "Article de théorie du choix social ; présente les arguments des deux camps sans trancher d'emblée."
+    },
+    {
+      "titre": "Jack Rakove et Michael W. McConnell, Should We Abolish the Electoral College?, Stanford Magazine, sept.-oct. 2016",
+      "url": "https://stanfordmag.org/contents/should-we-abolish-the-electoral-college",
+      "niveau": "academique",
+      "positionnement": "Débat contradictoire entre deux professeurs (histoire/science politique, droit) ; contributions signées d'opinion, utilisées ici uniquement pour exposer des positions, pas comme faits."
+    },
+    {
+      "titre": "George C. Edwards III, Why the Electoral College Is Bad for America, Yale University Press, 2004",
+      "url": "https://books.google.com/books/about/Why_the_Electoral_College_Is_Bad_for_Ame.html?id=xrzc_jh_g0oC",
+      "niveau": "academique",
+      "positionnement": "Ouvrage universitaire explicitement favorable à l'élection directe ; seule la présentation de l'éditeur a été consultée."
+    },
+    {
+      "titre": "NCSL, National Popular Vote",
+      "url": "https://ncsl.org/elections-and-campaigns/national-popular-vote",
+      "niveau": "think_tank",
+      "positionnement": "Association bipartisane des législatures d'État ; suivi factuel des lois d'adhésion."
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Comment se calcule le nombre de grands électeurs d'un État américain, et quels sont le total et la majorité requise ?",
+      "r": "Autant que ses sénateurs **plus** ses représentants au Congrès (art. II). Le district de Columbia en a 3 (23e amendement). Total : **538** ; majorité : **270**."
+    },
+    {
+      "q": "Quelles sont les quatre élections présidentielles où le vainqueur du collège électoral n'a pas gagné le vote populaire national, selon le CRS ?",
+      "r": "**1876, 1888, 2000 et 2016.** En 1824, personne n'avait la majorité des grands électeurs : la Chambre a tranché."
+    },
+    {
+      "q": "Que décide la Cour suprême dans *Chiafalo v. Washington* (2020) à propos des grands électeurs ?",
+      "r": "À l'unanimité : un État peut **sanctionner ou remplacer** un grand électeur « infidèle » qui ne vote pas pour le candidat choisi par les électeurs de l'État (amende de 1 000 $ jugée valide)."
+    },
+    {
+      "q": "Que soutiennent des théoriciens des jeux cités par Grofman et Feld (2005) sur le biais du collège électoral en faveur des petits États ?",
+      "r": "Qu'en probabilité d'être **décisifs** (« pivotal power »), ce sont plutôt les électeurs des **grands** États qui seraient avantagés. Les auteurs notent que le résultat dépend des hypothèses retenues."
+    }
+  ],
+  "question_reflexion": "Si l'on vous demandait de défendre en cinq phrases le maintien du collège électoral, quel serait votre argument le plus solide, et quelle donnée empirique faudrait-il pour le tester ?",
+  "a_verifier": [
+    "Le nombre d'États ayant adopté le NPVIC (18 États et le district de Columbia, 222 voix) vient de la NCSL et de recoupements web de fin 2026 ; le site de l'initiative parle de « 19 juridictions », ce qui inclut le district de Columbia : à recouper.",
+    "L'avis d'experts sur la validité judiciaire du NPVIC provient d'un article de presse (CNN, 29 déc. 2026) lu seulement par extraits ; l'analyse du CRS n'est qu'une lecture possible de Chiafalo, pas une réponse judiciaire.",
+    "Les affirmations d'Edwards (collège ne protégeant ni petits États ni minorités) reposent sur la présentation de l'éditeur, non sur l'ouvrage lui-même.",
+    "Le cadre général du système américain (séparation des pouvoirs, vote par délégation d'État dans l'élection contingente) relève de connaissances stables non rattachées à une source citée ici."
+  ]
+}
