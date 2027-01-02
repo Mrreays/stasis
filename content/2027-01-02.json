@@ -1,0 +1,114 @@
+{
+  "date": "2027-01-02",
+  "type": "synthese",
+  "parcours": "Synthèse hebdomadaire : règles, procédures et dernier mot",
+  "titre": "Qui a le dernier mot ? Le fil de la semaine du 27 décembre 2026 au 1er janvier 2027",
+  "resume": "Contrôle de constitutionnalité, régimes politiques, parrainages, collège électoral américain, budget 2027 et procédure législative européenne : six règles, un même enjeu, le dernier mot. La semaine montre que la règle écrite diffère de la pratique, que ses effets sont rarement établis, et que le désaccord est tantôt empirique, tantôt de valeurs.",
+  "contenu_md": "## Le fil de la semaine\n\nDu 27 décembre 2026 au 1er janvier 2027, six leçons ont traité, sous des angles différents, une même question : **qui a le dernier mot, et par quelle procédure ?** Le débat sur le contrôle de constitutionnalité (27 décembre), la distinction présidentiel / parlementaire / semi-présidentiel (28 décembre), les 500 parrainages (29 décembre), le collège électoral américain (30 décembre), la décision du Conseil constitutionnel sur le budget 2027 (31 décembre) et la procédure législative de l'Union européenne (1er janvier) décrivent chacun un filtre institutionnel : qui peut candidater, qui peut censurer, qui doit s'accorder pour qu'une loi existe.\n\n## Premier constat : la règle écrite n'est pas la pratique\n\n- **UE** : la procédure ordinaire prévoit des lectures successives (art. 294 TFUE), mais, selon le Conseil de l'UE, plus de 85 % des textes sont adoptés à la fin de la première lecture ou au début de la seconde, grâce aux trilogues informels.\n- **France** : le texte de 1958 contient deux logiques (nomination du Premier ministre par le président, art. 8 ; responsabilité du gouvernement devant l'Assemblée, art. 49 et 50). L'équilibre réel dépend de la majorité parlementaire.\n- **États-Unis** : les grands électeurs sont désignés État par État, et la Cour suprême a jugé en 2020 (*Chiafalo v. Washington*) qu'un État peut sanctionner ou remplacer un grand électeur « infidèle ».\n\n## Deuxième constat : les effets des règles sont rarement établis avec certitude\n\nDans quatre leçons sur six, la recherche disponible décrit la règle mais ne mesure pas son effet de façon concluante :\n\n- Parrainages : le nombre total de présentations n'a pas baissé après la publication intégrale des noms (2016), mais aucune source lue ne mesure l'effet sur les petits candidats.\n- Collège électoral : Grofman et Feld rappellent que le sens du biais en faveur des petits États dépend des hypothèses, certains modèles désignant plutôt un avantage pour les grands États.\n- Trilogues : Reh s'interroge sur leur légitimité sans conclure à leur illégitimité.\n- Présidentialisme : Linz et Cheibub constatent tous deux une moindre durée des démocraties présidentielles, mais en donnent des causes différentes.\n\n## Troisième constat : désaccord de faits ou de valeurs ?\n\nIl faut distinguer, pour chaque débat, ce qu'une donnée pourrait départager de ce qu'elle ne départagera pas.\n\n- **Plutôt empirique** : la cause de la moindre survie des démocraties présidentielles (Linz / Cheibub) ; le biais du collège électoral ; l'effet de la publicité des parrainages.\n- **Plutôt axiologique** : la place du juge face à la décision majoritaire (Waldron / Dworkin) ; la transparence du parrainage face à la liberté des maires ; ce qui rend l'UE démocratique (performance et contre-pouvoirs pour Moravcsik, compétition pour le pouvoir pour Follesdal et Hix).\n\nDans plusieurs cas, le verdict dépend de la définition de la démocratie que l'on retient au départ. Cette remarque ne désigne aucune position comme meilleure : elle indique où se situe le désaccord.\n\n## Un cas d'application : la décision 2026-919 DC\n\nLe 30 décembre 2026, le Conseil constitutionnel a validé l'essentiel de la loi de finances pour 2027 et censuré huit dispositions, dont sept pour des motifs de procédure ou de place en loi de finances. Un même contrôle a donc examiné la procédure (cavaliers), le fond (égalité, rétroactivité) et la sincérité. Pour Douat (2024), la sincérité n'a jamais permis à l'opposition de faire censurer un gouvernement ; c'est une thèse doctrinale, non un consensus.\n\n## À suivre\n\nLe décret de convocation de la présidentielle (attendu fin janvier 2027) fixera la date limite des parrainages. La promulgation de la loi de finances et le commentaire officiel du Conseil (annoncé pour février 2027) n'étaient pas confirmés à la date des leçons.\n",
+  "points_cles": [
+    "Six leçons, un fil : chaque règle étudiée organise un filtre (candidature, censure, accord entre institutions) qui décide qui a le dernier mot.",
+    "La pratique s'écarte du texte : trilogues dans l'UE (plus de 85 % d'accords dès la première lecture ou le début de la seconde, selon le Conseil), équilibre réel du pouvoir en France selon la majorité parlementaire.",
+    "Les effets de plusieurs règles ne sont pas mesurés de façon concluante (parrainages, biais du collège électoral, trilogues) ; Linz et Cheibub partagent le constat mais non l'explication.",
+    "Distinguer désaccord empirique (testable) et désaccord de valeurs (majorité ou droits, transparence ou liberté, performance ou compétition) : la définition de la démocratie retenue change souvent le verdict."
+  ],
+  "sources": [
+    {
+      "titre": "Jeremy Waldron, « The Core of the Case Against Judicial Review », Yale Law Journal, 115(6), 2006, p. 1346 et s.",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Article à comité de lecture ; position critique du contrôle fort, assumée par l'auteur."
+    },
+    {
+      "titre": "Ronald Dworkin, Freedom's Law: The Moral Reading of the American Constitution, Harvard University Press, 1996",
+      "url": null,
+      "niveau": "academique",
+      "positionnement": "Ouvrage universitaire ; défense d'une conception constitutionnelle de la démocratie."
+    },
+    {
+      "titre": "Juan J. Linz, « The Perils of Presidentialism », Journal of Democracy, vol. 1, n° 1, hiver 1990, p. 51-69",
+      "url": "https://www.journalofdemocracy.org/articles/the-perils-of-presidentialism/",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; texte intégral lu dans une copie PDF hébergée par un tiers. Auteur central de la thèse critique du présidentialisme."
+    },
+    {
+      "titre": "José Antonio Cheibub, Presidentialism, Parliamentarism, and Democracy, Cambridge University Press, 2007 (chapitre « What Makes Presidential Democracies Fragile? »)",
+      "url": "https://web.stanford.edu/~jrodden/oslo/cheibub.pdf",
+      "niveau": "academique",
+      "positionnement": "Ouvrage universitaire ; chapitre lu dans un PDF hébergé sur un site de l'université Stanford. Principal contradicteur empirique de Linz."
+    },
+    {
+      "titre": "Publicité des parrainages présidentiels : réponse aux critiques (J.-J. Urvoas, Club des juristes, 14 janvier 2022)",
+      "url": "https://www.leclubdesjuristes.com/politique/publicite-des-parrainages-presidentiels-reponse-aux-critiques-783/",
+      "niveau": "think_tank",
+      "positionnement": "Club des juristes, cercle de réflexion juridique ; l'auteur a porté la réforme de 2016."
+    },
+    {
+      "titre": "Bernard Grofman et Scott L. Feld, Thinking About the Political Impacts of the Electoral College, Public Choice, 2005",
+      "url": "https://sites.socsci.uci.edu/~bgrofman/R95-Grofman-Feld-Thinking%20About%20the%20Political%20Impacts%20of%20Electoral%20College.pdf",
+      "niveau": "academique",
+      "positionnement": "Article de théorie du choix social ; présente les arguments des deux camps sans trancher d'emblée."
+    },
+    {
+      "titre": "Conseil constitutionnel, décision n° 2026-919 DC du 30 décembre 2026, loi de finances pour 2027",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm",
+      "niveau": "officiel",
+      "positionnement": "Texte de la décision ; source primaire institutionnelle."
+    },
+    {
+      "titre": "Étienne Douat, « Le Conseil constitutionnel ne défend plus les pouvoirs financiers du Parlement », Titre VII, hors-série, juillet 2024",
+      "url": "https://conseil-constitutionnel.fr/publications/titre-vii/le-conseil-constitutionnel-ne-defend-plus-les-pouvoirs-financiers-du-parlement",
+      "niveau": "academique",
+      "positionnement": "Professeur de droit public (Montpellier), thèse critique ; publiée dans la revue du Conseil lui-même."
+    },
+    {
+      "titre": "Christine Reh, « Is informal politics undemocratic? Trilogues, early agreements and the selection model of representation », Journal of European Public Policy 21(6), 2014, p. 822-841",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/1434264/1/13501763%252E2014%252E910247.pdf",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture"
+    },
+    {
+      "titre": "Andrew Moravcsik, « In Defence of the Democratic Deficit: Reassessing Legitimacy in the European Union », Journal of Common Market Studies 40(4), 2002, p. 603-624",
+      "url": "https://econpapers.repec.org/RePEc:bla:jcmkts:v:40:y:2002:i:4:p:603-624",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; thèse défendue : l'UE est légitime au regard des démocraties avancées"
+    },
+    {
+      "titre": "Andreas Follesdal et Simon Hix, « Why There is a Democratic Deficit in the EU: A Response to Majone and Moravcsik », JCMS 44(3), 2006, p. 533-562",
+      "url": "https://ideas.repec.org/a/bla/jcmkts/v44y2006i3p533-562.html",
+      "niveau": "academique",
+      "positionnement": "Revue à comité de lecture ; thèse défendue : il existe un déficit de compétition politique"
+    },
+    {
+      "titre": "Conseil de l'UE, « Ordinary legislative procedure » (dernière révision : 29 juillet 2026)",
+      "url": "https://www.consilium.europa.eu/en/council-eu/decision-making/ordinary-legislative-procedure",
+      "niveau": "officiel",
+      "positionnement": "Institution partie prenante ; source fiable pour les règles et les chiffres officiels, présentation favorable au système"
+    }
+  ],
+  "flashcards": [
+    {
+      "q": "Pourquoi le désaccord Linz / Cheibub sur les démocraties présidentielles est-il qualifié d'empirique, alors que celui de Waldron / Dworkin sur le contrôle de constitutionnalité est surtout un désaccord de valeurs ?",
+      "r": "Linz et Cheibub constatent le **même fait** (les démocraties présidentielles durent moins longtemps) et divergent sur la **cause**, qu'on peut en principe tester. Waldron et Dworkin divergent sur ce qu'une démocratie doit **protéger en priorité** (la décision majoritaire ou les droits qui la bornent) : aucune donnée ne tranche cela seule."
+    },
+    {
+      "q": "Quel problème de preuve est commun aux débats sur la publicité des parrainages (France), les trilogues (UE) et le biais « petits États » du collège électoral (États-Unis), dans les leçons du 29 décembre 2026 au 1er janvier 2027 ?",
+      "r": "L'**effet réel de la règle** n'est pas mesuré de façon concluante : aucune étude causale sur les parrainages (seulement des totaux), Reh pose la question de la légitimité des trilogues sans conclure, et le biais du collège électoral dépend des hypothèses du modèle (Grofman et Feld, 2005)."
+    },
+    {
+      "q": "Pourquoi le verdict sur le « déficit démocratique » de l'UE (Moravcsik, 2002 ; Follesdal et Hix, 2006) dépend-il de la définition de la démocratie ?",
+      "r": "Moravcsik compare l'UE aux **démocraties avancées réelles**, bridées par des contre-pouvoirs, et juge le déficit mal posé. Follesdal et Hix retiennent une définition minimale qui exige une **compétition pour le pouvoir et sur les politiques publiques**, qu'ils jugent absente. Même UE, critères différents, conclusions opposées."
+    },
+    {
+      "q": "Pourquoi un taux global de censure élevé du Conseil constitutionnel (environ 47 % des contrôles a priori depuis 1959, bilan au 30 juin 2026) n'est-il pas incompatible avec la thèse de Douat (2024) sur la sincérité budgétaire ?",
+      "r": "Le taux global additionne **tous les motifs** (procédure, droits, cavaliers). Douat ne dit pas que le Conseil censure peu : il soutient que le grief de **sincérité** n'a jamais permis à l'opposition de faire censurer un gouvernement, et que le Conseil ne défend plus les pouvoirs financiers du Parlement. C'est une thèse doctrinale, non un consensus. Dans la décision 2026-919 DC du 30 décembre 2026, sept des huit censures tiennent à la procédure ou à la place en loi de finances."
+    }
+  ],
+  "question_reflexion": "Choisis l'une des règles de la semaine (parrainages, collège électoral, trilogues, contrôle de constitutionnalité). En cinq phrases : quelle donnée, aujourd'hui absente ou contestée, permettrait de mesurer son effet, et quelle part du débat resterait ouverte même avec cette donnée, parce qu'elle relève de valeurs ?",
+  "a_verifier": [
+    "Synthèse construite à partir des six leçons du dépôt (27 décembre 2026 au 1er janvier 2027) ; aucune nouvelle recherche web n'a été menée. Les URL reprises des leçons n'ont pas été rouvertes pour cette synthèse.",
+    "Les points « à suivre » (décret de convocation attendu fin janvier 2027, promulgation de la loi de finances, commentaire officiel du Conseil annoncé pour février 2027) reflètent l'état connu au 31 décembre 2026 et ont pu évoluer.",
+    "Les références de Waldron (2006) et Dworkin (1996) avaient été données de mémoire dans la leçon du 27 décembre 2026 : à confirmer avant citation formelle.",
+    "Les chiffres (85 % d'accords en première lecture ou début de seconde, 47 % de censure en DC, huit dispositions censurées) proviennent des leçons et des sources qu'elles citent ; le pourcentage de censure est un calcul fait à partir du bilan statistique du Conseil.",
+    "La lecture « quatre leçons sur six » dont les effets ne sont pas mesurés de façon concluante est une appréciation de synthèse, non un constat des auteurs cités."
+  ]
+}
